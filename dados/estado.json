@@ -1,5 +1,5 @@
 {
- "cursor": 352,
+ "cursor": 382,
  "ciclo": 2,
  "alertados": {
   "GIG-FLR": [
@@ -291,7 +291,7 @@
    "2026-11-28"
   ],
   "CNF-CGH": [
-   328,
+   299,
    "2026-11-28"
   ],
   "CNF-FOR": [
@@ -304,6 +304,14 @@
   ],
   "CNF-CDG": [
    4835,
+   "2026-11-28"
+  ],
+  "CNF-GIG": [
+   309,
+   "2026-11-28"
+  ],
+  "GRU-NQZ": [
+   7479,
    "2026-11-28"
   ]
  },
@@ -925,9 +933,32 @@
   "https://www.fly4free.com/flight-deals/europe/sas-flights-from-europe-to-usa-e299/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-boa-vista-e283/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-south-east-asia-e438/",
-  "https://www.fly4free.com/flight-deals/europe/cheap-msc-cruise-e270/"
+  "https://www.fly4free.com/flight-deals/europe/cheap-msc-cruise-e270/",
+  "https://passageirodeprimeira.com/smiles-tem-trecho-para-miami-a-partir-de-75-mil-milhas-taxas/",
+  "https://passageirodeprimeira.com/black-friday-all-signature-xp-planos-oferecem-ate-90-mil-pontos-reward-e-ate-27-off/",
+  "https://passageirodeprimeira.com/otimo-preco-voe-para-madri-a-partir-53-mil-pontos-azul-taxas/",
+  "https://passageirodeprimeira.com/voe-para-barcelona-em-executiva-por-r-3-874-taxas-com-a-livelo/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-new-york-e90-3/",
+  "https://www.fly4free.com/news/air-algerie-to-launch-warsaw-algiers-flights/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-dusseldorf-to-san-francisco-e375/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-penang-e497/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-zanzibar-e531-3/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-bangkok-p478-2/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-zanzibar-e40-3/"
  ],
  "promos": [
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Smiles tem passagens para Miami a partir de 75 mil milhas + taxas",
+   "link": "https://passageirodeprimeira.com/smiles-tem-trecho-para-miami-a-partir-de-75-mil-milhas-taxas/",
+   "visto_em": "2026-11-28"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Voe para Barcelona em Executiva por R$ 3.874 + taxas com a Livelo – confira o passo a passo",
+   "link": "https://passageirodeprimeira.com/voe-para-barcelona-em-executiva-por-r-3-874-taxas-com-a-livelo/",
+   "visto_em": "2026-11-28"
+  },
   {
    "fonte": "Passageiro de Primeira",
    "titulo": "LATAM Friday oferece passagens promocionais a partir de 2 mil milhas + taxas",
@@ -1155,25 +1186,13 @@
    "titulo": "Últimas horas para receber até 320% de bônus na compra de pontos do Azul Fidelidade",
    "link": "https://passageirodeprimeira.com/ultimas-horas-receber-ate-320-bonus-compra-pontos-azul-fidelidade/",
    "visto_em": "2026-11-24"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Último dia! Livelo oferece até 30% off em passagens para Itália + 30% de pointsback",
-   "link": "https://passageirodeprimeira.com/ultimo-dia-livelo-oferece-ate-30-off-em-passagens-para-italia-30-de-pointsback/",
-   "visto_em": "2026-11-24"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Últimas horas para ganhar 27% de bônus nas transferências de pontos Livelo",
-   "link": "https://passageirodeprimeira.com/ultimas-horas-para-ganhar-27-de-bonus-nas-transferencias-de-pontos-livelo/",
-   "visto_em": "2026-11-24"
   }
  ],
  "falhas_seguidas": 0,
  "explorar": {
   "CNF-GIG-1": [
-   353,
-   "2026-11-27 06:25"
+   309,
+   "2026-11-28 18:00"
   ],
   "CNF-GRU-1": [
    385,
@@ -1352,8 +1371,8 @@
    "2026-11-27 06:25"
   ],
   "CNF-PER-1": [
-   15345,
-   "2026-11-23 18:03"
+   12941,
+   "2026-11-28 18:00"
   ],
   "CNF-KIX-1": [
    13969,
@@ -1376,8 +1395,8 @@
    "2026-11-27 18:10"
   ],
   "CNF-BOS-2": [
-   4393,
-   "2026-11-20 06:17"
+   4139,
+   "2026-11-28 18:00"
   ],
   "CNF-LAX-2": [
    4253,
@@ -1408,8 +1427,8 @@
    "2026-11-25 12:22"
   ],
   "CNF-SFO-2": [
-   5006,
-   "2026-11-20 06:17"
+   4716,
+   "2026-11-28 18:00"
   ],
   "CNF-AMS-2": [
    4866,
@@ -1544,8 +1563,8 @@
    "2026-11-24 00:05"
   ],
   "CNF-BOM-2": [
-   10301,
-   "2026-11-20 06:17"
+   14301,
+   "2026-11-28 18:00"
   ],
   "CNF-GIG-2": [
    321,
@@ -1556,8 +1575,8 @@
    "2026-11-26 18:06"
   ],
   "CNF-PER-2": [
-   12898,
-   "2026-11-20 06:17"
+   12180,
+   "2026-11-28 18:00"
   ],
   "CNF-KIX-2": [
    12623,
@@ -1612,8 +1631,8 @@
    "2026-11-26 06:26"
   ],
   "CNF-SSA-1": [
-   762,
-   "2026-11-28 00:07"
+   592,
+   "2026-11-28 18:00"
   ],
   "CNF-USH-1": [
    4054,
@@ -1672,8 +1691,8 @@
    "2026-11-26 06:26"
   ],
   "CNF-CGK-2": [
-   11084,
-   "2026-11-26 06:26"
+   9830,
+   "2026-11-28 18:00"
   ],
   "CNF-FAI-2": [
    12611,
@@ -1708,8 +1727,8 @@
    "2026-11-20 23:59"
   ],
   "CNF-KZN-2": [
-   18181,
-   "2026-11-27 18:10"
+   15578,
+   "2026-11-28 18:00"
   ],
   "CNF-GPS-2": [
    5230,
@@ -1724,8 +1743,8 @@
    "2026-11-24 06:23"
   ],
   "CNF-BOS-3": [
-   4393,
-   "2026-11-20 06:17"
+   4139,
+   "2026-11-28 18:00"
   ],
   "CNF-LAX-3": [
    4308,
@@ -1744,8 +1763,8 @@
    "2026-11-24 06:23"
   ],
   "CNF-SIN-3": [
-   13827,
-   "2026-11-27 18:10"
+   11853,
+   "2026-11-28 18:00"
   ],
   "CNF-FCO-3": [
    4687,
@@ -1756,12 +1775,12 @@
    "2026-11-25 00:13"
   ],
   "CNF-CGH-1": [
-   361,
-   "2026-11-27 06:25"
+   299,
+   "2026-11-28 18:00"
   ],
   "CNF-SFO-3": [
-   5006,
-   "2026-11-20 06:17"
+   4716,
+   "2026-11-28 18:00"
   ],
   "CNF-AMS-3": [
    4891,
@@ -1820,8 +1839,8 @@
    "2026-11-24 18:07"
   ],
   "CNF-PRG-3": [
-   7713,
-   "2026-11-19 18:03"
+   9430,
+   "2026-11-28 18:00"
   ],
   "CNF-MAD-3": [
    4878,
@@ -1836,8 +1855,8 @@
    "2026-11-16 18:00"
   ],
   "CNF-VIE-3": [
-   6842,
-   "2026-11-24 18:07"
+   6140,
+   "2026-11-28 18:00"
   ],
   "CNF-BUD-3": [
    7479,
@@ -1864,8 +1883,8 @@
    "2026-11-27 12:12"
   ],
   "CNF-JTR-3": [
-   10956,
-   "2026-11-19 18:03"
+   10505,
+   "2026-11-28 18:00"
   ],
   "CNF-MEL-3": [
    17131,
@@ -1900,8 +1919,8 @@
    "2026-11-22 05:59"
   ],
   "CNF-GIG-3": [
-   353,
-   "2026-11-27 06:25"
+   309,
+   "2026-11-28 18:00"
   ],
   "CNF-EZE-3": [
    2262,
@@ -1920,8 +1939,8 @@
    "2026-11-28 00:07"
   ],
   "CNF-ZQN-3": [
-   15468,
-   "2026-11-19 18:03"
+   23112,
+   "2026-11-28 18:00"
   ],
   "CNF-HNL-3": [
    12693,
@@ -2024,8 +2043,8 @@
    "2026-11-27 06:25"
   ],
   "GRU-AMS-1": [
-   5183,
-   "2026-11-24 18:07"
+   4472,
+   "2026-11-28 18:00"
   ],
   "GRU-LGW-1": [
    4210,
@@ -2100,8 +2119,8 @@
    "2026-11-25 00:13"
   ],
   "GRU-LAS-1": [
-   4692,
-   "2026-11-20 06:17"
+   4371,
+   "2026-11-28 18:00"
   ],
   "GRU-FLR-1": [
    4906,
@@ -2188,8 +2207,8 @@
    "2026-11-25 06:28"
   ],
   "GRU-KIX-1": [
-   7484,
-   "2026-11-17 06:17"
+   8556,
+   "2026-11-28 18:00"
   ],
   "GRU-YQB-1": [
    4052,
@@ -2232,8 +2251,8 @@
    "2026-11-26 06:26"
   ],
   "GRU-LHR-1": [
-   4711,
-   "2026-11-17 12:05"
+   3947,
+   "2026-11-28 18:00"
   ],
   "GRU-CGK-1": [
    8196,
@@ -2336,8 +2355,8 @@
    "2026-11-25 18:11"
   ],
   "GIG-DXB-2": [
-   6590,
-   "2026-11-27 12:12"
+   5448,
+   "2026-11-28 18:00"
   ],
   "GIG-VCE-2": [
    5176,
@@ -2612,8 +2631,8 @@
    "2026-11-25 12:22"
   ],
   "GRU-LAS-2": [
-   4839,
-   "2026-11-20 06:17"
+   4271,
+   "2026-11-28 18:00"
   ],
   "GRU-FLR-2": [
    4878,
@@ -2704,8 +2723,8 @@
    "2026-11-27 18:10"
   ],
   "GRU-KIX-2": [
-   7465,
-   "2026-11-18 18:06"
+   9480,
+   "2026-11-28 18:00"
   ],
   "CNF-FLL-2": [
    4011,
@@ -2768,8 +2787,8 @@
    "2026-11-27 18:10"
   ],
   "GRU-PPT-2": [
-   13468,
-   "2026-11-27 18:10"
+   11523,
+   "2026-11-28 18:00"
   ],
   "GRU-IPC-2": [
    4679,
@@ -2792,8 +2811,8 @@
    "2026-11-28 00:07"
   ],
   "GRU-FTE-2": [
-   3401,
-   "2026-11-28 00:07"
+   2392,
+   "2026-11-28 18:00"
   ],
   "GRU-SEZ-2": [
    7996,
@@ -2804,8 +2823,8 @@
    "2026-11-25 00:13"
   ],
   "GRU-HRB-2": [
-   18866,
-   "2026-11-28 00:07"
+   15723,
+   "2026-11-28 18:00"
   ],
   "GRU-NQZ-2": [
    10732,
@@ -2816,8 +2835,8 @@
    "2026-11-28 00:07"
   ],
   "GRU-WKJ-2": [
-   40439,
-   "2026-11-19 12:12"
+   38604,
+   "2026-11-28 18:00"
   ],
   "CNF-DMK-2": [
    10670,
@@ -2832,8 +2851,8 @@
    "2026-11-24 18:07"
   ],
   "GRU-LIS-3": [
-   4208,
-   "2026-11-19 18:03"
+   3940,
+   "2026-11-28 18:00"
   ],
   "GRU-CPT-3": [
    3764,
@@ -2844,8 +2863,8 @@
    "2026-11-27 06:25"
   ],
   "GRU-LAX-3": [
-   3730,
-   "2026-11-19 18:03"
+   3813,
+   "2026-11-28 18:00"
   ],
   "GRU-MIA-3": [
    2897,
@@ -2872,12 +2891,12 @@
    "2026-11-27 06:25"
   ],
   "GRU-FCO-3": [
-   4441,
-   "2026-11-19 18:03"
+   4069,
+   "2026-11-28 18:00"
   ],
   "GRU-SIN-3": [
-   8162,
-   "2026-11-19 18:03"
+   7824,
+   "2026-11-28 18:00"
   ],
   "GRU-BCN-3": [
    3857,
@@ -2888,8 +2907,8 @@
    "2026-11-26 18:06"
   ],
   "GRU-DXB-3": [
-   4991,
-   "2026-11-19 18:03"
+   4789,
+   "2026-11-28 18:00"
   ],
   "CNF-FLL-3": [
    5656,
@@ -3040,8 +3059,8 @@
    "2026-11-20 23:59"
   ],
   "GRU-BOM-3": [
-   6912,
-   "2026-11-20 23:59"
+   6127,
+   "2026-11-28 18:00"
   ],
   "GRU-GIG-3": [
    560,
@@ -3136,8 +3155,8 @@
    "2026-11-21 05:59"
   ],
   "GRU-NQZ-3": [
-   8340,
-   "2026-11-21 05:59"
+   7479,
+   "2026-11-28 18:00"
   ],
   "GRU-KZN-3": [
    13857,
@@ -3592,8 +3611,8 @@
    "2026-11-23 18:03"
   ],
   "GIG-CDG-3": [
-   5230,
-   "2026-11-26 18:06"
+   4679,
+   "2026-11-28 18:00"
   ],
   "GIG-LGW-3": [
    4127,
@@ -3852,8 +3871,8 @@
    "2026-11-23 18:03"
   ],
   "GIG-FEN-3": [
-   2090,
-   "2026-11-22 11:59"
+   1792,
+   "2026-11-28 18:00"
   ],
   "GIG-KZN-3": [
    14144,
@@ -3986,9 +4005,25 @@
   "GIG-IPC-3": [
    11234,
    "2026-11-28 00:07"
+  ],
+  "GRU-JFK-2": [
+   3645,
+   "2026-11-28 18:00"
+  ],
+  "GRU-JFK-3": [
+   3703,
+   "2026-11-28 18:00"
+  ],
+  "GIG-LHR-3": [
+   3790,
+   "2026-11-28 18:00"
+  ],
+  "GIG-HND-3": [
+   7140,
+   "2026-11-28 18:00"
   ]
  },
  "promos_fila": [],
- "rodadas": 51,
+ "rodadas": 52,
  "vigilia_resumo": "2026-11-28"
 }
