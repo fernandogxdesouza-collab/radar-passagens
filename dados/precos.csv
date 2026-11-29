@@ -28357,3 +28357,11 @@ coletado_em,origem,destino,ida,volta,preco,cia,paradas,fonte,faixa_baixa,faixa_a
 2026-11-29 00:03,GRU,KZN,2026-11-29,2026-12-12,21525,Turkish Airlines,1,explorar,,,Cazã,Ásia,economica,iv
 2026-11-29 00:03,GRU,GPS,2026-11-29,2026-12-12,6992,Avianca,2,explorar,,,Ilha de Baltra,América do Sul,economica,iv
 2026-11-29 00:03,GRU,WKJ,2026-11-29,2026-12-12,39823,"Air Canada, Lufthansa e ANA",2,explorar,,,Wakkanai,Ásia,economica,iv
+2026-11-29 06:04,CNF,MIA,2027-05-01,2027-05-06,3469,Gol + Avianca,2,google,3050,4050,,,economica,iv
+2026-11-29 06:04,CNF,MEX,2027-04-06,2027-04-16,4208,LATAM,1,google,3750,5600,,,economica,iv
+2026-11-29 06:04,CNF,PUJ,2027-04-08,2027-04-12,3759,LATAM,1,google,3600,6500,,,economica,iv
+2026-11-29 06:04,CNF,LIS,2027-04-09,2027-04-14,5058,LATAM,1,google,4750,7500,,,economica,iv
+2026-11-29 06:04,CNF,MAD,2027-04-11,2027-04-14,4746,LATAM + Iberia,1,google,5800,8400,,,economica,iv
+2026-11-29 06:04,CNF,CDG,2027-04-13,2027-04-18,6513,Azul + Air Canada,2,google,6100,8900,,,economica,iv
+2026-11-29 06:04,CNF,AMS,2027-04-16,2027-04-20,5873,Azul + Tap Air Portugal,2,google,5800,8700,,,economica,iv
+2026-11-29 06:04,GRU,SCL,2027-04-24,2027-04-28,1657,LATAM,0,google,1400,1950,,,economica,iv

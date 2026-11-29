@@ -1,5 +1,5 @@
 {
- "cursor": 412,
+ "cursor": 442,
  "ciclo": 2,
  "alertados": {
   "CNF-JNB": [
@@ -784,7 +784,10 @@
   "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-penang-e497/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-zanzibar-e531-3/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-bangkok-p478-2/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-zanzibar-e40-3/"
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-zanzibar-e40-3/",
+  "https://www.fly4free.com/flight-deals/europe/volotea-sale-across-spain/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-cancun-e533/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-cape-verde-e315/"
  ],
  "promos": [
   {
@@ -3864,6 +3867,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 53,
+ "rodadas": 54,
  "vigilia_resumo": "2026-11-28"
 }
