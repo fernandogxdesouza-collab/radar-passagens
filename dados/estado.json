@@ -1,5 +1,5 @@
 {
- "cursor": 512,
+ "cursor": 542,
  "ciclo": 2,
  "alertados": {
   "CNF-JNB": [
@@ -766,7 +766,11 @@
   "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-singapore-e464/",
   "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-vienna-e68-5/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-to-bali-e577/",
-  "https://www.fly4free.com/news/norse-atlantic-airways-cancels-all-flights-and-prepares-to-file-for-bankruptcy/"
+  "https://www.fly4free.com/news/norse-atlantic-airways-cancels-all-flights-and-prepares-to-file-for-bankruptcy/",
+  "https://www.fly4free.com/flight-deals/europe/travel-insurance-sale-black-friday-3-2/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-jamaica-p404/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-thailand-e489/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-warsaw-to-taiwan-e544/"
  ],
  "promos": [
   {
@@ -1613,8 +1617,8 @@
    "2026-11-24 12:18"
   ],
   "CNF-VCE-3": [
-   7453,
-   "2026-11-24 12:18"
+   6515,
+   "2026-11-30 06:41"
   ],
   "CNF-ORD-3": [
    4453,
@@ -3846,6 +3850,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 57,
+ "rodadas": 58,
  "vigilia_resumo": "2026-11-29"
 }
