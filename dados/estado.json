@@ -1,6 +1,6 @@
 {
- "cursor": 572,
- "ciclo": 2,
+ "cursor": 14,
+ "ciclo": 3,
  "alertados": {
   "CNF-JNB": [
    3953,
@@ -112,6 +112,10 @@
   ],
   "GRU-OPO": [
    3899,
+   "2026-11-30"
+  ],
+  "GIG-FTE": [
+   2179,
    "2026-11-30"
   ]
  },
@@ -799,9 +803,103 @@
   "https://www.fly4free.com/flight-deals/europe/short-cruise-grecce-turkey/",
   "https://www.fly4free.com/flight-deals/europe/trip-mumbai-maldives-from-vienna/",
   "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-prague-e54-5/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-the-maldives-e518/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-the-maldives-e518/",
+  "https://www.melhoresdestinos.com.br/cyber-monday-2026-resorts-all-inclusive.html",
+  "https://www.melhoresdestinos.com.br/promocao/cyber-monday-rentcars-10-off-carro",
+  "https://www.melhoresdestinos.com.br/promocao/foz-do-iguacu-black-friday-passagens-aereas-469",
+  "https://www.melhoresdestinos.com.br/cyber-monday-2026-ofertas-tempo-de-aproveitar.html",
+  "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-nacionais-cyber-monday-30-11-26",
+  "https://www.melhoresdestinos.com.br/promocao/cyber-monday-atracoes-oceanic-balneario-camboriu-30-11-26",
+  "https://www.melhoresdestinos.com.br/promocao/termina-hoje-ingressos-para-o-zoo-sp-e-simba-safari-30nov26",
+  "https://www.melhoresdestinos.com.br/promocao/termina-hoje-latam-friday-voos-argentina-chile-1368",
+  "https://www.melhoresdestinos.com.br/cyber-monday-2026-resorts-caribe.html",
+  "https://www.melhoresdestinos.com.br/promocao/vai-acabar-black-friday-da-tap-30nov26",
+  "https://passageirodeprimeira.com/abra-sua-conta-global-revolut-ganhe-ate-r-300-cashback/",
+  "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-25-de-desconto-nos-resgates-de-passagens-com-pontos-dinheiro-2/",
+  "https://passageirodeprimeira.com/ultimo-dia-para-comprar-pontos-livelo-com-566-de-desconto-milheiro-a-partir-de-r-2947/",
+  "https://passageirodeprimeira.com/ganhe-15-pontos-mastercard-surpreenda-gratuitamente/",
+  "https://passageirodeprimeira.com/ultimo-dia-ganhe-60-mil-pontos-bonus-na-assinatura-ou-atualizacao-do-clube-esfera/",
+  "https://passageirodeprimeira.com/somente-hoje-shopping-smiles-oferece-ate-26-milhas-por-real-gasto-em-diferentes-parceiros/",
+  "https://passageirodeprimeira.com/fortaleza-para-lisboa-na-classe-executiva-a-partir-de-143-mil-milhas-latam-pass-taxas/",
+  "https://passageirodeprimeira.com/ultimo-dia-aproveitar-cupons-ate-30-off-reservas-pacotes-hoteis-carros-azul-viagens/",
+  "https://passageirodeprimeira.com/ainda-da-tempo-de-resgatar-passagens-na-smiles-a-partir-de-apenas-3-500-milhas/",
+  "https://passageirodeprimeira.com/cyber-monday-ganhe-ate-80-000-pontos-bonus-ao-pedir-o-seu-cartao-azul-itau/",
+  "https://passageirodeprimeira.com/latam-embraer-e195-e2-por-dentro/",
+  "https://passageirodeprimeira.com/azul-oferece-passagens-nacionais-a-partir-de-3-250-pontos-taxas/",
+  "https://passageirodeprimeira.com/prorrogado-reserve-sua-estadia-hoteis-com-usando-cupom-pp-10-off/",
+  "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-ate-55-mil-milhas-bonus-solicitando-o-cartao-gol-smiles/",
+  "https://www.fly4free.com/flight-deals/europe/from-vienna-to-cape-town-e455/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-porto-editory/",
+  "https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-beijing-p327/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-athens-to-kuala-lumpur-2/"
  ],
  "promos": [
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Só hoje! Bom demais: voos para Foz do Iguaçu partir de R$ 426 ida e volta saindo de SP e mais cidades",
+   "link": "https://www.melhoresdestinos.com.br/promocao/foz-do-iguacu-black-friday-passagens-aereas-469",
+   "visto_em": "2026-11-30"
+  },
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Só hoje! Cyber Monday tem passagens aéreas nacionais a partir de R$ 245 ida e volta!",
+   "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-nacionais-cyber-monday-30-11-26",
+   "visto_em": "2026-11-30"
+  },
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Termina hoje! Latam Friday tem voos para Argentina, Chile, Colômbia e Peru a partir de R$ 1.368 ida e volta, em 10x sem juros",
+   "link": "https://www.melhoresdestinos.com.br/promocao/termina-hoje-latam-friday-voos-argentina-chile-1368",
+   "visto_em": "2026-11-30"
+  },
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Vai acabar! Promoção da TAP tem voos para a Europa a partir de R$ 3.930 em até 10x sem juros",
+   "link": "https://www.melhoresdestinos.com.br/promocao/vai-acabar-black-friday-da-tap-30nov26",
+   "visto_em": "2026-11-30"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Azul Fidelidade oferece até 25% de desconto nos resgates de passagens com Pontos + Dinheiro",
+   "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-25-de-desconto-nos-resgates-de-passagens-com-pontos-dinheiro-2/",
+   "visto_em": "2026-11-30"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Último dia! Ganhe 60 mil pontos bônus na assinatura ou atualização do Clube Esfera",
+   "link": "https://passageirodeprimeira.com/ultimo-dia-ganhe-60-mil-pontos-bonus-na-assinatura-ou-atualizacao-do-clube-esfera/",
+   "visto_em": "2026-11-30"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Fortaleza para Lisboa na Classe Executiva a partir de 143 mil milhas LATAM Pass + taxas",
+   "link": "https://passageirodeprimeira.com/fortaleza-para-lisboa-na-classe-executiva-a-partir-de-143-mil-milhas-latam-pass-taxas/",
+   "visto_em": "2026-11-30"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Ainda dá tempo de resgatar passagens na Smiles a partir de apenas 3.500 milhas",
+   "link": "https://passageirodeprimeira.com/ainda-da-tempo-de-resgatar-passagens-na-smiles-a-partir-de-apenas-3-500-milhas/",
+   "visto_em": "2026-11-30"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Cyber Monday! Ganhe até 80.000 pontos bônus ao pedir o seu cartão Azul Itaú",
+   "link": "https://passageirodeprimeira.com/cyber-monday-ganhe-ate-80-000-pontos-bonus-ao-pedir-o-seu-cartao-azul-itau/",
+   "visto_em": "2026-11-30"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Azul oferece passagens nacionais a partir de 3.250 pontos + taxas",
+   "link": "https://passageirodeprimeira.com/azul-oferece-passagens-nacionais-a-partir-de-3-250-pontos-taxas/",
+   "visto_em": "2026-11-30"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Último dia para ganhar até 55 mil milhas bônus solicitando o cartão GOL Smiles",
+   "link": "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-ate-55-mil-milhas-bonus-solicitando-o-cartao-gol-smiles/",
+   "visto_em": "2026-11-30"
+  },
   {
    "fonte": "Melhores Destinos",
    "titulo": "Últimas horas da Latam Friday! Passagens para Nova Zelândia ou Austrália a partir de R$ 5.904 em até 10x sem juros",
@@ -975,72 +1073,6 @@
    "titulo": "Livelo oferece até 30% off em passagens para Portugal + 40% de pointsback na CVC",
    "link": "https://passageirodeprimeira.com/livelo-oferece-ate-30-off-passagens-portugal-40-pointsback-cvc/",
    "visto_em": "2026-11-27"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Trecho de Recife para Barcelona em Executiva a partir de 194 milhas LATAM Pass + taxas",
-   "link": "https://passageirodeprimeira.com/recife-para-barcelona-executiva-a-partir-194-milhas-latam-pass-taxas/",
-   "visto_em": "2026-11-27"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Executiva para Orlando a partir de 176 mil milhas Smiles + taxas",
-   "link": "https://passageirodeprimeira.com/executiva-para-orlando-a-partir-176-mil-milhas-smiles-taxas/",
-   "visto_em": "2026-11-27"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Azul tem passagens a partir de R$ 176 por trecho",
-   "link": "https://passageirodeprimeira.com/azul-tem-passagens-a-partir-de-r-176-por-trecho/",
-   "visto_em": "2026-11-27"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Black Friday Chile! Passagens Latam para Santiago desde R$ 1.597 ida e volta, em 10x sem juros – incluindo inverno 2027",
-   "link": "https://www.melhoresdestinos.com.br/promocao/black-friday-chile-latam-voos-santiao-1597",
-   "visto_em": "2026-11-26"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Black Friday Latam no ar! Passagens aéreas nacionais a partir de R$ 267 ida e volta – opções para 55 destinos",
-   "link": "https://www.melhoresdestinos.com.br/promocao/black-friday-latam-passagens-nacionais-267",
-   "visto_em": "2026-11-26"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Black Friday Latam Europa! Voos para Lisboa, Roma, Amsterdã e mais destinos a partir de R$ 3.895 ida e volta, em 10x sem juros",
-   "link": "https://www.melhoresdestinos.com.br/promocao/black-friday-latam-europa-voos-lisboa-roma-3895",
-   "visto_em": "2026-11-26"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Mega Promo Latam tem passagens aéreas com até 40% OFF nesta Black Friday",
-   "link": "https://www.melhoresdestinos.com.br/promocao/mega-mega-promo-latam-black-friday-2026",
-   "visto_em": "2026-11-26"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Black Friday Latam EUA! Voos para Nova York, Orlando e Miami a partir de R$ 2.828 ida e volta, em 10x sem juros",
-   "link": "https://www.melhoresdestinos.com.br/promocao/black-friday-latam-eua-passagens-nova-york-orlando-miami-2868",
-   "visto_em": "2026-11-26"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Black Friday! Confira 17 itens essenciais de viagem em promoção na Amazon",
-   "link": "https://www.melhoresdestinos.com.br/black-friday-produtos-viagem.html",
-   "visto_em": "2026-11-26"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Últimos dias para ganhar até 55 mil milhas bônus solicitando o cartão GOL Smiles",
-   "link": "https://passageirodeprimeira.com/ultimos-dias-para-ganhar-ate-55-mil-milhas-bonus-solicitando-o-cartao-gol-smiles/",
-   "visto_em": "2026-11-26"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "LATAM Friday oferece passagens promocionais a partir de R$ 119",
-   "link": "https://passageirodeprimeira.com/latam-friday-oferece-passagens-promocionais-partir-r-119/",
-   "visto_em": "2026-11-26"
   }
  ],
  "falhas_seguidas": 0,
@@ -1770,8 +1802,8 @@
    "2026-11-24 18:07"
   ],
   "CNF-BOM-3": [
-   11815,
-   "2026-11-22 05:59"
+   15016,
+   "2026-11-30 18:01"
   ],
   "CNF-GIG-3": [
    309,
@@ -2058,8 +2090,8 @@
    "2026-11-25 06:28"
   ],
   "GRU-PER-1": [
-   13727,
-   "2026-11-25 06:28"
+   12345,
+   "2026-11-30 18:01"
   ],
   "GRU-KIX-1": [
    8556,
@@ -2166,8 +2198,8 @@
    "2026-11-17 12:05"
   ],
   "GRU-WKJ-1": [
-   42067,
-   "2026-11-25 06:28"
+   20896,
+   "2026-11-30 18:01"
   ],
   "GIG-JFK-2": [
    2549,
@@ -2970,8 +3002,8 @@
    "2026-11-30 00:18"
   ],
   "GRU-PPT-3": [
-   13412,
-   "2026-11-30 12:22"
+   11705,
+   "2026-11-30 18:01"
   ],
   "GRU-IPC-3": [
    10178,
@@ -3134,8 +3166,8 @@
    "2026-11-30 12:22"
   ],
   "GIG-YQB-1": [
-   5111,
-   "2026-11-22 05:59"
+   5427,
+   "2026-11-30 18:01"
   ],
   "GIG-ZQN-1": [
    13157,
@@ -3202,8 +3234,8 @@
    "2026-11-27 12:12"
   ],
   "GIG-FTE-1": [
-   2440,
-   "2026-11-26 00:10"
+   2179,
+   "2026-11-30 18:01"
   ],
   "GIG-SEZ-1": [
    9957,
@@ -3474,24 +3506,24 @@
    "2026-11-25 06:28"
   ],
   "GIG-SIN-3": [
-   8288,
-   "2026-11-21 17:54"
+   10066,
+   "2026-11-30 18:01"
   ],
   "GIG-FCO-3": [
-   5067,
-   "2026-11-21 17:54"
+   4662,
+   "2026-11-30 18:01"
   ],
   "GIG-BCN-3": [
-   4714,
-   "2026-11-21 17:54"
+   4522,
+   "2026-11-30 18:01"
   ],
   "GIG-SFO-3": [
-   4275,
-   "2026-11-22 00:01"
+   4304,
+   "2026-11-30 18:01"
   ],
   "GIG-LAX-3": [
-   3780,
-   "2026-11-22 00:01"
+   3531,
+   "2026-11-30 18:01"
   ],
   "GIG-AMS-3": [
    4855,
@@ -3518,32 +3550,32 @@
    "2026-11-22 05:59"
   ],
   "GIG-HKG-3": [
-   7467,
-   "2026-11-22 05:59"
+   7171,
+   "2026-11-30 18:01"
   ],
   "GIG-NRT-3": [
    7807,
    "2026-11-22 05:59"
   ],
   "GIG-BKK-3": [
-   8229,
-   "2026-11-22 05:59"
+   9574,
+   "2026-11-30 18:01"
   ],
   "GIG-BER-3": [
    5259,
    "2026-11-25 18:11"
   ],
   "GIG-LAS-3": [
-   4735,
-   "2026-11-22 05:59"
+   4620,
+   "2026-11-30 18:01"
   ],
   "GIG-FLR-3": [
-   6133,
-   "2026-11-22 05:59"
+   6120,
+   "2026-11-30 18:01"
   ],
   "GIG-EDI-3": [
-   6109,
-   "2026-11-22 05:59"
+   6056,
+   "2026-11-30 18:01"
   ],
   "GIG-SYD-3": [
    8673,
@@ -3554,12 +3586,12 @@
    "2026-11-26 06:26"
   ],
   "GIG-FLL-3": [
-   4183,
-   "2026-11-22 05:59"
+   4376,
+   "2026-11-30 18:01"
   ],
   "GIG-PRG-3": [
-   6781,
-   "2026-11-25 00:13"
+   5806,
+   "2026-11-30 18:01"
   ],
   "GIG-MAD-3": [
    3968,
@@ -3570,20 +3602,20 @@
    "2026-11-25 00:13"
   ],
   "GIG-IST-3": [
-   6287,
-   "2026-11-22 05:59"
+   5684,
+   "2026-11-30 18:01"
   ],
   "GIG-VIE-3": [
    5182,
    "2026-11-24 18:07"
   ],
   "GIG-BUD-3": [
-   7108,
-   "2026-11-22 05:59"
+   6842,
+   "2026-11-30 18:01"
   ],
   "GIG-SAN-3": [
-   4075,
-   "2026-11-22 05:59"
+   4225,
+   "2026-11-30 18:01"
   ],
   "GIG-SEA-3": [
    4596,
@@ -3594,8 +3626,8 @@
    "2026-11-27 12:12"
   ],
   "GIG-MLA-3": [
-   5996,
-   "2026-11-22 05:59"
+   5597,
+   "2026-11-30 18:01"
   ],
   "GIG-JTR-3": [
    7319,
@@ -3610,12 +3642,12 @@
    "2026-11-25 00:13"
   ],
   "GIG-DUB-3": [
-   5252,
-   "2026-11-22 05:59"
+   4922,
+   "2026-11-30 18:01"
   ],
   "GIG-YVR-3": [
-   4229,
-   "2026-11-22 05:59"
+   4321,
+   "2026-11-30 18:01"
   ],
   "GIG-CPH-3": [
    5039,
@@ -3895,6 +3927,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 59,
+ "rodadas": 60,
  "vigilia_resumo": "2026-11-30"
 }
