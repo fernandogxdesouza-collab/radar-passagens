@@ -1,5 +1,5 @@
 {
- "cursor": 542,
+ "cursor": 572,
  "ciclo": 2,
  "alertados": {
   "CNF-JNB": [
@@ -108,6 +108,10 @@
   ],
   "CNF-BEL": [
    1116,
+   "2026-11-30"
+  ],
+  "GRU-OPO": [
+   3899,
    "2026-11-30"
   ]
  },
@@ -770,9 +774,70 @@
   "https://www.fly4free.com/flight-deals/europe/travel-insurance-sale-black-friday-3-2/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-jamaica-p404/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-thailand-e489/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-warsaw-to-taiwan-e544/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-warsaw-to-taiwan-e544/",
+  "https://www.melhoresdestinos.com.br/promocao/ultimo-dia-da-latam-friday-australia-30nov26",
+  "https://www.melhoresdestinos.com.br/promocao/acaba-hoje-ingressos-para-o-hopi-hari-com-cupom-30nov26",
+  "https://www.melhoresdestinos.com.br/promocao/cyber-monday-allianz-seguro-2026",
+  "https://www.melhoresdestinos.com.br/promocao/termina-hoje-latam-friday-voos-estados-unidos-2669",
+  "https://www.melhoresdestinos.com.br/latam-inicia-voos-e2.html",
+  "https://www.melhoresdestinos.com.br/promocao/ultimo-dia-latam-friday-passagens-europa-3687",
+  "https://www.melhoresdestinos.com.br/promocao/cyber-monday-nomad-2026",
+  "https://www.melhoresdestinos.com.br/promocao/so-hoje-ingressos-do-beto-carrero-30nov26",
+  "https://www.melhoresdestinos.com.br/promocao/ultimas-horas-resorts-da-cacau-show-30nov26",
+  "https://www.melhoresdestinos.com.br/o-que-pode-levar-no-hopi-hari.html",
+  "https://passageirodeprimeira.com/muito-barato-voe-de-sao-paulo-para-punta-del-este-a-partir-13-mil-pontos-taxas/",
+  "https://passageirodeprimeira.com/ultimas-horas-all-accor-oferece-ate-25-de-bonus-nas-transferencias-de-milhas-do-latam-pass/",
+  "https://passageirodeprimeira.com/oferta-de-cyber-monday-ganhe-ate-12-pontos-por-real-gasto-na-under-armour-renner-e-mais-parceiros/",
+  "https://passageirodeprimeira.com/ultimo-dia-receber-ate-392-000-pontos-assinar-clube-livelo-premium-milheiro-a-partir-r-2392/",
+  "https://passageirodeprimeira.com/so-hoje-voce-pode-ganhar-ate-120-bonus-transferencias-pontos-uau-caixa/",
+  "https://passageirodeprimeira.com/cyber-monday-ultima-chance-para-garantir-seu-ingresso-para-a-expomilhas-2027-por-apenas-r-157/",
+  "https://passageirodeprimeira.com/so-hoje-assine-o-clube-azul-no-plano-anual-com-65-de-desconto-milheiro-a-partir-de-r-1083/",
+  "https://passageirodeprimeira.com/voe-para-genebra-partir-de-61-mil-milhas-latam-pass-taxas-o-trecho/",
+  "https://passageirodeprimeira.com/black-pp-esfera-oferece-ate-55-desconto-compra-pontos/",
+  "https://www.fly4free.com/flight-deals/europe/zurich-bangkok-cheap-etihad-flights/",
+  "https://www.fly4free.com/flight-deals/europe/greek-islands-and-paris-orly-easyjet-adds-six-new-routes-for-2027/",
+  "https://www.fly4free.com/flight-deals/europe/short-cruise-grecce-turkey/",
+  "https://www.fly4free.com/flight-deals/europe/trip-mumbai-maldives-from-vienna/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-prague-e54-5/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-the-maldives-e518/"
  ],
  "promos": [
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Últimas horas da Latam Friday! Passagens para Nova Zelândia ou Austrália a partir de R$ 5.904 em até 10x sem juros",
+   "link": "https://www.melhoresdestinos.com.br/promocao/ultimo-dia-da-latam-friday-australia-30nov26",
+   "visto_em": "2026-11-30"
+  },
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Termina hoje! Latam Friday tem voos para os Estados Unidos a partir de R$ 2.669 ida e volta, em 10x sem juros",
+   "link": "https://www.melhoresdestinos.com.br/promocao/termina-hoje-latam-friday-voos-estados-unidos-2669",
+   "visto_em": "2026-11-30"
+  },
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Histórico! Latam estreia operação do Embraer E195-E2 com voo entre São Paulo e Vitória",
+   "link": "https://www.melhoresdestinos.com.br/latam-inicia-voos-e2.html",
+   "visto_em": "2026-11-30"
+  },
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Último dia! Latam Friday tem passagens para a Europa a partir de R$ 3.687 ida e volta, em 10x sem juros",
+   "link": "https://www.melhoresdestinos.com.br/promocao/ultimo-dia-latam-friday-passagens-europa-3687",
+   "visto_em": "2026-11-30"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Últimas horas! ALL Accor oferece até 25% de bônus nas transferências de milhas do LATAM Pass",
+   "link": "https://passageirodeprimeira.com/ultimas-horas-all-accor-oferece-ate-25-de-bonus-nas-transferencias-de-milhas-do-latam-pass/",
+   "visto_em": "2026-11-30"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Ganhe até 120% de bônus nas transferências de pontos do UAU Caixa para o Azul Fidelidade",
+   "link": "https://passageirodeprimeira.com/so-hoje-voce-pode-ganhar-ate-120-bonus-transferencias-pontos-uau-caixa/",
+   "visto_em": "2026-11-30"
+  },
   {
    "fonte": "Passageiro de Primeira",
    "titulo": "Último dia para ganhar até 100.000 milhas bônus ao pedir o cartão LATAM Pass Itaú",
@@ -976,42 +1041,6 @@
    "titulo": "LATAM Friday oferece passagens promocionais a partir de R$ 119",
    "link": "https://passageirodeprimeira.com/latam-friday-oferece-passagens-promocionais-partir-r-119/",
    "visto_em": "2026-11-26"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Azul Fidelidade oferece até 35% de desconto no resgate de passagens nacionais e internacionais",
-   "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-35-de-desconto-no-resgate-de-passagens-nacionais-e-internacionais/",
-   "visto_em": "2026-11-26"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Madri a partir de 14 mil Avios! Iberia Club oferece até 20% de desconto no resgate de passagens",
-   "link": "https://passageirodeprimeira.com/madri-a-partir-de-14-mil-avios-iberia-club-oferece-ate-20-de-desconto-no-resgate-de-passagens/",
-   "visto_em": "2026-11-26"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "LATAM FRIDAY! Ganhe até 100.000 milhas bônus ao pedir o cartão LATAM Pass Itaú",
-   "link": "https://passageirodeprimeira.com/latam-friday-ganhe-ate-100-000-milhas-bonus-ao-pedir-o-cartao-latam-pass-itau/",
-   "visto_em": "2026-11-26"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "LATAM Pass oferece 60% de bônus na transferência de pontos do Premmia – CPM a partir de R$ 24,06",
-   "link": "https://passageirodeprimeira.com/latam-pass-oferece-60-de-bonus-na-transferencia-de-pontos-do-premmia-cpm-a-partir-de-r-2406/",
-   "visto_em": "2026-11-25"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Livelo oferece até 30% off em passagens para o Japão + 30% de pointsback",
-   "link": "https://passageirodeprimeira.com/livelo-oferece-ate-30-off-em-passagens-para-o-japao-30-de-pointsback/",
-   "visto_em": "2026-11-25"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "LATAM Pass oferece 25% de bônus nas transferências de pontos dos cartões de crédito",
-   "link": "https://passageirodeprimeira.com/latam-pass-oferece-25-de-bonus-nas-transferencias-de-pontos-dos-cartoes-de-credito-4/",
-   "visto_em": "2026-11-25"
   }
  ],
  "falhas_seguidas": 0,
@@ -1821,8 +1850,8 @@
    "2026-11-24 18:07"
   ],
   "CNF-HRB-3": [
-   49777,
-   "2026-11-27 18:10"
+   44593,
+   "2026-11-30 12:22"
   ],
   "CNF-NQZ-3": [
    13491,
@@ -2285,8 +2314,8 @@
    "2026-11-26 00:10"
   ],
   "GIG-AMS-1": [
-   5021,
-   "2026-11-26 00:10"
+   4488,
+   "2026-11-30 12:22"
   ],
   "GIG-DXB-1": [
    6032,
@@ -2805,8 +2834,8 @@
    "2026-11-29 18:02"
   ],
   "GRU-VIE-3": [
-   5281,
-   "2026-11-29 18:02"
+   4606,
+   "2026-11-30 12:22"
   ],
   "CNF-DMK-1": [
    10808,
@@ -2941,8 +2970,8 @@
    "2026-11-30 00:18"
   ],
   "GRU-PPT-3": [
-   22047,
-   "2026-11-30 00:18"
+   13412,
+   "2026-11-30 12:22"
   ],
   "GRU-IPC-3": [
    10178,
@@ -3077,8 +3106,8 @@
    "2026-11-26 00:10"
   ],
   "GIG-MSY-1": [
-   7579,
-   "2026-11-21 05:59"
+   6816,
+   "2026-11-30 12:22"
   ],
   "GIG-MRU-1": [
    11215,
@@ -3101,8 +3130,8 @@
    "2026-11-30 00:18"
   ],
   "GIG-KIX-1": [
-   10084,
-   "2026-11-21 05:59"
+   9499,
+   "2026-11-30 12:22"
   ],
   "GIG-YQB-1": [
    5111,
@@ -3137,12 +3166,12 @@
    "2026-11-22 11:59"
   ],
   "GIG-CGK-1": [
-   10179,
-   "2026-11-30 00:18"
+   9072,
+   "2026-11-30 12:22"
   ],
   "GIG-PPT-1": [
-   9858,
-   "2026-11-21 17:54"
+   10592,
+   "2026-11-30 12:22"
   ],
   "GIG-IPC-1": [
    7614,
@@ -3153,8 +3182,8 @@
    "2026-11-21 12:00"
   ],
   "GRU-GPS-2": [
-   5210,
-   "2026-11-21 12:00"
+   4987,
+   "2026-11-30 12:22"
   ],
   "GIG-FAI-1": [
    9259,
@@ -3293,8 +3322,8 @@
    "2026-11-27 06:25"
   ],
   "GIG-FLL-1": [
-   4183,
-   "2026-11-21 17:54"
+   3927,
+   "2026-11-30 12:22"
   ],
   "GIG-EZE-1": [
    1933,
@@ -3317,12 +3346,12 @@
    "2026-11-27 12:12"
   ],
   "GIG-YUL-2": [
-   3650,
-   "2026-11-21 17:54"
+   3453,
+   "2026-11-30 12:22"
   ],
   "GIG-BOM-2": [
-   6865,
-   "2026-11-21 17:54"
+   6490,
+   "2026-11-30 12:22"
   ],
   "GIG-AEP-2": [
    1451,
@@ -3337,24 +3366,24 @@
    "2026-11-26 18:06"
   ],
   "GIG-YQB-2": [
-   5424,
-   "2026-11-21 17:54"
+   6252,
+   "2026-11-30 12:22"
   ],
   "GIG-ZQN-2": [
    14371,
    "2026-11-22 11:59"
   ],
   "GIG-HNL-2": [
-   5232,
-   "2026-11-21 17:54"
+   5072,
+   "2026-11-30 12:22"
   ],
   "GIG-JNB-2": [
    3643,
    "2026-11-27 06:25"
   ],
   "GIG-LIH-2": [
-   8515,
-   "2026-11-21 17:54"
+   8019,
+   "2026-11-30 12:22"
   ],
   "GIG-LIM-2": [
    2514,
@@ -3377,12 +3406,12 @@
    "2026-11-24 00:05"
   ],
   "GIG-IPC-2": [
-   7798,
-   "2026-11-21 17:54"
+   9627,
+   "2026-11-30 12:22"
   ],
   "GIG-FAI-2": [
-   9092,
-   "2026-11-21 17:54"
+   8562,
+   "2026-11-30 12:22"
   ],
   "GIG-DUD-2": [
    14601,
@@ -3421,8 +3450,8 @@
    "2026-11-28 12:00"
   ],
   "GIG-KZN-2": [
-   15246,
-   "2026-11-28 12:00"
+   12364,
+   "2026-11-30 12:22"
   ],
   "GIG-WKJ-2": [
    31407,
@@ -3847,9 +3876,25 @@
   "GIG-HND-3": [
    7140,
    "2026-11-28 18:00"
+  ],
+  "GRU-OPO-2": [
+   3899,
+   "2026-11-30 12:22"
+  ],
+  "GRU-OPO-3": [
+   3899,
+   "2026-11-30 12:22"
+  ],
+  "GRU-MXP-3": [
+   3981,
+   "2026-11-30 12:22"
+  ],
+  "GIG-BWI-2": [
+   4094,
+   "2026-11-30 12:22"
   ]
  },
  "promos_fila": [],
- "rodadas": 58,
+ "rodadas": 59,
  "vigilia_resumo": "2026-11-30"
 }
