@@ -33141,3 +33141,936 @@ coletado_em,origem,destino,ida,volta,preco,cia,paradas,fonte,faixa_baixa,faixa_a
 2026-12-01 07:48,GRU,KZN,2027-01-25,,6205,Turkish Airlines,1,explorar,,,Cazã,Ásia,economica,ida
 2026-12-01 07:48,GRU,GPS,2027-02-28,,10541,Aeromexico e LATAM,2,explorar,,,Ilha de Baltra,América do Sul,economica,ida
 2026-12-01 07:48,GRU,WKJ,2026-12-17,,10164,ANA e United,2,explorar,,,Wakkanai,Ásia,economica,ida
+2026-12-01 13:16,GIG,BOG,2026-12-31,2027-01-04,3868,LATAM,1,google,2600,3850,,,economica,iv
+2026-12-01 13:16,GIG,CTG,2027-01-01,2027-01-06,4778,Avianca,1,google,3350,5200,,,economica,iv
+2026-12-01 13:16,GIG,MIA,2027-01-02,2027-01-12,11295,Avianca,1,google,3400,7500,,,economica,iv
+2026-12-01 13:16,GIG,MCO,2027-01-03,2027-01-06,9704,Air Canada,1,google,3100,7100,,,economica,iv
+2026-12-01 13:16,GIG,JFK,2027-01-04,2027-01-08,12799,Avianca,1,google,3300,8600,,,economica,iv
+2026-12-01 13:16,GIG,LAX,2027-01-05,2027-01-10,8889,COPA,1,google,3250,8600,,,economica,iv
+2026-12-01 13:16,GIG,YYZ,2027-01-06,2027-01-16,7582,Gol + Avianca,2,google,3800,8900,,,economica,iv
+2026-12-01 13:16,GIG,MEX,2026-12-08,2026-12-11,5413,Gol + Avianca,2,google,4200,5500,,,economica,iv
+2026-12-01 13:16,GIG,CUN,2026-12-09,2026-12-13,5627,Gol + Avianca,2,google,3900,6200,,,economica,iv
+2026-12-01 13:16,GIG,PUJ,2026-12-10,2026-12-15,4219,COPA,1,google,3800,5700,,,economica,iv
+2026-12-01 13:16,GIG,LIS,2026-12-11,2026-12-21,7074,Air France + KLM,2,google,5500,7400,,,economica,iv
+2026-12-01 13:16,GIG,MAD,2026-12-13,2026-12-17,7959,Air France,1,google,5800,7900,,,economica,iv
+2026-12-01 13:16,GIG,BCN,2026-12-14,2026-12-19,7620,Air France + KLM,2,google,5900,8100,,,economica,iv
+2026-12-01 13:16,GIG,CDG,2026-12-15,2026-12-25,6627,Gol + Air France,1,google,5900,7800,,,economica,iv
+2026-12-01 13:16,GIG,FCO,2026-12-16,2026-12-19,7752,Tap Air Portugal,1,google,5400,7400,,,economica,iv
+2026-12-01 13:16,GIG,LHR,2026-12-17,2026-12-21,7942,Air France,1,google,5500,8900,,,economica,iv
+2026-12-01 13:16,GIG,AMS,2026-12-18,2026-12-23,8335,Air France + KLM,1,google,5900,8100,,,economica,iv
+2026-12-01 13:16,GIG,FRA,2026-12-19,2026-12-29,7527,LATAM,2,google,6100,8200,,,economica,iv
+2026-12-01 13:16,GIG,DXB,2026-12-20,2026-12-23,11119,Air France,1,google,6500,9100,,,economica,iv
+2026-12-01 13:16,GIG,NRT,2026-12-21,2026-12-25,13183,Air France + JAL,2,google,9900,15000,,,economica,iv
+2026-12-01 13:16,GIG,BKK,2026-12-22,2026-12-27,12689,Gol + Emirates,2,google,9700,15500,,,economica,iv
+2026-12-01 13:16,GIG,JNB,2026-12-23,2027-01-02,7258,LATAM,2,google,5000,9200,,,economica,iv
+2026-12-01 13:16,GIG,SYD,2026-12-24,2026-12-27,13326,Iberia + Qatar Airways + Virgin Australia,2,google,11000,17500,,,economica,iv
+2026-12-01 13:16,CNF,GRU,2027-01-16,2027-01-19,684,Gol,0,google,480,1200,,,economica,iv
+2026-12-01 13:16,CNF,GIG,2027-01-17,2027-01-21,771,Gol,1,google,385,1150,,,economica,iv
+2026-12-01 13:16,CNF,SSA,2027-01-18,2027-01-23,1305,LATAM,1,google,950,1700,,,economica,iv
+2026-12-01 13:16,CNF,REC,2027-01-19,2027-01-29,1932,LATAM,1,google,1300,2050,,,economica,iv
+2026-12-01 13:16,CNF,FOR,2027-01-20,2027-01-23,1407,LATAM,1,google,1200,1850,,,economica,iv
+2026-12-01 13:16,CNF,NAT,2027-01-21,2027-01-25,1823,LATAM,1,google,1400,2750,,,economica,iv
+2026-12-01 13:16,CNF,GIG,2027-04-22,2027-04-26,645,Gol,0,explorar,,,Rio de Janeiro,Brasil,economica,iv
+2026-12-01 13:16,CNF,LIS,2027-02-25,2027-03-01,4861,Gol e LATAM,1,explorar,,,Lisboa,Europa,economica,iv
+2026-12-01 13:16,CNF,BOS,2027-02-18,2027-02-22,4145,COPA,1,explorar,,,Boston,América do Norte,economica,iv
+2026-12-01 13:16,CNF,LAX,2027-03-11,2027-03-15,4705,COPA e LATAM,1,explorar,,,Los Angeles,América do Norte,economica,iv
+2026-12-01 13:16,CNF,SIN,2027-04-08,2027-04-12,9441,LATAM e Lufthansa,2,explorar,,,Singapura,Ásia,economica,iv
+2026-12-01 13:16,CNF,CDG,2027-02-19,2027-02-21,4660,LATAM,1,explorar,,,Paris,Europa,economica,iv
+2026-12-01 13:16,CNF,LHR,2027-02-25,2027-03-01,4851,LATAM e Tap Air Portugal,1,explorar,,,Londres,Europa,economica,iv
+2026-12-01 13:16,CNF,JFK,2027-02-18,2027-02-22,4571,"Aeromexico, COPA e Gol",2,explorar,,,Nova Iorque,América do Norte,economica,iv
+2026-12-01 13:16,CNF,FCO,2027-02-18,2027-02-22,4894,LATAM e Tap Air Portugal,1,explorar,,,Roma,Europa,economica,iv
+2026-12-01 13:16,CNF,BCN,2027-03-11,2027-03-14,4644,LATAM,1,explorar,,,Barcelona,Europa,economica,iv
+2026-12-01 13:16,CNF,SFO,2027-02-25,2027-02-28,4722,COPA,1,explorar,,,São Francisco,América do Norte,economica,iv
+2026-12-01 13:16,CNF,AMS,2027-03-04,2027-03-07,4515,LATAM e Tap Air Portugal,1,explorar,,,Amsterdã,Europa,economica,iv
+2026-12-01 13:16,CNF,DXB,2027-03-18,2027-03-22,5342,LATAM e Qatar Airways,2,explorar,,,Dubai,Oriente Médio,economica,iv
+2026-12-01 13:16,CNF,VCE,2027-02-18,2027-02-22,5146,"Azul, Tap Air Portugal e Air Europa",2,explorar,,,Veneza,Europa,economica,iv
+2026-12-01 13:16,CNF,ORD,2027-02-11,2027-02-15,4283,COPA,1,explorar,,,Chicago,América do Norte,economica,iv
+2026-12-01 13:16,CNF,IAD,2027-02-25,2027-03-01,4051,Avianca e Gol,2,explorar,,,"Washington, D.C.",América do Norte,economica,iv
+2026-12-01 13:16,CNF,HKG,2027-02-04,2027-02-08,9937,Azul e Ethiopian,2,explorar,,,Hong Kong,Ásia,economica,iv
+2026-12-01 13:16,CNF,NRT,2027-01-23,2027-01-25,7678,"Iberia, JAL e LATAM",2,explorar,,,Tóquio,Ásia,economica,iv
+2026-12-01 13:16,CNF,DMK,2027-04-29,2027-05-02,10199,"Azul, Emirates, flydubai e Gol",2,explorar,,,Bangkok,Ásia,economica,iv
+2026-12-01 13:16,CNF,BER,2027-02-18,2027-02-22,5217,Tap Air Portugal,1,explorar,,,Berlim,Europa,economica,iv
+2026-12-01 13:16,CNF,LAS,2027-05-20,2027-05-24,5554,COPA,1,explorar,,,Las Vegas,América do Norte,economica,iv
+2026-12-01 13:16,CNF,FLR,2026-12-10,2026-12-14,6663,Gol e KLM,2,explorar,,,Florença,Europa,economica,iv
+2026-12-01 13:16,CNF,EDI,2027-02-25,2027-03-01,7267,Gol e KLM,2,explorar,,,Edimburgo,Europa,economica,iv
+2026-12-01 13:16,CNF,SYD,2027-02-18,2027-02-21,9392,"LATAM, Qatar Airways e Virgin Australia",2,explorar,,,Sydney,Oceania,economica,iv
+2026-12-01 13:16,CNF,MIA,2027-02-18,2027-02-21,3473,COPA,1,explorar,,,Miami,América do Norte,economica,iv
+2026-12-01 13:16,CNF,PRG,2026-12-10,2026-12-14,7965,"Air France, Gol e KLM",2,explorar,,,Praga,Europa,economica,iv
+2026-12-01 13:16,CNF,MAD,2027-02-18,2027-02-21,4545,LATAM,1,explorar,,,Madrid,Europa,economica,iv
+2026-12-01 13:16,CNF,ATH,2027-02-11,2027-02-14,5338,Tap Air Portugal,1,explorar,,,Atenas,Europa,economica,iv
+2026-12-01 13:16,CNF,IST,2027-02-18,2027-02-22,8212,LATAM e Qatar Airways,2,explorar,,,Istambul,Europa,economica,iv
+2026-12-01 13:16,CNF,VIE,2027-04-01,2027-04-05,5980,Tap Air Portugal,1,explorar,,,Viena,Europa,economica,iv
+2026-12-01 13:16,CNF,BUD,2026-12-10,2026-12-14,7984,"Air France, Gol e KLM",2,explorar,,,Budapeste,Europa,economica,iv
+2026-12-01 13:16,CNF,SAN,2027-01-21,2027-01-25,5649,Delta e Gol,2,explorar,,,San Diego,América do Norte,economica,iv
+2026-12-01 13:16,CNF,SEA,2027-02-25,2027-03-01,6135,"Delta, Gol e LATAM",2,explorar,,,Seattle,América do Norte,economica,iv
+2026-12-01 13:16,CNF,CPT,2027-04-15,2027-04-19,7599,LATAM e South African,2,explorar,,,Cidade do Cabo,África,economica,iv
+2026-12-01 13:16,CNF,MLA,2026-12-10,2026-12-14,7572,"Air France, Gol e KM Malta Airlines",2,explorar,,,Malta,Europa,economica,iv
+2026-12-01 13:16,CNF,JTR,2026-12-10,2026-12-14,10859,"Aegean, Gol, LATAM e Lufthansa",3,explorar,,,Santorini,Europa,economica,iv
+2026-12-01 13:16,CNF,MEL,2027-02-18,2027-02-22,10909,LATAM e Qatar Airways,2,explorar,,,Melbourne,Oceania,economica,iv
+2026-12-01 13:16,CNF,DUB,2027-02-26,2027-03-01,5268,Tap Air Portugal,1,explorar,,,Dublin,Europa,economica,iv
+2026-12-01 13:16,CNF,YYZ,2027-03-04,2027-03-07,4875,"Avianca, Gol e United",2,explorar,,,Toronto,América do Norte,economica,iv
+2026-12-01 13:16,CNF,YVR,2027-03-25,2027-03-29,5165,"Air Canada, Azul, Gol e United",2,explorar,,,Vancouver,América do Norte,economica,iv
+2026-12-01 13:16,CNF,CPH,2027-03-11,2027-03-15,5206,Gol e KLM,2,explorar,,,Copenhague,Europa,economica,iv
+2026-12-01 13:16,CNF,MRU,2026-12-17,2026-12-21,14125,Azul e ITA,2,explorar,,,Ilha Maurícia,África,economica,iv
+2026-12-01 13:16,CNF,YUL,2027-03-11,2027-03-14,4850,"Air Canada, Azul, Avianca, Gol e United",3,explorar,,,Montreal,América do Norte,economica,iv
+2026-12-01 13:16,CNF,BOM,2026-12-17,2026-12-21,12979,"Azul, Ethiopian e LATAM",2,explorar,,,Mumbai,Ásia,economica,iv
+2026-12-01 13:16,CNF,AEP,2027-04-23,2027-04-26,2623,Aerolineas Argentinas e Gol,1,explorar,,,Buenos Aires,América do Sul,economica,iv
+2026-12-01 13:16,CNF,PER,2027-02-11,2027-02-15,13869,LATAM e Qantas,3,explorar,,,Perth,Oceania,economica,iv
+2026-12-01 13:16,CNF,KIX,2026-12-31,2027-01-04,15520,"Azul, Emirates, Ethiopian e Korean Air",3,explorar,,,Osaka,Ásia,economica,iv
+2026-12-01 13:16,CNF,YQB,2026-12-17,2026-12-21,16798,Air Canada e Gol,3,explorar,,,Quebec,América do Norte,economica,iv
+2026-12-01 13:16,CNF,ZQN,2026-12-17,2026-12-21,20914,"LATAM, Air New Zealand e Qantas",3,explorar,,,Queenstown,Oceania,economica,iv
+2026-12-01 13:16,CNF,HNL,2027-02-25,2027-03-01,6357,"Delta, Gol e LATAM",2,explorar,,,Honolulu,América do Norte,economica,iv
+2026-12-01 13:16,CNF,JNB,2027-03-04,2027-03-08,5909,Azul e Ethiopian,2,explorar,,,Johanesburgo,África,economica,iv
+2026-12-01 13:16,CNF,LIH,2026-12-17,2026-12-21,11173,"Alaska, COPA, Gol e United",3,explorar,,,Kauai,América do Norte,economica,iv
+2026-12-01 13:16,CNF,LIM,2027-04-29,2027-05-03,3088,LATAM,1,explorar,,,Lima,América do Sul,economica,iv
+2026-12-01 13:16,CNF,ANC,2027-01-28,2027-02-01,6898,COPA e United,2,explorar,,,Anchorage,América do Norte,economica,iv
+2026-12-01 13:16,CNF,BOB,2026-12-03,2026-12-07,14759,"COPA, Air Tahiti Nui e Air Tahiti",4,explorar,,,Bora Bora,Oceania,economica,iv
+2026-12-01 13:16,CNF,CGK,2027-01-21,2027-01-25,12031,"Azul, Emirates e Gol",2,explorar,,,Jacarta,Ásia,economica,iv
+2026-12-01 13:16,CNF,PPT,2026-12-17,2026-12-21,32461,"Azul, Gol e United",3,explorar,,,Taiti,Oceania,economica,iv
+2026-12-01 13:16,CNF,FAI,2026-12-17,2026-12-21,15308,"Alaska, COPA e LATAM",3,explorar,,,Fairbanks,América do Norte,economica,iv
+2026-12-01 13:16,CNF,SSA,2026-12-11,2026-12-13,1865,Gol,1,explorar,,,Salvador,Brasil,economica,iv
+2026-12-01 13:16,CNF,DUD,2026-12-17,2026-12-21,31515,"Jetstar, LATAM e Air New Zealand",3,explorar,,,Dunedin,Oceania,economica,iv
+2026-12-01 13:16,CNF,USH,2027-04-17,2027-04-19,4061,Aerolineas Argentinas e Gol,2,explorar,,,Ushuaia,América do Sul,economica,iv
+2026-12-01 13:16,CNF,FTE,2027-03-11,2027-03-15,4006,Aerolineas Argentinas e Gol,2,explorar,,,El Calafate,América do Sul,economica,iv
+2026-12-01 13:16,CNF,SEZ,2026-12-17,2026-12-21,10746,"Azul, Ethiopian e LATAM",2,explorar,,,Ilha de Mahé,África,economica,iv
+2026-12-01 13:16,CNF,UBN,2026-12-03,2026-12-06,74899,"Gol, Korean Air, Lufthansa, MIAT e United",3,explorar,,,Ulan Bator,Ásia,economica,iv
+2026-12-01 13:16,CNF,HRB,2026-12-17,2026-12-21,21987,"Air China, China Southern, LATAM, Lufthansa e Qatar Airways",3,explorar,,,Harbin,Ásia,economica,iv
+2026-12-01 13:16,CNF,NQZ,2026-12-17,2026-12-21,15386,LATAM e Turkish Airlines,2,explorar,,,Astana,Ásia,economica,iv
+2026-12-01 13:16,CNF,KZN,2026-12-17,2026-12-21,16578,"Azul, Emirates, flydubai e Gol",2,explorar,,,Cazã,Ásia,economica,iv
+2026-12-01 13:16,CNF,GPS,2026-12-03,2026-12-06,5053,LATAM,3,explorar,,,Ilha de Baltra,América do Sul,economica,iv
+2026-12-01 13:16,CNF,WKJ,2026-12-17,2026-12-21,27278,"Emirates, Gol e ANA",3,explorar,,,Wakkanai,Ásia,economica,iv
+2026-12-01 13:16,CNF,LIS,2027-02-26,2027-03-06,4311,Gol,1,explorar,,,Lisboa,Europa,economica,iv
+2026-12-01 13:16,CNF,BOS,2027-02-08,2027-02-17,4145,COPA,1,explorar,,,Boston,América do Norte,economica,iv
+2026-12-01 13:16,CNF,LAX,2027-05-15,2027-05-24,4844,COPA,1,explorar,,,Los Angeles,América do Norte,economica,iv
+2026-12-01 13:16,CNF,SIN,2027-04-12,2027-04-21,9128,"LATAM, Lufthansa e Singapore Airlines",2,explorar,,,Singapura,Ásia,economica,iv
+2026-12-01 13:16,CNF,CDG,2027-02-11,2027-02-17,4660,LATAM,1,explorar,,,Paris,Europa,economica,iv
+2026-12-01 13:16,CNF,LHR,2027-02-25,2027-03-03,4851,LATAM e Tap Air Portugal,1,explorar,,,Londres,Europa,economica,iv
+2026-12-01 13:16,CNF,JFK,2027-02-08,2027-02-16,3815,COPA,1,explorar,,,Nova Iorque,América do Norte,economica,iv
+2026-12-01 13:16,CNF,FCO,2027-02-11,2027-02-18,4759,LATAM,1,explorar,,,Roma,Europa,economica,iv
+2026-12-01 13:16,CNF,BCN,2027-03-07,2027-03-13,4311,LATAM,1,explorar,,,Barcelona,Europa,economica,iv
+2026-12-01 13:16,CNF,SFO,2027-01-28,2027-02-06,4722,COPA,1,explorar,,,São Francisco,América do Norte,economica,iv
+2026-12-01 13:16,CNF,AMS,2027-02-15,2027-02-23,4515,LATAM e Tap Air Portugal,1,explorar,,,Amsterdã,Europa,economica,iv
+2026-12-01 13:16,CNF,DXB,2027-03-25,2027-04-01,5342,LATAM e Qatar Airways,2,explorar,,,Dubai,Oriente Médio,economica,iv
+2026-12-01 13:16,CNF,VCE,2027-03-27,2027-04-02,5264,Azul e Air Europa,2,explorar,,,Veneza,Europa,economica,iv
+2026-12-01 13:16,CNF,ORD,2027-05-27,2027-06-02,4145,COPA,1,explorar,,,Chicago,América do Norte,economica,iv
+2026-12-01 13:16,CNF,IAD,2027-02-25,2027-03-03,4051,Avianca e Gol,2,explorar,,,"Washington, D.C.",América do Norte,economica,iv
+2026-12-01 13:16,CNF,HKG,2027-02-26,2027-03-05,9743,Emirates e Gol,2,explorar,,,Hong Kong,Ásia,economica,iv
+2026-12-01 13:16,CNF,HND,2027-01-24,2027-02-02,7756,Azul e ITA,2,explorar,,,Tóquio,Ásia,economica,iv
+2026-12-01 13:16,CNF,BKK,2027-02-21,2027-03-02,8423,Azul e ITA,2,explorar,,,Bangkok,Ásia,economica,iv
+2026-12-01 13:16,CNF,BER,2027-02-11,2027-02-19,5228,Tap Air Portugal,1,explorar,,,Berlim,Europa,economica,iv
+2026-12-01 13:16,CNF,LAS,2027-03-25,2027-04-02,5554,COPA,1,explorar,,,Las Vegas,América do Norte,economica,iv
+2026-12-01 13:16,CNF,FLR,2027-01-25,2027-02-01,6827,Tap Air Portugal,1,explorar,,,Florença,Europa,economica,iv
+2026-12-01 13:16,CNF,EDI,2027-02-22,2027-03-02,6340,Gol e KLM,2,explorar,,,Edimburgo,Europa,economica,iv
+2026-12-01 13:16,CNF,SYD,2027-03-01,2027-03-10,8987,"LATAM, Qatar Airways e Virgin Australia",2,explorar,,,Sydney,Oceania,economica,iv
+2026-12-01 13:16,CNF,MIA,2027-02-15,2027-02-21,3473,COPA,1,explorar,,,Miami,América do Norte,economica,iv
+2026-12-01 13:16,CNF,PRG,2027-01-29,2027-02-04,6507,Tap Air Portugal,1,explorar,,,Praga,Europa,economica,iv
+2026-12-01 13:16,CNF,MAD,2027-02-07,2027-02-16,4834,Tap Air Portugal,1,explorar,,,Madrid,Europa,economica,iv
+2026-12-01 13:16,CNF,ATH,2027-02-11,2027-02-18,5338,Tap Air Portugal,1,explorar,,,Atenas,Europa,economica,iv
+2026-12-01 13:16,CNF,IST,2027-02-15,2027-02-22,7375,LATAM e Lufthansa,2,explorar,,,Istambul,Europa,economica,iv
+2026-12-01 13:16,CNF,VIE,2027-03-12,2027-03-20,5780,Tap Air Portugal,1,explorar,,,Viena,Europa,economica,iv
+2026-12-01 13:16,CNF,BUD,2026-12-24,2026-12-31,7278,LATAM e Lufthansa,2,explorar,,,Budapeste,Europa,economica,iv
+2026-12-01 13:16,CNF,SAN,2027-01-29,2027-02-05,5198,COPA,1,explorar,,,San Diego,América do Norte,economica,iv
+2026-12-01 13:16,CNF,SEA,2027-03-22,2027-03-30,6135,"Delta, Gol e LATAM",2,explorar,,,Seattle,América do Norte,economica,iv
+2026-12-01 13:16,CNF,CPT,2027-04-30,2027-05-06,4999,LATAM,1,explorar,,,Cidade do Cabo,África,economica,iv
+2026-12-01 13:16,CNF,MLA,2027-04-11,2027-04-20,5981,"Air France, Gol e KM Malta Airlines",2,explorar,,,Malta,Europa,economica,iv
+2026-12-01 13:16,CNF,JTR,2027-02-11,2027-02-18,9143,"Aegean, Gol, LATAM e Lufthansa",3,explorar,,,Santorini,Europa,economica,iv
+2026-12-01 13:16,CNF,MEL,2027-02-21,2027-03-01,9464,"LATAM, Qatar Airways e Virgin Australia",2,explorar,,,Melbourne,Oceania,economica,iv
+2026-12-01 13:16,CNF,DUB,2027-02-26,2027-03-04,5268,Tap Air Portugal,1,explorar,,,Dublin,Europa,economica,iv
+2026-12-01 13:16,CNF,YYZ,2027-03-11,2027-03-17,4875,"Avianca, Gol e United",2,explorar,,,Toronto,América do Norte,economica,iv
+2026-12-01 13:16,CNF,YVR,2027-02-22,2027-03-01,5165,"Air Canada, Azul e United",2,explorar,,,Vancouver,América do Norte,economica,iv
+2026-12-01 13:16,CNF,CPH,2027-03-05,2027-03-11,5734,Gol e KLM,2,explorar,,,Copenhague,Europa,economica,iv
+2026-12-01 13:16,CNF,MSY,2026-12-24,2026-12-30,6474,American e Gol,2,explorar,,,Nova Orleans,América do Norte,economica,iv
+2026-12-01 13:16,CNF,MRU,2026-12-03,2026-12-09,17143,"Gol, LATAM e South African",2,explorar,,,Ilha Maurícia,África,economica,iv
+2026-12-01 13:16,CNF,YUL,2027-02-27,2027-03-05,4845,"Air Canada, Avianca, Gol e United",2,explorar,,,Montreal,América do Norte,economica,iv
+2026-12-01 13:16,CNF,BOM,2026-12-03,2026-12-09,15455,Air France e Gol,2,explorar,,,Mumbai,Ásia,economica,iv
+2026-12-01 13:16,CNF,GIG,2027-04-22,2027-04-28,645,Gol,0,explorar,,,Rio de Janeiro,Brasil,economica,iv
+2026-12-01 13:16,CNF,AEP,2027-05-09,2027-05-18,2623,Aerolineas Argentinas e Gol,1,explorar,,,Buenos Aires,América do Sul,economica,iv
+2026-12-01 13:16,CNF,PER,2027-02-22,2027-02-28,12071,"Gol, LATAM e South African",2,explorar,,,Perth,Oceania,economica,iv
+2026-12-01 13:16,CNF,KIX,2026-12-25,2026-12-31,14047,"Azul, LATAM e Turkish Airlines",2,explorar,,,Osaka,Ásia,economica,iv
+2026-12-01 13:16,CNF,HNL,2027-03-08,2027-03-16,6768,COPA e United,2,explorar,,,Honolulu,América do Norte,economica,iv
+2026-12-01 13:16,CNF,JNB,2027-03-27,2027-04-02,4444,LATAM,1,explorar,,,Johanesburgo,África,economica,iv
+2026-12-01 13:16,CNF,LIH,2026-12-03,2026-12-09,21703,American e Gol,3,explorar,,,Kauai,América do Norte,economica,iv
+2026-12-01 13:16,CNF,LIM,2027-04-05,2027-04-11,3087,LATAM,1,explorar,,,Lima,América do Sul,economica,iv
+2026-12-01 13:16,CNF,ANC,2027-01-29,2027-02-05,6759,COPA e United,2,explorar,,,Anchorage,América do Norte,economica,iv
+2026-12-01 13:16,CNF,BOB,2026-12-07,2026-12-14,22446,"COPA, Air Tahiti Nui e Air Tahiti",4,explorar,,,Bora Bora,Oceania,economica,iv
+2026-12-01 13:16,CNF,CGK,2027-01-22,2027-01-28,10894,Emirates e LATAM,2,explorar,,,Jacarta,Ásia,economica,iv
+2026-12-01 13:16,CNF,FAI,2026-12-03,2026-12-09,18381,Alaska e LATAM,3,explorar,,,Fairbanks,América do Norte,economica,iv
+2026-12-01 13:16,CNF,SSA,2026-12-20,2026-12-26,1635,Gol,1,explorar,,,Salvador,Brasil,economica,iv
+2026-12-01 13:16,CNF,USH,2027-05-20,2027-05-26,3907,Aerolineas Argentinas e Gol,2,explorar,,,Ushuaia,América do Sul,economica,iv
+2026-12-01 13:16,CNF,FTE,2027-02-12,2027-02-18,3959,Gol,2,explorar,,,El Calafate,América do Sul,economica,iv
+2026-12-01 13:16,CNF,UBN,2026-12-03,2026-12-09,63026,"Gol, Lufthansa e MIAT",2,explorar,,,Ulan Bator,Ásia,economica,iv
+2026-12-01 13:16,CNF,HRB,2026-12-03,2026-12-09,41185,Air China e LATAM,3,explorar,,,Harbin,Ásia,economica,iv
+2026-12-01 13:16,CNF,KZN,2026-12-03,2026-12-09,18162,LATAM e Turkish Airlines,2,explorar,,,Cazã,Ásia,economica,iv
+2026-12-01 13:16,CNF,GPS,2026-12-03,2026-12-09,4953,LATAM,3,explorar,,,Ilha de Baltra,América do Sul,economica,iv
+2026-12-01 13:16,CNF,LIS,2027-02-22,2027-03-08,4820,Gol e LATAM,1,explorar,,,Lisboa,Europa,economica,iv
+2026-12-01 13:16,CNF,BOS,2027-02-01,2027-02-17,4145,COPA,1,explorar,,,Boston,América do Norte,economica,iv
+2026-12-01 13:16,CNF,LAX,2027-05-03,2027-05-16,4844,COPA,1,explorar,,,Los Angeles,América do Norte,economica,iv
+2026-12-01 13:16,CNF,SIN,2026-12-03,2026-12-16,11849,Air France e Gol,2,explorar,,,Singapura,Ásia,economica,iv
+2026-12-01 13:16,CNF,CDG,2027-02-01,2027-02-17,4660,LATAM,1,explorar,,,Paris,Europa,economica,iv
+2026-12-01 13:16,CNF,LHR,2027-02-25,2027-03-10,4851,LATAM e Tap Air Portugal,1,explorar,,,Londres,Europa,economica,iv
+2026-12-01 13:16,CNF,JFK,2027-02-01,2027-02-16,3815,COPA,1,explorar,,,Nova Iorque,América do Norte,economica,iv
+2026-12-01 13:16,CNF,FCO,2027-02-08,2027-02-22,4987,LATAM,1,explorar,,,Roma,Europa,economica,iv
+2026-12-01 13:16,CNF,BCN,2027-03-07,2027-03-23,4311,LATAM,1,explorar,,,Barcelona,Europa,economica,iv
+2026-12-01 13:16,CNF,SFO,2027-01-21,2027-02-06,4722,COPA,1,explorar,,,São Francisco,América do Norte,economica,iv
+2026-12-01 13:16,CNF,AMS,2027-02-01,2027-02-17,4515,LATAM e Tap Air Portugal,1,explorar,,,Amsterdã,Europa,economica,iv
+2026-12-01 13:16,CNF,DXB,2027-03-18,2027-04-01,5342,LATAM e Qatar Airways,2,explorar,,,Dubai,Oriente Médio,economica,iv
+2026-12-01 13:16,CNF,VCE,2027-01-25,2027-02-09,6591,"Azul, Gol e Air Europa",2,explorar,,,Veneza,Europa,economica,iv
+2026-12-01 13:16,CNF,ORD,2027-05-27,2027-06-09,4145,COPA,1,explorar,,,Chicago,América do Norte,economica,iv
+2026-12-01 13:16,CNF,IAD,2027-04-23,2027-05-07,4000,COPA,1,explorar,,,"Washington, D.C.",América do Norte,economica,iv
+2026-12-01 13:16,CNF,HKG,2026-12-03,2026-12-16,13491,LATAM e Qatar Airways,2,explorar,,,Hong Kong,Ásia,economica,iv
+2026-12-01 13:16,CNF,HND,2026-12-10,2026-12-24,7753,Azul e ITA,2,explorar,,,Tóquio,Ásia,economica,iv
+2026-12-01 13:16,CNF,BKK,2027-02-15,2027-03-02,8423,Azul e ITA,2,explorar,,,Bangkok,Ásia,economica,iv
+2026-12-01 13:16,CNF,BER,2027-02-11,2027-02-25,5228,Tap Air Portugal,1,explorar,,,Berlim,Europa,economica,iv
+2026-12-01 13:16,CNF,LAS,2026-12-11,2026-12-24,5408,American e Gol,2,explorar,,,Las Vegas,América do Norte,economica,iv
+2026-12-01 13:16,CNF,FLR,2026-12-03,2026-12-16,7124,"Air France, Gol e KLM",2,explorar,,,Florença,Europa,economica,iv
+2026-12-01 13:16,CNF,EDI,2027-02-07,2027-02-20,6806,Gol e KLM,2,explorar,,,Edimburgo,Europa,economica,iv
+2026-12-01 13:16,CNF,SYD,2027-02-22,2027-03-10,8987,"LATAM, Qatar Airways e Virgin Australia",2,explorar,,,Sydney,Oceania,economica,iv
+2026-12-01 13:16,CNF,MIA,2027-02-15,2027-02-28,3473,COPA,1,explorar,,,Miami,América do Norte,economica,iv
+2026-12-01 13:16,CNF,PRG,2027-01-25,2027-02-08,6545,Tap Air Portugal,1,explorar,,,Praga,Europa,economica,iv
+2026-12-01 13:16,CNF,MAD,2027-02-07,2027-02-20,4727,LATAM e Tap Air Portugal,1,explorar,,,Madrid,Europa,economica,iv
+2026-12-01 13:16,CNF,ATH,2027-02-11,2027-02-25,5338,Tap Air Portugal,1,explorar,,,Atenas,Europa,economica,iv
+2026-12-01 13:16,CNF,IST,2027-02-08,2027-02-22,7153,LATAM e Lufthansa,2,explorar,,,Istambul,Europa,economica,iv
+2026-12-01 13:16,CNF,VIE,2027-03-11,2027-03-24,6307,"LATAM, Lufthansa e Austrian",2,explorar,,,Viena,Europa,economica,iv
+2026-12-01 13:16,CNF,BUD,2027-02-11,2027-02-25,7304,LATAM e Lufthansa,2,explorar,,,Budapeste,Europa,economica,iv
+2026-12-01 13:16,CNF,SAN,2026-12-03,2026-12-16,8952,COPA e United,2,explorar,,,San Diego,América do Norte,economica,iv
+2026-12-01 13:16,CNF,SEA,2026-12-10,2026-12-24,5713,Delta e Gol,2,explorar,,,Seattle,América do Norte,economica,iv
+2026-12-01 13:16,CNF,CPT,2027-04-30,2027-05-13,4999,LATAM,1,explorar,,,Cidade do Cabo,África,economica,iv
+2026-12-01 13:16,CNF,MLA,2027-04-19,2027-05-05,6666,"Air France, Gol, KLM e KM Malta Airlines",2,explorar,,,Malta,Europa,economica,iv
+2026-12-01 13:16,CNF,JTR,2026-12-03,2026-12-16,11372,"Aegean, Gol, LATAM e Lufthansa",3,explorar,,,Santorini,Europa,economica,iv
+2026-12-01 13:16,CNF,MEL,2026-12-03,2026-12-16,19205,LATAM,2,explorar,,,Melbourne,Oceania,economica,iv
+2026-12-01 13:16,CNF,DUB,2027-02-26,2027-03-12,5268,Tap Air Portugal,1,explorar,,,Dublin,Europa,economica,iv
+2026-12-01 13:16,CNF,YYZ,2027-03-11,2027-03-24,4875,"Avianca, Gol e United",2,explorar,,,Toronto,América do Norte,economica,iv
+2026-12-01 13:16,CNF,YVR,2027-03-07,2027-03-22,5160,"Air Canada, Azul, Gol e United",2,explorar,,,Vancouver,América do Norte,economica,iv
+2026-12-01 13:16,CNF,CPH,2026-12-03,2026-12-16,8237,"Gol, KLM e Scandinavian Airlines",2,explorar,,,Copenhague,Europa,economica,iv
+2026-12-01 13:16,CNF,MSY,2026-12-03,2026-12-16,12928,Delta e LATAM,2,explorar,,,Nova Orleans,América do Norte,economica,iv
+2026-12-01 13:16,CNF,MRU,2026-12-03,2026-12-16,19502,"Gol, LATAM e South African",2,explorar,,,Ilha Maurícia,África,economica,iv
+2026-12-01 13:16,CNF,YUL,2027-02-18,2027-03-05,4850,"Avianca, Gol e United",3,explorar,,,Montreal,América do Norte,economica,iv
+2026-12-01 13:16,CNF,BOM,2026-12-03,2026-12-16,13579,Air France e Gol,2,explorar,,,Mumbai,Ásia,economica,iv
+2026-12-01 13:16,CNF,GIG,2027-04-22,2027-05-05,645,Gol,0,explorar,,,Rio de Janeiro,Brasil,economica,iv
+2026-12-01 13:16,CNF,AEP,2027-05-16,2027-06-01,2634,LATAM,1,explorar,,,Buenos Aires,América do Sul,economica,iv
+2026-12-01 13:16,CNF,PER,2026-12-03,2026-12-16,22054,LATAM e Qatar Airways,2,explorar,,,Perth,Oceania,economica,iv
+2026-12-01 13:16,CNF,KIX,2026-12-03,2026-12-16,11716,Air France e Gol,2,explorar,,,Osaka,Ásia,economica,iv
+2026-12-01 13:16,CNF,YQB,2026-12-03,2026-12-16,13450,"Air Canada, Gol e LATAM",2,explorar,,,Quebec,América do Norte,economica,iv
+2026-12-01 13:16,CNF,ZQN,2026-12-03,2026-12-16,23125,"LATAM, Air New Zealand e Qantas",3,explorar,,,Queenstown,Oceania,economica,iv
+2026-12-01 13:16,CNF,HNL,2026-12-03,2026-12-16,10281,COPA e United,2,explorar,,,Honolulu,América do Norte,economica,iv
+2026-12-01 13:16,CNF,JNB,2027-02-27,2027-03-12,4444,LATAM,1,explorar,,,Johanesburgo,África,economica,iv
+2026-12-01 13:16,CNF,LIH,2026-12-03,2026-12-16,18772,American e Gol,3,explorar,,,Kauai,América do Norte,economica,iv
+2026-12-01 13:16,CNF,LIM,2027-05-29,2027-06-14,3107,LATAM,1,explorar,,,Lima,América do Sul,economica,iv
+2026-12-01 13:16,CNF,ANC,2026-12-03,2026-12-16,21630,"Azul, Gol e United",2,explorar,,,Anchorage,América do Norte,economica,iv
+2026-12-01 13:16,CNF,CGK,2026-12-03,2026-12-16,13709,LATAM e Qatar Airways,2,explorar,,,Jacarta,Ásia,economica,iv
+2026-12-01 13:16,CNF,FAI,2026-12-03,2026-12-16,11310,"Alaska, COPA e United",3,explorar,,,Fairbanks,América do Norte,economica,iv
+2026-12-01 13:16,CNF,SSA,2027-05-31,2027-06-15,1040,Gol,1,explorar,,,Salvador,Brasil,economica,iv
+2026-12-01 13:16,CNF,DUD,2026-12-03,2026-12-16,26731,"LATAM, Air New Zealand e Qantas",4,explorar,,,Dunedin,Oceania,economica,iv
+2026-12-01 13:16,CNF,USH,2026-12-03,2026-12-16,7308,"Aerolineas Argentinas, Gol e LATAM",2,explorar,,,Ushuaia,América do Sul,economica,iv
+2026-12-01 13:16,CNF,FTE,2026-12-03,2026-12-16,7047,"Aerolineas Argentinas, Gol e LATAM",2,explorar,,,El Calafate,América do Sul,economica,iv
+2026-12-01 13:16,CNF,SEZ,2026-12-03,2026-12-16,14853,Ethiopian e Gol,2,explorar,,,Ilha de Mahé,África,economica,iv
+2026-12-01 13:16,CNF,UBN,2026-12-03,2026-12-16,63337,"Gol, Lufthansa e MIAT",2,explorar,,,Ulan Bator,Ásia,economica,iv
+2026-12-01 13:16,CNF,HRB,2026-12-03,2026-12-16,38105,Air China e LATAM,3,explorar,,,Harbin,Ásia,economica,iv
+2026-12-01 13:16,CNF,NQZ,2026-12-03,2026-12-16,14160,LATAM e Turkish Airlines,2,explorar,,,Astana,Ásia,economica,iv
+2026-12-01 13:16,CNF,KZN,2026-12-03,2026-12-16,15670,LATAM e Turkish Airlines,2,explorar,,,Cazã,Ásia,economica,iv
+2026-12-01 13:16,CNF,GPS,2026-12-03,2026-12-16,5202,LATAM,3,explorar,,,Ilha de Baltra,América do Sul,economica,iv
+2026-12-01 13:16,CNF,WKJ,2026-12-03,2026-12-16,39924,"Air Canada, Gol, LATAM, Lufthansa e ANA",3,explorar,,,Wakkanai,Ásia,economica,iv
+2026-12-01 13:16,GRU,EZE,2027-01-21,2027-01-24,1603,Turkish Airlines,0,explorar,,,Buenos Aires,América do Sul,economica,iv
+2026-12-01 13:16,GRU,LIS,2027-03-04,2027-03-07,3972,Tap Air Portugal e Air Europa,1,explorar,,,Lisboa,Europa,economica,iv
+2026-12-01 13:16,GRU,LAX,2027-02-25,2027-03-01,4664,Air Canada,1,explorar,,,Los Angeles,América do Norte,economica,iv
+2026-12-01 13:16,GRU,MIA,2027-05-13,2027-05-17,2713,Arajet,1,explorar,,,Miami,América do Norte,economica,iv
+2026-12-01 13:16,GRU,EWR,2027-03-18,2027-03-22,2705,Arajet,1,explorar,,,Nova Iorque,América do Norte,economica,iv
+2026-12-01 13:16,GRU,ORY,2027-04-08,2027-04-11,4333,Tap Air Portugal e Air Europa,1,explorar,,,Paris,Europa,economica,iv
+2026-12-01 13:16,GRU,BOS,2027-01-22,2027-01-24,4359,Air Canada,1,explorar,,,Boston,América do Norte,economica,iv
+2026-12-01 13:16,GRU,LGW,2027-02-20,2027-02-22,3874,Tap Air Portugal,1,explorar,,,Londres,Europa,economica,iv
+2026-12-01 13:16,GRU,MAD,2027-02-18,2027-02-22,3920,Tap Air Portugal,1,explorar,,,Madrid,Europa,economica,iv
+2026-12-01 13:16,GRU,AMS,2027-03-04,2027-03-07,4602,Air Europa,1,explorar,,,Amsterdã,Europa,economica,iv
+2026-12-01 13:16,GRU,FCO,2027-02-26,2027-03-01,4059,Air Europa,1,explorar,,,Roma,Europa,economica,iv
+2026-12-01 13:16,GRU,CPT,2027-02-20,2027-02-22,5028,South African,1,explorar,,,Cidade do Cabo,África,economica,iv
+2026-12-01 13:16,GRU,SIN,2027-01-28,2027-02-01,8802,ANA e United,2,explorar,,,Singapura,Ásia,economica,iv
+2026-12-01 13:16,GRU,BCN,2027-04-08,2027-04-11,3779,Avianca,1,explorar,,,Barcelona,Europa,economica,iv
+2026-12-01 13:16,GRU,SFO,2027-01-22,2027-01-24,4651,Air Canada,1,explorar,,,São Francisco,América do Norte,economica,iv
+2026-12-01 13:16,GRU,DXB,2027-03-18,2027-03-22,4772,Qatar Airways,1,explorar,,,Dubai,Oriente Médio,economica,iv
+2026-12-01 13:16,GRU,VCE,2027-03-04,2027-03-07,4000,Air Europa,1,explorar,,,Veneza,Europa,economica,iv
+2026-12-01 13:16,GRU,ORD,2027-03-11,2027-03-15,3197,Arajet,1,explorar,,,Chicago,América do Norte,economica,iv
+2026-12-01 13:16,GRU,IAD,2027-04-29,2027-05-02,3829,Avianca,1,explorar,,,"Washington, D.C.",América do Norte,economica,iv
+2026-12-01 13:16,GRU,HKG,2027-03-25,2027-03-28,7548,United,2,explorar,,,Hong Kong,Ásia,economica,iv
+2026-12-01 13:16,GRU,NRT,2027-01-23,2027-01-25,6940,"Iberia, JAL e LATAM",1,explorar,,,Tóquio,Ásia,economica,iv
+2026-12-01 13:16,GRU,BKK,2027-04-15,2027-04-19,7970,"Etihad, LATAM, Malaysia Airlines e Qatar Airways",2,explorar,,,Bangkok,Ásia,economica,iv
+2026-12-01 13:16,GRU,BER,2027-02-26,2027-02-28,4581,Iberia e Tap Air Portugal,1,explorar,,,Berlim,Europa,economica,iv
+2026-12-01 13:16,GRU,LAS,2027-01-28,2027-02-01,4582,Delta e LATAM,1,explorar,,,Las Vegas,América do Norte,economica,iv
+2026-12-01 13:16,GRU,FLR,2027-03-04,2027-03-07,4656,Iberia e Tap Air Portugal,1,explorar,,,Florença,Europa,economica,iv
+2026-12-01 13:16,GRU,EDI,2027-02-05,2027-02-07,6924,KLM,1,explorar,,,Edimburgo,Europa,economica,iv
+2026-12-01 13:16,GRU,SYD,2027-03-18,2027-03-21,9200,LATAM,1,explorar,,,Sydney,Oceania,economica,iv
+2026-12-01 13:16,GRU,PRG,2027-03-06,2027-03-08,4731,Iberia e LATAM,1,explorar,,,Praga,Europa,economica,iv
+2026-12-01 13:16,GRU,ATH,2027-02-26,2027-02-28,4707,ITA e Tap Air Portugal,1,explorar,,,Atenas,Europa,economica,iv
+2026-12-01 13:16,GRU,IST,2027-03-04,2027-03-07,5596,Air Europa,1,explorar,,,Istambul,Europa,economica,iv
+2026-12-01 13:16,GRU,VIE,2027-02-18,2027-02-21,5685,Austrian e United,1,explorar,,,Viena,Europa,economica,iv
+2026-12-01 13:16,GRU,BUD,2027-02-11,2027-02-15,6043,Lufthansa e United,2,explorar,,,Budapeste,Europa,economica,iv
+2026-12-01 13:16,GRU,SAN,2027-05-20,2027-05-24,4054,COPA,1,explorar,,,San Diego,América do Norte,economica,iv
+2026-12-01 13:16,GRU,SEA,2027-03-05,2027-03-07,5235,Air Canada,2,explorar,,,Seattle,América do Norte,economica,iv
+2026-12-01 13:16,GRU,SFB,2027-05-21,2027-05-23,2442,Arajet,1,explorar,,,Orlando,América do Norte,economica,iv
+2026-12-01 13:16,GRU,MLA,2027-02-11,2027-02-15,5545,Turkish Airlines,1,explorar,,,Malta,Europa,economica,iv
+2026-12-01 13:16,GRU,JTR,2027-02-11,2027-02-14,7957,Aegean e KLM,2,explorar,,,Santorini,Europa,economica,iv
+2026-12-01 13:16,GRU,MEL,2027-03-26,2027-03-29,8933,LATAM,1,explorar,,,Melbourne,Oceania,economica,iv
+2026-12-01 13:16,GRU,DUB,2027-02-18,2027-02-22,4959,Tap Air Portugal,1,explorar,,,Dublin,Europa,economica,iv
+2026-12-01 13:16,GRU,YYZ,2027-02-25,2027-03-01,3179,Arajet,1,explorar,,,Toronto,América do Norte,economica,iv
+2026-12-01 13:16,GRU,YVR,2026-12-10,2026-12-13,3984,Delta,2,explorar,,,Vancouver,América do Norte,economica,iv
+2026-12-01 13:16,GRU,MRU,2027-03-04,2027-03-08,8531,South African,2,explorar,,,Ilha Maurícia,África,economica,iv
+2026-12-01 13:16,GRU,YUL,2027-03-12,2027-03-15,3037,Arajet,1,explorar,,,Montreal,América do Norte,economica,iv
+2026-12-01 13:16,GRU,BOM,2027-03-04,2027-03-08,7215,IndiGo e Qatar Airways,1,explorar,,,Mumbai,Ásia,economica,iv
+2026-12-01 13:16,GRU,SDU,2027-03-13,2027-03-15,643,LATAM,0,explorar,,,Rio de Janeiro,Brasil,economica,iv
+2026-12-01 13:16,GRU,PER,2027-02-25,2027-03-01,12441,LATAM e Qantas,2,explorar,,,Perth,Oceania,economica,iv
+2026-12-01 13:16,GRU,ITM,2027-01-21,2027-01-25,8587,JAL e LATAM,2,explorar,,,Osaka,Ásia,economica,iv
+2026-12-01 13:16,GRU,YQB,2027-03-18,2027-03-22,3922,United,1,explorar,,,Quebec,América do Norte,economica,iv
+2026-12-01 13:16,GRU,ZQN,2027-02-18,2027-02-22,11979,LATAM e Air New Zealand,2,explorar,,,Queenstown,Oceania,economica,iv
+2026-12-01 13:16,GRU,HNL,2027-04-29,2027-05-03,5297,Air Canada,2,explorar,,,Honolulu,América do Norte,economica,iv
+2026-12-01 13:16,GRU,JNB,2027-03-04,2027-03-08,4118,South African,0,explorar,,,Johanesburgo,África,economica,iv
+2026-12-01 13:16,GRU,LIH,2027-01-21,2027-01-25,9155,American,2,explorar,,,Kauai,América do Norte,economica,iv
+2026-12-01 13:16,GRU,LIM,2027-02-18,2027-02-21,2651,LATAM,0,explorar,,,Lima,América do Sul,economica,iv
+2026-12-01 13:16,GRU,ANC,2027-01-21,2027-01-25,7584,COPA e United,2,explorar,,,Anchorage,América do Norte,economica,iv
+2026-12-01 13:16,GRU,BOB,2026-12-25,2026-12-28,18910,"COPA, Air Tahiti Nui e Air Tahiti",3,explorar,,,Bora Bora,Oceania,economica,iv
+2026-12-01 13:16,GRU,CGK,2027-02-04,2027-02-07,7766,Turkish Airlines,1,explorar,,,Jacarta,Ásia,economica,iv
+2026-12-01 13:16,GRU,PPT,2027-02-18,2027-02-22,11971,LATAM e Air New Zealand,2,explorar,,,Taiti,Oceania,economica,iv
+2026-12-01 13:16,GRU,IPC,2027-05-22,2027-05-24,4746,LATAM,1,explorar,,,Ilha de Páscoa,América do Sul,economica,iv
+2026-12-01 13:16,GRU,FAI,2026-12-10,2026-12-14,10920,Delta,2,explorar,,,Fairbanks,América do Norte,economica,iv
+2026-12-01 13:16,GRU,DUD,2026-12-03,2026-12-06,19571,LATAM e Air New Zealand,2,explorar,,,Dunedin,Oceania,economica,iv
+2026-12-01 13:16,GRU,SSA,2027-03-04,2027-03-07,792,LATAM,0,explorar,,,Salvador,Brasil,economica,iv
+2026-12-01 13:16,GRU,USH,2027-03-26,2027-03-29,2742,Aerolineas Argentinas,1,explorar,,,Ushuaia,América do Sul,economica,iv
+2026-12-01 13:16,GRU,FTE,2027-04-15,2027-04-18,2742,Aerolineas Argentinas,1,explorar,,,El Calafate,América do Sul,economica,iv
+2026-12-01 13:16,GRU,SEZ,2027-04-01,2027-04-05,8267,Ethiopian,1,explorar,,,Ilha de Mahé,África,economica,iv
+2026-12-01 13:16,GRU,UBN,2026-12-24,2026-12-28,15147,MIAT e Turkish Airlines,2,explorar,,,Ulan Bator,Ásia,economica,iv
+2026-12-01 13:16,GRU,HRB,2026-12-17,2026-12-21,16511,"Air France, KLM e China Eastern",2,explorar,,,Harbin,Ásia,economica,iv
+2026-12-01 13:16,GRU,NQZ,2026-12-24,2026-12-28,10742,Turkish Airlines,1,explorar,,,Astana,Ásia,economica,iv
+2026-12-01 13:16,GRU,KZN,2027-01-21,2027-01-25,11351,Emirates e flydubai,1,explorar,,,Cazã,Ásia,economica,iv
+2026-12-01 13:16,GRU,WKJ,2026-12-17,2026-12-21,22325,"Air Canada, ANA e United",2,explorar,,,Wakkanai,Ásia,economica,iv
+2026-12-01 13:16,GRU,MIA,2027-04-29,2027-05-06,2713,Arajet,1,explorar,,,Miami,América do Norte,economica,iv
+2026-12-01 13:16,GRU,EZE,2026-12-07,2026-12-13,1603,Turkish Airlines,0,explorar,,,Buenos Aires,América do Sul,economica,iv
+2026-12-01 13:16,GRU,EWR,2027-03-18,2027-03-26,2702,Arajet,1,explorar,,,Nova Iorque,América do Norte,economica,iv
+2026-12-01 13:16,GRU,LIS,2027-02-18,2027-02-25,4019,Royal Air Maroc,1,explorar,,,Lisboa,Europa,economica,iv
+2026-12-01 13:16,GRU,MAD,2027-02-27,2027-03-06,3920,Tap Air Portugal,1,explorar,,,Madrid,Europa,economica,iv
+2026-12-01 13:16,GRU,LGW,2027-02-11,2027-02-17,3983,Tap Air Portugal,1,explorar,,,Londres,Europa,economica,iv
+2026-12-01 13:16,GRU,ORY,2027-03-22,2027-03-28,4315,Air Europa,1,explorar,,,Paris,Europa,economica,iv
+2026-12-01 13:16,GRU,FCO,2027-02-19,2027-02-28,4059,Air Europa,1,explorar,,,Roma,Europa,economica,iv
+2026-12-01 13:16,GRU,MIA,2027-04-29,2027-05-06,2713,Arajet,1,explorar,,,Fort Lauderdale,América do Norte,economica,iv
+2026-12-01 13:16,GRU,BCN,2027-04-08,2027-04-15,3352,Avianca,1,explorar,,,Barcelona,Europa,economica,iv
+2026-12-01 13:16,GRU,LAX,2027-02-12,2027-02-21,3566,Delta e LATAM,1,explorar,,,Los Angeles,América do Norte,economica,iv
+2026-12-01 13:16,GRU,BOS,2027-02-26,2027-03-07,3549,Delta e LATAM,1,explorar,,,Boston,América do Norte,economica,iv
+2026-12-01 13:16,GRU,CUN,2027-03-12,2027-03-20,2614,COPA e Arajet,1,explorar,,,Cancún,América Central e Caribe,economica,iv
+2026-12-01 13:16,GRU,AMS,2027-03-25,2027-04-01,4596,Air Europa,1,explorar,,,Amsterdã,Europa,economica,iv
+2026-12-01 13:16,GRU,CPT,2027-03-27,2027-04-05,3948,Airlink e LATAM,1,explorar,,,Cidade do Cabo,África,economica,iv
+2026-12-01 13:16,GRU,SIN,2027-02-19,2027-02-27,7802,SWISS e Oman Air,2,explorar,,,Singapura,Ásia,economica,iv
+2026-12-01 13:16,GRU,SFO,2027-01-22,2027-01-28,4651,Air Canada,1,explorar,,,São Francisco,América do Norte,economica,iv
+2026-12-01 13:16,GRU,DXB,2027-03-25,2027-04-01,4772,Qatar Airways,1,explorar,,,Dubai,Oriente Médio,economica,iv
+2026-12-01 13:16,GRU,VCE,2027-03-22,2027-03-31,3761,Air Europa,1,explorar,,,Veneza,Europa,economica,iv
+2026-12-01 13:16,GRU,ORD,2027-04-23,2027-04-30,3353,Arajet,1,explorar,,,Chicago,América do Norte,economica,iv
+2026-12-01 13:16,GRU,IAD,2027-05-22,2027-05-31,3829,Avianca,1,explorar,,,"Washington, D.C.",América do Norte,economica,iv
+2026-12-01 13:16,GRU,HKG,2027-01-24,2027-01-31,7046,United,2,explorar,,,Hong Kong,Ásia,economica,iv
+2026-12-01 13:16,GRU,HND,2027-01-22,2027-01-30,7135,ITA,1,explorar,,,Tóquio,Ásia,economica,iv
+2026-12-01 13:16,GRU,BKK,2027-04-19,2027-04-26,7116,"Etihad, LATAM e SWISS",2,explorar,,,Bangkok,Ásia,economica,iv
+2026-12-01 13:16,GRU,BER,2027-02-19,2027-02-25,4581,Iberia e Tap Air Portugal,1,explorar,,,Berlim,Europa,economica,iv
+2026-12-01 13:16,GRU,LAS,2027-02-14,2027-02-20,4532,Delta e LATAM,1,explorar,,,Las Vegas,América do Norte,economica,iv
+2026-12-01 13:16,GRU,FLR,2027-02-18,2027-02-26,4647,"Iberia, Tap Air Portugal e Vueling",1,explorar,,,Florença,Europa,economica,iv
+2026-12-01 13:16,GRU,EDI,2027-03-22,2027-03-31,5991,KLM,1,explorar,,,Edimburgo,Europa,economica,iv
+2026-12-01 13:16,GRU,SYD,2027-05-17,2027-05-24,9672,LATAM,1,explorar,,,Sydney,Oceania,economica,iv
+2026-12-01 13:16,GRU,PRG,2027-04-12,2027-04-21,4581,"Iberia, LATAM e Brussels Airlines",1,explorar,,,Praga,Europa,economica,iv
+2026-12-01 13:16,GRU,ATH,2027-02-11,2027-02-20,4707,ITA e Tap Air Portugal,1,explorar,,,Atenas,Europa,economica,iv
+2026-12-01 13:16,GRU,IST,2027-02-08,2027-02-15,5527,British Airways,1,explorar,,,Istambul,Europa,economica,iv
+2026-12-01 13:16,GRU,VIE,2027-02-18,2027-02-27,5219,"Austrian, Tap Air Portugal e United",1,explorar,,,Viena,Europa,economica,iv
+2026-12-01 13:16,GRU,BUD,2027-02-22,2027-03-01,6206,ITA e Air Serbia,2,explorar,,,Budapeste,Europa,economica,iv
+2026-12-01 13:16,GRU,SAN,2027-02-15,2027-02-21,4054,COPA,1,explorar,,,San Diego,América do Norte,economica,iv
+2026-12-01 13:16,GRU,SEA,2027-03-19,2027-03-25,5235,Air Canada,2,explorar,,,Seattle,América do Norte,economica,iv
+2026-12-01 13:16,GRU,SFB,2027-03-07,2027-03-13,2660,Arajet,1,explorar,,,Orlando,América do Norte,economica,iv
+2026-12-01 13:16,GRU,MLA,2027-04-17,2027-04-24,5369,ITA,1,explorar,,,Malta,Europa,economica,iv
+2026-12-01 13:16,GRU,JTR,2027-02-07,2027-02-15,7141,Aegean e KLM,2,explorar,,,Santorini,Europa,economica,iv
+2026-12-01 13:16,GRU,MEL,2027-05-20,2027-05-27,9054,LATAM e Qantas,2,explorar,,,Melbourne,Oceania,economica,iv
+2026-12-01 13:16,GRU,DUB,2027-04-26,2027-05-05,4660,"Iberia, LATAM e Lufthansa",1,explorar,,,Dublin,Europa,economica,iv
+2026-12-01 13:16,GRU,YVR,2026-12-07,2026-12-13,3984,Delta,2,explorar,,,Vancouver,América do Norte,economica,iv
+2026-12-01 13:16,GRU,MRU,2027-05-06,2027-05-14,9787,Air Mauritius e South African,2,explorar,,,Ilha Maurícia,África,economica,iv
+2026-12-01 13:16,GRU,YUL,2027-03-12,2027-03-20,3033,Arajet,1,explorar,,,Montreal,América do Norte,economica,iv
+2026-12-01 13:16,GRU,BOM,2027-03-25,2027-04-02,7676,American e Etihad,2,explorar,,,Mumbai,Ásia,economica,iv
+2026-12-01 13:16,GRU,SDU,2027-03-13,2027-03-19,643,LATAM,0,explorar,,,Rio de Janeiro,Brasil,economica,iv
+2026-12-01 13:16,GRU,PER,2027-05-31,2027-06-08,10084,LATAM e Qantas,2,explorar,,,Perth,Oceania,economica,iv
+2026-12-01 13:16,GRU,ITM,2027-01-23,2027-01-31,7565,ITA e ANA,2,explorar,,,Osaka,Ásia,economica,iv
+2026-12-01 13:16,GRU,YQB,2027-03-13,2027-03-20,3839,United,1,explorar,,,Quebec,América do Norte,economica,iv
+2026-12-01 13:16,GRU,ZQN,2027-02-26,2027-03-05,9791,LATAM e Air New Zealand,3,explorar,,,Queenstown,Oceania,economica,iv
+2026-12-01 13:16,GRU,HNL,2027-01-31,2027-02-08,5278,Air Canada,2,explorar,,,Honolulu,América do Norte,economica,iv
+2026-12-01 13:16,GRU,SCL,2026-12-07,2026-12-13,1595,Turkish Airlines,0,explorar,,,Santiago,América do Sul,economica,iv
+2026-12-01 13:16,GRU,JNB,2027-04-02,2027-04-08,3495,Airlink e LATAM,1,explorar,,,Johanesburgo,África,economica,iv
+2026-12-01 13:16,GRU,LIH,2027-01-18,2027-01-24,9155,United,2,explorar,,,Kauai,América do Norte,economica,iv
+2026-12-01 13:16,GRU,ANC,2027-01-21,2027-01-27,7584,COPA e United,2,explorar,,,Anchorage,América do Norte,economica,iv
+2026-12-01 13:16,GRU,BOB,2027-02-22,2027-03-03,13256,"COPA, Air Tahiti Nui e Air Tahiti",3,explorar,,,Bora Bora,Oceania,economica,iv
+2026-12-01 13:16,GRU,CGK,2027-02-04,2027-02-11,7766,Turkish Airlines,1,explorar,,,Jacarta,Ásia,economica,iv
+2026-12-01 13:16,GRU,PPT,2027-05-15,2027-05-21,9904,"LATAM, Air New Zealand e Air Tahiti Nui",2,explorar,,,Taiti,Oceania,economica,iv
+2026-12-01 13:16,GRU,IPC,2027-05-30,2027-06-08,4441,LATAM,1,explorar,,,Ilha de Páscoa,América do Sul,economica,iv
+2026-12-01 13:16,GRU,FAI,2026-12-10,2026-12-16,9999,Delta e LATAM,2,explorar,,,Fairbanks,América do Norte,economica,iv
+2026-12-01 13:16,GRU,SSA,2027-02-14,2027-02-20,776,LATAM,1,explorar,,,Salvador,Brasil,economica,iv
+2026-12-01 13:16,GRU,USH,2027-03-26,2027-04-01,2742,Aerolineas Argentinas,1,explorar,,,Ushuaia,América do Sul,economica,iv
+2026-12-01 13:16,GRU,FTE,2027-05-06,2027-05-12,2612,Aerolineas Argentinas e LATAM,1,explorar,,,El Calafate,América do Sul,economica,iv
+2026-12-01 13:16,GRU,SEZ,2027-03-25,2027-03-31,8267,Ethiopian,1,explorar,,,Ilha de Mahé,África,economica,iv
+2026-12-01 13:16,GRU,UBN,2026-12-24,2026-12-31,14284,Turkish Airlines,1,explorar,,,Ulan Bator,Ásia,economica,iv
+2026-12-01 13:16,GRU,HRB,2026-12-03,2026-12-09,14614,Air France e China Eastern,2,explorar,,,Harbin,Ásia,economica,iv
+2026-12-01 13:16,GRU,NQZ,2026-12-17,2026-12-23,10742,Turkish Airlines,1,explorar,,,Astana,Ásia,economica,iv
+2026-12-01 13:16,GRU,KZN,2027-01-30,2027-02-06,11176,Turkish Airlines,1,explorar,,,Cazã,Ásia,economica,iv
+2026-12-01 13:16,GRU,WKJ,2026-12-03,2026-12-09,39853,"Air Canada, Lufthansa e ANA",2,explorar,,,Wakkanai,Ásia,economica,iv
+2026-12-01 13:16,GRU,NRT,2026-12-12,2026-12-28,6944,Iberia,1,explorar,,,Tóquio,Ásia,economica,iv
+2026-12-01 13:16,GRU,MIA,2027-04-22,2027-05-06,2716,Arajet,1,explorar,,,Miami,América do Norte,economica,iv
+2026-12-01 13:16,GRU,LIS,2027-02-11,2027-02-25,3972,Tap Air Portugal e Air Europa,1,explorar,,,Lisboa,Europa,economica,iv
+2026-12-01 13:16,GRU,FCO,2027-02-15,2027-02-28,4059,Air Europa,1,explorar,,,Roma,Europa,economica,iv
+2026-12-01 13:16,GRU,MAD,2027-02-08,2027-02-22,4353,Tap Air Portugal,1,explorar,,,Madrid,Europa,economica,iv
+2026-12-01 13:16,GRU,LGW,2027-02-04,2027-02-17,3983,Tap Air Portugal,1,explorar,,,Londres,Europa,economica,iv
+2026-12-01 13:16,GRU,MIA,2027-04-22,2027-05-06,2716,Arajet,1,explorar,,,Fort Lauderdale,América do Norte,economica,iv
+2026-12-01 13:16,GRU,MXP,2027-02-15,2027-02-28,3995,Air Europa,1,explorar,,,Milão,Europa,economica,iv
+2026-12-01 13:16,GRU,ORY,2027-03-22,2027-04-04,4315,Air Europa,1,explorar,,,Paris,Europa,economica,iv
+2026-12-01 13:16,GRU,LAX,2027-02-08,2027-02-21,3677,Delta e LATAM,1,explorar,,,Los Angeles,América do Norte,economica,iv
+2026-12-01 13:16,GRU,EWR,2027-03-18,2027-04-01,2899,Arajet,1,explorar,,,Nova Iorque,América do Norte,economica,iv
+2026-12-01 13:16,GRU,BOS,2027-02-19,2027-03-07,3571,Delta e LATAM,1,explorar,,,Boston,América do Norte,economica,iv
+2026-12-01 13:16,GRU,AMS,2027-03-18,2027-04-01,4596,Air Europa,1,explorar,,,Amsterdã,Europa,economica,iv
+2026-12-01 13:16,GRU,CPT,2027-03-27,2027-04-12,3948,Airlink e LATAM,1,explorar,,,Cidade do Cabo,África,economica,iv
+2026-12-01 13:16,GRU,SIN,2027-03-11,2027-03-27,7802,SWISS e Oman Air,2,explorar,,,Singapura,Ásia,economica,iv
+2026-12-01 13:16,GRU,BCN,2027-03-18,2027-04-02,3779,Avianca,1,explorar,,,Barcelona,Europa,economica,iv
+2026-12-01 13:16,GRU,SFO,2027-01-22,2027-02-04,4651,Air Canada,1,explorar,,,São Francisco,América do Norte,economica,iv
+2026-12-01 13:16,GRU,DXB,2027-03-08,2027-03-22,4772,Qatar Airways,1,explorar,,,Dubai,Oriente Médio,economica,iv
+2026-12-01 13:16,GRU,VCE,2027-03-22,2027-04-04,3761,Air Europa,1,explorar,,,Veneza,Europa,economica,iv
+2026-12-01 13:16,GRU,ORD,2027-04-29,2027-05-14,3107,Arajet,1,explorar,,,Chicago,América do Norte,economica,iv
+2026-12-01 13:16,GRU,IAD,2027-05-22,2027-06-04,3829,Avianca,1,explorar,,,"Washington, D.C.",América do Norte,economica,iv
+2026-12-01 13:16,GRU,HKG,2027-01-24,2027-02-09,7046,United,2,explorar,,,Hong Kong,Ásia,economica,iv
+2026-12-01 13:16,GRU,BKK,2027-04-15,2027-04-29,8365,"SWISS, Qatar Airways e Oman Air",2,explorar,,,Bangkok,Ásia,economica,iv
+2026-12-01 13:16,GRU,BER,2027-02-19,2027-03-04,4581,Iberia e Tap Air Portugal,1,explorar,,,Berlim,Europa,economica,iv
+2026-12-01 13:16,GRU,LAS,2027-02-14,2027-02-27,4532,Delta e LATAM,1,explorar,,,Las Vegas,América do Norte,economica,iv
+2026-12-01 13:16,GRU,FLR,2027-02-12,2027-02-26,4647,"Iberia, Tap Air Portugal e Vueling",1,explorar,,,Florença,Europa,economica,iv
+2026-12-01 13:16,GRU,EDI,2027-02-11,2027-02-24,5992,KLM,1,explorar,,,Edimburgo,Europa,economica,iv
+2026-12-01 13:16,GRU,SYD,2027-05-13,2027-05-26,9637,Qatar Airways e Virgin Australia,1,explorar,,,Sydney,Oceania,economica,iv
+2026-12-01 13:16,GRU,PRG,2027-04-12,2027-04-27,4627,LATAM e Brussels Airlines,1,explorar,,,Praga,Europa,economica,iv
+2026-12-01 13:16,GRU,ATH,2027-02-11,2027-02-24,4707,ITA e Tap Air Portugal,1,explorar,,,Atenas,Europa,economica,iv
+2026-12-01 13:16,GRU,IST,2027-02-08,2027-02-22,5527,British Airways,1,explorar,,,Istambul,Europa,economica,iv
+2026-12-01 13:16,GRU,VIE,2027-02-12,2027-02-27,4617,Tap Air Portugal,1,explorar,,,Viena,Europa,economica,iv
+2026-12-01 13:16,GRU,BUD,2027-02-22,2027-03-08,6206,ITA e Air Serbia,2,explorar,,,Budapeste,Europa,economica,iv
+2026-12-01 13:16,GRU,SAN,2027-02-15,2027-02-28,4054,COPA,1,explorar,,,San Diego,América do Norte,economica,iv
+2026-12-01 13:16,GRU,SEA,2027-03-19,2027-04-02,5235,Air Canada,2,explorar,,,Seattle,América do Norte,economica,iv
+2026-12-01 13:16,GRU,SFB,2027-04-25,2027-05-09,2754,Arajet,1,explorar,,,Orlando,América do Norte,economica,iv
+2026-12-01 13:16,GRU,MLA,2027-04-10,2027-04-24,5036,ITA,1,explorar,,,Malta,Europa,economica,iv
+2026-12-01 13:16,GRU,JTR,2027-02-07,2027-02-21,7141,Aegean e KLM,2,explorar,,,Santorini,Europa,economica,iv
+2026-12-01 13:16,GRU,MEL,2027-05-21,2027-06-03,9099,LATAM e Qantas,2,explorar,,,Melbourne,Oceania,economica,iv
+2026-12-01 13:16,GRU,DUB,2027-04-26,2027-05-11,4660,"Iberia, LATAM e Lufthansa",1,explorar,,,Dublin,Europa,economica,iv
+2026-12-01 13:16,GRU,YYZ,2027-03-12,2027-03-26,3176,Arajet,1,explorar,,,Toronto,América do Norte,economica,iv
+2026-12-01 13:16,GRU,YVR,2027-02-01,2027-02-16,3984,Delta e LATAM,2,explorar,,,Vancouver,América do Norte,economica,iv
+2026-12-01 13:16,GRU,MRU,2027-02-22,2027-03-08,8636,South African,2,explorar,,,Ilha Maurícia,África,economica,iv
+2026-12-01 13:16,GRU,YUL,2027-02-26,2027-03-12,3034,Arajet,1,explorar,,,Montreal,América do Norte,economica,iv
+2026-12-01 13:16,GRU,BOM,2027-03-22,2027-04-07,6012,American e Etihad,2,explorar,,,Mumbai,Ásia,economica,iv
+2026-12-01 13:16,GRU,SDU,2027-03-13,2027-03-26,643,LATAM,0,explorar,,,Rio de Janeiro,Brasil,economica,iv
+2026-12-01 13:16,GRU,EZE,2026-12-07,2026-12-20,1603,Turkish Airlines,0,explorar,,,Buenos Aires,América do Sul,economica,iv
+2026-12-01 13:16,GRU,PER,2027-02-20,2027-03-07,10392,South African,2,explorar,,,Perth,Oceania,economica,iv
+2026-12-01 13:16,GRU,KIX,2027-02-14,2027-03-01,7078,JAL e LATAM,2,explorar,,,Osaka,Ásia,economica,iv
+2026-12-01 13:16,GRU,YQB,2027-03-13,2027-03-26,3839,United,1,explorar,,,Quebec,América do Norte,economica,iv
+2026-12-01 13:16,GRU,ZQN,2026-12-03,2026-12-16,24040,LATAM e Qantas,2,explorar,,,Queenstown,Oceania,economica,iv
+2026-12-01 13:16,GRU,HNL,2027-02-01,2027-02-17,5278,Air Canada,2,explorar,,,Honolulu,América do Norte,economica,iv
+2026-12-01 13:16,GRU,JNB,2027-03-26,2027-04-08,3495,Airlink e LATAM,1,explorar,,,Johanesburgo,África,economica,iv
+2026-12-01 13:16,GRU,LIH,2026-12-03,2026-12-16,10137,American,2,explorar,,,Kauai,América do Norte,economica,iv
+2026-12-01 13:16,GRU,LIM,2027-04-26,2027-05-11,2651,LATAM,0,explorar,,,Lima,América do Sul,economica,iv
+2026-12-01 13:16,GRU,ANC,2027-01-21,2027-02-05,7584,COPA e United,2,explorar,,,Anchorage,América do Norte,economica,iv
+2026-12-01 13:16,GRU,BOB,2027-04-23,2027-05-08,32933,"COPA, Air Tahiti Nui, United e Air Tahiti",3,explorar,,,Bora Bora,Oceania,economica,iv
+2026-12-01 13:16,GRU,CGK,2027-02-07,2027-02-23,7766,Turkish Airlines,1,explorar,,,Jacarta,Ásia,economica,iv
+2026-12-01 13:16,GRU,PPT,2027-02-22,2027-03-07,19942,"COPA, Air New Zealand, Qatar Airways e Air Tahiti Nui",3,explorar,,,Taiti,Oceania,economica,iv
+2026-12-01 13:16,GRU,FAI,2026-12-03,2026-12-16,9999,Delta e LATAM,2,explorar,,,Fairbanks,América do Norte,economica,iv
+2026-12-01 13:16,GRU,DUD,2026-12-03,2026-12-16,25414,"LATAM, Air New Zealand e Qantas",3,explorar,,,Dunedin,Oceania,economica,iv
+2026-12-01 13:16,GRU,SSA,2027-02-14,2027-03-01,737,LATAM,0,explorar,,,Salvador,Brasil,economica,iv
+2026-12-01 13:16,GRU,USH,2027-03-26,2027-04-08,2742,Aerolineas Argentinas,1,explorar,,,Ushuaia,América do Sul,economica,iv
+2026-12-01 13:16,GRU,FTE,2027-05-06,2027-05-19,2612,Aerolineas Argentinas e LATAM,1,explorar,,,El Calafate,América do Sul,economica,iv
+2026-12-01 13:16,GRU,SEZ,2027-04-05,2027-04-21,8267,Ethiopian,1,explorar,,,Ilha de Mahé,África,economica,iv
+2026-12-01 13:16,GRU,UBN,2026-12-03,2026-12-16,25941,"ITA, Lufthansa e MIAT",2,explorar,,,Ulan Bator,Ásia,economica,iv
+2026-12-01 13:16,GRU,HRB,2026-12-03,2026-12-16,15985,Air France e China Eastern,2,explorar,,,Harbin,Ásia,economica,iv
+2026-12-01 13:16,GRU,NQZ,2027-04-05,2027-04-20,7774,"Air Astana, LATAM e Lufthansa",2,explorar,,,Astana,Ásia,economica,iv
+2026-12-01 13:16,GRU,KZN,2026-12-03,2026-12-16,13689,Emirates e flydubai,1,explorar,,,Cazã,Ásia,economica,iv
+2026-12-01 13:16,GRU,GPS,2026-12-03,2026-12-16,4266,LATAM,2,explorar,,,Ilha de Baltra,América do Sul,economica,iv
+2026-12-01 13:16,GRU,WKJ,2026-12-03,2026-12-16,39853,"Air Canada, Lufthansa e ANA",2,explorar,,,Wakkanai,Ásia,economica,iv
+2026-12-01 13:16,GIG,LGA,2027-03-04,2027-03-07,2734,American,1,explorar,,,Nova Iorque,América do Norte,economica,iv
+2026-12-01 13:16,GIG,LIS,2027-03-05,2027-03-08,4500,Gol,0,explorar,,,Lisboa,Europa,economica,iv
+2026-12-01 13:16,GIG,CDG,2027-02-19,2027-02-21,4661,LATAM,1,explorar,,,Paris,Europa,economica,iv
+2026-12-01 13:16,GIG,LGW,2027-05-21,2027-05-23,4267,Tap Air Portugal,1,explorar,,,Londres,Europa,economica,iv
+2026-12-01 13:16,GIG,SIN,2027-02-25,2027-02-28,8710,"American, Iberia e Qatar Airways",2,explorar,,,Singapura,Ásia,economica,iv
+2026-12-01 13:16,GIG,FCO,2027-02-18,2027-02-22,4691,Iberia e Tap Air Portugal,1,explorar,,,Roma,Europa,economica,iv
+2026-12-01 13:16,GIG,BCN,2027-03-11,2027-03-14,4312,LATAM,1,explorar,,,Barcelona,Europa,economica,iv
+2026-12-01 13:16,GIG,SFO,2027-01-22,2027-01-25,4266,Air Canada,1,explorar,,,São Francisco,América do Norte,economica,iv
+2026-12-01 13:16,GIG,LAX,2027-01-29,2027-01-31,2734,Delta e LATAM,1,explorar,,,Los Angeles,América do Norte,economica,iv
+2026-12-01 13:16,GIG,AMS,2027-03-11,2027-03-14,4506,LATAM e Tap Air Portugal,1,explorar,,,Amsterdã,Europa,economica,iv
+2026-12-01 13:16,GIG,DXB,2027-02-19,2027-02-21,6364,Emirates,0,explorar,,,Dubai,Oriente Médio,economica,iv
+2026-12-01 13:16,GIG,VCE,2027-03-04,2027-03-08,4971,Tap Air Portugal,1,explorar,,,Veneza,Europa,economica,iv
+2026-12-01 13:16,GIG,ORD,2027-03-04,2027-03-08,2703,Avianca,1,explorar,,,Chicago,América do Norte,economica,iv
+2026-12-01 13:16,GIG,IAD,2027-05-14,2027-05-17,4335,Avianca,1,explorar,,,"Washington, D.C.",América do Norte,economica,iv
+2026-12-01 13:16,GIG,HKG,2027-01-21,2027-01-25,7407,United,2,explorar,,,Hong Kong,Ásia,economica,iv
+2026-12-01 13:16,GIG,HND,2026-12-10,2026-12-13,8823,American,1,explorar,,,Tóquio,Ásia,economica,iv
+2026-12-01 13:16,GIG,BKK,2027-05-06,2027-05-10,8701,"Iberia, LATAM e Qatar Airways",2,explorar,,,Bangkok,Ásia,economica,iv
+2026-12-01 13:16,GIG,BER,2027-03-13,2027-03-15,5810,Tap Air Portugal,2,explorar,,,Berlim,Europa,economica,iv
+2026-12-01 13:16,GIG,LAS,2027-01-22,2027-01-25,4597,Air Canada,1,explorar,,,Las Vegas,América do Norte,economica,iv
+2026-12-01 13:16,GIG,FLR,2027-03-11,2027-03-15,4970,Tap Air Portugal,2,explorar,,,Florença,Europa,economica,iv
+2026-12-01 13:16,GIG,FLL,2027-05-27,2027-05-30,3924,Avianca,1,explorar,,,Miami,América do Norte,economica,iv
+2026-12-01 13:16,GIG,EDI,2027-02-25,2027-02-28,7674,KLM,1,explorar,,,Edimburgo,Europa,economica,iv
+2026-12-01 13:16,GIG,SYD,2027-03-04,2027-03-08,9232,"LATAM, Qatar Airways e Virgin Australia",2,explorar,,,Sydney,Oceania,economica,iv
+2026-12-01 13:16,GIG,BOS,2027-02-18,2027-02-22,2717,COPA,1,explorar,,,Boston,América do Norte,economica,iv
+2026-12-01 13:16,GIG,PRG,2027-03-11,2027-03-15,5197,Tap Air Portugal,1,explorar,,,Praga,Europa,economica,iv
+2026-12-01 13:16,GIG,MAD,2027-03-11,2027-03-14,4721,LATAM e Tap Air Portugal,1,explorar,,,Madrid,Europa,economica,iv
+2026-12-01 13:16,GIG,ATH,2027-03-19,2027-03-21,4989,Tap Air Portugal,1,explorar,,,Atenas,Europa,economica,iv
+2026-12-01 13:16,GIG,SAW,2027-05-27,2027-05-31,7341,KLM e Pegasus,1,explorar,,,Istambul,Europa,economica,iv
+2026-12-01 13:16,GIG,VIE,2027-03-11,2027-03-14,4955,Iberia e Tap Air Portugal,1,explorar,,,Viena,Europa,economica,iv
+2026-12-01 13:16,GIG,BUD,2027-04-01,2027-04-05,7183,ITA e Air Serbia,2,explorar,,,Budapeste,Europa,economica,iv
+2026-12-01 13:16,GIG,SAN,2027-03-05,2027-03-08,4231,Air Canada,2,explorar,,,San Diego,América do Norte,economica,iv
+2026-12-01 13:16,GIG,SEA,2027-03-18,2027-03-22,6694,Air Canada e Gol,2,explorar,,,Seattle,América do Norte,economica,iv
+2026-12-01 13:16,GIG,CPT,2027-02-20,2027-02-22,6028,"Gol, LATAM e South African",2,explorar,,,Cidade do Cabo,África,economica,iv
+2026-12-01 13:16,GIG,MLA,2027-04-09,2027-04-11,7473,ITA,1,explorar,,,Malta,Europa,economica,iv
+2026-12-01 13:16,GIG,JTR,2027-04-08,2027-04-12,8234,British Airways e LATAM,2,explorar,,,Santorini,Europa,economica,iv
+2026-12-01 13:16,GIG,MEL,2027-02-11,2027-02-15,10931,LATAM,1,explorar,,,Melbourne,Oceania,economica,iv
+2026-12-01 13:16,GIG,YYZ,2027-03-26,2027-03-28,4551,Air Canada e United,1,explorar,,,Toronto,América do Norte,economica,iv
+2026-12-01 13:16,GIG,DUB,2027-03-11,2027-03-14,4909,Tap Air Portugal,1,explorar,,,Dublin,Europa,economica,iv
+2026-12-01 13:16,GIG,YVR,2027-02-26,2027-03-01,4207,Air Canada,2,explorar,,,Vancouver,América do Norte,economica,iv
+2026-12-01 13:16,GIG,CPH,2027-03-11,2027-03-14,4848,Tap Air Portugal,1,explorar,,,Copenhague,Europa,economica,iv
+2026-12-01 13:16,GIG,MSY,2027-01-21,2027-01-24,6825,Delta,1,explorar,,,Nova Orleans,América do Norte,economica,iv
+2026-12-01 13:16,GIG,MRU,2027-01-21,2027-01-25,11595,"Discover Airlines, LATAM, Lufthansa, SWISS e Austrian",3,explorar,,,Ilha Maurícia,África,economica,iv
+2026-12-01 13:16,GIG,YUL,2027-02-18,2027-02-21,3723,Delta,1,explorar,,,Montreal,América do Norte,economica,iv
+2026-12-01 13:16,GIG,BOM,2027-03-18,2027-03-22,7870,LATAM e Lufthansa,2,explorar,,,Mumbai,Ásia,economica,iv
+2026-12-01 13:16,GIG,AEP,2027-04-08,2027-04-11,1382,JetSMART,0,explorar,,,Buenos Aires,América do Sul,economica,iv
+2026-12-01 13:16,GIG,PER,2027-02-18,2027-02-22,12020,Iberia e Qatar Airways,2,explorar,,,Perth,Oceania,economica,iv
+2026-12-01 13:16,GIG,KIX,2027-01-14,2027-01-18,9501,"American, Jetstar e JAL",2,explorar,,,Osaka,Ásia,economica,iv
+2026-12-01 13:16,GIG,YQB,2026-12-03,2026-12-07,5492,"Air Canada, Gol, LATAM e United",3,explorar,,,Quebec,América do Norte,economica,iv
+2026-12-01 13:16,GIG,ZQN,2026-12-03,2026-12-07,13547,LATAM e Air New Zealand,3,explorar,,,Queenstown,Oceania,economica,iv
+2026-12-01 13:16,GIG,HNL,2027-02-05,2027-02-08,5119,Air Canada,2,explorar,,,Honolulu,América do Norte,economica,iv
+2026-12-01 13:16,GIG,JNB,2027-03-04,2027-03-08,5421,Gol e South African,1,explorar,,,Johanesburgo,África,economica,iv
+2026-12-01 13:16,GIG,LIH,2026-12-17,2026-12-21,10377,United,2,explorar,,,Kauai,América do Norte,economica,iv
+2026-12-01 13:16,GIG,LIM,2027-04-08,2027-04-12,2495,JetSMART,1,explorar,,,Lima,América do Sul,economica,iv
+2026-12-01 13:16,GIG,ANC,2026-12-03,2026-12-07,6486,COPA e United,2,explorar,,,Anchorage,América do Norte,economica,iv
+2026-12-01 13:16,GIG,BOB,2027-02-18,2027-02-22,32418,"COPA, Air Tahiti Nui, United e Air Tahiti",4,explorar,,,Bora Bora,Oceania,economica,iv
+2026-12-01 13:16,GIG,CGK,2027-02-18,2027-02-22,9058,"Gol, Iberia e Qatar Airways",2,explorar,,,Jacarta,Ásia,economica,iv
+2026-12-01 13:16,GIG,PPT,2027-01-21,2027-01-25,10952,LATAM e Air New Zealand,3,explorar,,,Taiti,Oceania,economica,iv
+2026-12-01 13:16,GIG,IPC,2027-01-29,2027-02-01,14487,LATAM,1,explorar,,,Ilha de Páscoa,América do Sul,economica,iv
+2026-12-01 13:16,GIG,FAI,2026-12-17,2026-12-21,12724,American e Alaska,2,explorar,,,Fairbanks,América do Norte,economica,iv
+2026-12-01 13:16,GIG,DUD,2026-12-17,2026-12-21,26735,LATAM e Air New Zealand,3,explorar,,,Dunedin,Oceania,economica,iv
+2026-12-01 13:16,GIG,SSA,2027-03-11,2027-03-14,835,LATAM,0,explorar,,,Salvador,Brasil,economica,iv
+2026-12-01 13:16,GIG,USH,2027-04-23,2027-04-26,2015,JetSMART,1,explorar,,,Ushuaia,América do Sul,economica,iv
+2026-12-01 13:16,GIG,FTE,2027-04-22,2027-04-25,2182,JetSMART,1,explorar,,,El Calafate,América do Sul,economica,iv
+2026-12-01 13:16,GIG,SEZ,2026-12-10,2026-12-14,10525,Ethiopian e Gol,2,explorar,,,Ilha de Mahé,África,economica,iv
+2026-12-01 13:16,GIG,UBN,2026-12-17,2026-12-21,19053,"ITA, Lufthansa e MIAT",2,explorar,,,Ulan Bator,Ásia,economica,iv
+2026-12-01 13:16,GIG,HRB,2026-12-17,2026-12-21,17056,"Air France, KLM e China Eastern",2,explorar,,,Harbin,Ásia,economica,iv
+2026-12-01 13:16,GIG,NQZ,2026-12-17,2026-12-21,12723,"Gol, LATAM e Turkish Airlines",2,explorar,,,Astana,Ásia,economica,iv
+2026-12-01 13:16,GIG,FEN,2027-03-05,2027-03-08,2164,LATAM,1,explorar,,,Fernando de Noronha,Brasil,economica,iv
+2026-12-01 13:16,GIG,KZN,2026-12-17,2026-12-21,16775,"Gol, LATAM e Turkish Airlines",2,explorar,,,Cazã,Ásia,economica,iv
+2026-12-01 13:16,GIG,WKJ,2026-12-17,2026-12-21,28457,ANA e United,3,explorar,,,Wakkanai,Ásia,economica,iv
+2026-12-01 13:16,GIG,LGW,2027-05-17,2027-05-25,3695,Tap Air Portugal,1,explorar,,,Londres,Europa,economica,iv
+2026-12-01 13:16,GIG,LGA,2027-02-26,2027-03-05,3173,American,1,explorar,,,Nova Iorque,América do Norte,economica,iv
+2026-12-01 13:16,GIG,AEP,2027-03-18,2027-03-26,1382,JetSMART,0,explorar,,,Buenos Aires,América do Sul,economica,iv
+2026-12-01 13:16,GIG,LIS,2027-02-22,2027-03-02,4581,LATAM e Tap Air Portugal,1,explorar,,,Lisboa,Europa,economica,iv
+2026-12-01 13:16,GIG,CDG,2027-02-19,2027-02-25,4661,LATAM,1,explorar,,,Paris,Europa,economica,iv
+2026-12-01 13:16,GIG,SIN,2027-03-07,2027-03-14,9373,Ethiopian e Gol,2,explorar,,,Singapura,Ásia,economica,iv
+2026-12-01 13:16,GIG,FCO,2027-02-18,2027-02-24,4691,Iberia e Tap Air Portugal,1,explorar,,,Roma,Europa,economica,iv
+2026-12-01 13:16,GIG,BCN,2027-03-07,2027-03-13,4312,LATAM,1,explorar,,,Barcelona,Europa,economica,iv
+2026-12-01 13:16,GIG,SFO,2027-01-22,2027-01-28,4266,Air Canada,1,explorar,,,São Francisco,América do Norte,economica,iv
+2026-12-01 13:16,GIG,LAX,2027-02-25,2027-03-06,3993,COPA,1,explorar,,,Los Angeles,América do Norte,economica,iv
+2026-12-01 13:16,GIG,AMS,2027-03-04,2027-03-13,4518,LATAM e Tap Air Portugal,1,explorar,,,Amsterdã,Europa,economica,iv
+2026-12-01 13:16,GIG,DXB,2027-02-18,2027-02-24,6364,Emirates,0,explorar,,,Dubai,Oriente Médio,economica,iv
+2026-12-01 13:16,GIG,VCE,2027-03-01,2027-03-07,4971,Tap Air Portugal,1,explorar,,,Veneza,Europa,economica,iv
+2026-12-01 13:16,GIG,ORD,2027-02-22,2027-03-02,2703,Avianca,1,explorar,,,Chicago,América do Norte,economica,iv
+2026-12-01 13:16,GIG,DCA,2027-01-22,2027-01-28,3997,Air Canada,1,explorar,,,"Washington, D.C.",América do Norte,economica,iv
+2026-12-01 13:16,GIG,HKG,2027-02-18,2027-02-26,8862,Emirates,1,explorar,,,Hong Kong,Ásia,economica,iv
+2026-12-01 13:16,GIG,HND,2026-12-07,2026-12-13,7378,American,1,explorar,,,Tóquio,Ásia,economica,iv
+2026-12-01 13:16,GIG,BKK,2027-03-08,2027-03-14,9236,LATAM e Qatar Airways,2,explorar,,,Bangkok,Ásia,economica,iv
+2026-12-01 13:16,GIG,BER,2027-03-11,2027-03-18,4978,Tap Air Portugal,2,explorar,,,Berlim,Europa,economica,iv
+2026-12-01 13:16,GIG,LAS,2027-01-22,2027-01-28,4597,Air Canada,2,explorar,,,Las Vegas,América do Norte,economica,iv
+2026-12-01 13:16,GIG,FLR,2027-03-15,2027-03-21,4960,Tap Air Portugal,1,explorar,,,Florença,Europa,economica,iv
+2026-12-01 13:16,GIG,FLL,2027-05-24,2027-05-30,3924,Avianca,1,explorar,,,Miami,América do Norte,economica,iv
+2026-12-01 13:16,GIG,EDI,2027-05-23,2027-05-31,5682,British Airways,1,explorar,,,Edimburgo,Europa,economica,iv
+2026-12-01 13:16,GIG,SYD,2027-05-27,2027-06-03,9455,LATAM,1,explorar,,,Sydney,Oceania,economica,iv
+2026-12-01 13:16,GIG,BOS,2027-02-18,2027-02-24,2717,COPA,1,explorar,,,Boston,América do Norte,economica,iv
+2026-12-01 13:16,GIG,PRG,2027-03-08,2027-03-14,4996,Tap Air Portugal,1,explorar,,,Praga,Europa,economica,iv
+2026-12-01 13:16,GIG,MAD,2027-03-11,2027-03-17,4721,LATAM e Tap Air Portugal,1,explorar,,,Madrid,Europa,economica,iv
+2026-12-01 13:16,GIG,ATH,2027-03-19,2027-03-25,4989,Tap Air Portugal,2,explorar,,,Atenas,Europa,economica,iv
+2026-12-01 13:16,GIG,IST,2027-04-26,2027-05-04,5666,British Airways,1,explorar,,,Istambul,Europa,economica,iv
+2026-12-01 13:16,GIG,VIE,2027-03-08,2027-03-14,4825,Iberia,1,explorar,,,Viena,Europa,economica,iv
+2026-12-01 13:16,GIG,BUD,2027-03-19,2027-03-27,6730,"ITA, Air Serbia e KLM",2,explorar,,,Budapeste,Europa,economica,iv
+2026-12-01 13:16,GIG,SAN,2027-02-28,2027-03-08,4231,Air Canada,2,explorar,,,San Diego,América do Norte,economica,iv
+2026-12-01 13:16,GIG,SEA,2027-02-28,2027-03-09,4792,Air Canada,2,explorar,,,Seattle,América do Norte,economica,iv
+2026-12-01 13:16,GIG,CPT,2027-04-11,2027-04-19,4295,LATAM,1,explorar,,,Cidade do Cabo,África,economica,iv
+2026-12-01 13:16,GIG,MLA,2027-05-28,2027-06-04,5475,ITA,1,explorar,,,Malta,Europa,economica,iv
+2026-12-01 13:16,GIG,JTR,2027-04-30,2027-05-08,7188,British Airways e LATAM,2,explorar,,,Santorini,Europa,economica,iv
+2026-12-01 13:16,GIG,MEL,2027-03-04,2027-03-10,10376,Iberia e Qatar Airways,2,explorar,,,Melbourne,Oceania,economica,iv
+2026-12-01 13:16,GIG,YYZ,2027-02-22,2027-03-03,3149,Avianca,1,explorar,,,Toronto,América do Norte,economica,iv
+2026-12-01 13:16,GIG,DUB,2027-03-08,2027-03-14,4909,Tap Air Portugal,1,explorar,,,Dublin,Europa,economica,iv
+2026-12-01 13:16,GIG,YVR,2027-02-26,2027-03-04,4207,Air Canada,2,explorar,,,Vancouver,América do Norte,economica,iv
+2026-12-01 13:16,GIG,CPH,2027-03-07,2027-03-13,4848,Tap Air Portugal,2,explorar,,,Copenhague,Europa,economica,iv
+2026-12-01 13:16,GIG,MRU,2027-01-18,2027-01-25,11749,"Discover Airlines, ITA, Lufthansa e Austrian",3,explorar,,,Ilha Maurícia,África,economica,iv
+2026-12-01 13:16,GIG,YUL,2027-03-01,2027-03-08,3446,American,2,explorar,,,Montreal,América do Norte,economica,iv
+2026-12-01 13:16,GIG,BOM,2027-02-25,2027-03-04,7523,British Airways e LATAM,2,explorar,,,Mumbai,Ásia,economica,iv
+2026-12-01 13:16,GIG,PER,2027-02-18,2027-02-25,10905,"Iberia, Qatar Airways e Virgin Australia",2,explorar,,,Perth,Oceania,economica,iv
+2026-12-01 13:16,GIG,ITM,2027-01-25,2027-02-02,9503,ITA e ANA,2,explorar,,,Osaka,Ásia,economica,iv
+2026-12-01 13:16,GIG,YQB,2026-12-24,2026-12-30,5307,Air Canada e United,2,explorar,,,Quebec,América do Norte,economica,iv
+2026-12-01 13:16,GIG,ZQN,2027-01-14,2027-01-21,15092,American e Jetstar,2,explorar,,,Queenstown,Oceania,economica,iv
+2026-12-01 13:16,GIG,HNL,2027-02-05,2027-02-13,4897,Air Canada,2,explorar,,,Honolulu,América do Norte,economica,iv
+2026-12-01 13:16,GIG,JNB,2027-04-26,2027-05-05,3878,LATAM,1,explorar,,,Johanesburgo,África,economica,iv
+2026-12-01 13:16,GIG,LIH,2026-12-03,2026-12-09,8029,American,2,explorar,,,Kauai,América do Norte,economica,iv
+2026-12-01 13:16,GIG,LIM,2027-05-03,2027-05-11,2329,JetSMART,1,explorar,,,Lima,América do Sul,economica,iv
+2026-12-01 13:16,GIG,ANC,2027-01-22,2027-01-28,6625,COPA e United,2,explorar,,,Anchorage,América do Norte,economica,iv
+2026-12-01 13:16,GIG,BOB,2027-02-19,2027-02-25,32816,"COPA, Air Tahiti Nui, United e Air Tahiti",3,explorar,,,Bora Bora,Oceania,economica,iv
+2026-12-01 13:16,GIG,CGK,2027-03-15,2027-03-23,9963,LATAM e Qatar Airways,2,explorar,,,Jacarta,Ásia,economica,iv
+2026-12-01 13:16,GIG,PPT,2027-02-25,2027-03-03,10074,"LATAM, Air New Zealand e Air Tahiti Nui",3,explorar,,,Taiti,Oceania,economica,iv
+2026-12-01 13:16,GIG,IPC,2027-02-01,2027-02-07,12822,LATAM,1,explorar,,,Ilha de Páscoa,América do Sul,economica,iv
+2026-12-01 13:16,GIG,SSA,2027-03-01,2027-03-07,835,LATAM,0,explorar,,,Salvador,Brasil,economica,iv
+2026-12-01 13:16,GIG,USH,2027-04-16,2027-04-22,2015,JetSMART,1,explorar,,,Ushuaia,América do Sul,economica,iv
+2026-12-01 13:16,GIG,FTE,2027-04-29,2027-05-05,2182,JetSMART,1,explorar,,,El Calafate,América do Sul,economica,iv
+2026-12-01 13:16,GIG,SEZ,2026-12-14,2026-12-21,9415,Ethiopian e Gol,2,explorar,,,Ilha de Mahé,África,economica,iv
+2026-12-01 13:16,GIG,UBN,2026-12-03,2026-12-09,14191,"ITA, Lufthansa e MIAT",2,explorar,,,Ulan Bator,Ásia,economica,iv
+2026-12-01 13:16,GIG,NQZ,2026-12-03,2026-12-09,14656,Emirates e flydubai,1,explorar,,,Astana,Ásia,economica,iv
+2026-12-01 13:16,GIG,FEN,2027-02-19,2027-02-25,1998,Gol,1,explorar,,,Fernando de Noronha,Brasil,economica,iv
+2026-12-01 13:16,GIG,KZN,2026-12-03,2026-12-09,13333,Emirates e flydubai,1,explorar,,,Cazã,Ásia,economica,iv
+2026-12-01 13:16,GIG,WKJ,2026-12-03,2026-12-09,29601,Lufthansa e ANA,2,explorar,,,Wakkanai,Ásia,economica,iv
+2026-12-01 13:16,GIG,LGA,2027-02-26,2027-03-11,3173,American,1,explorar,,,Nova Iorque,América do Norte,economica,iv
+2026-12-01 13:16,GIG,LIS,2027-02-22,2027-03-08,4580,LATAM e Tap Air Portugal,1,explorar,,,Lisboa,Europa,economica,iv
+2026-12-01 13:16,GIG,CDG,2027-02-19,2027-03-04,4661,LATAM,1,explorar,,,Paris,Europa,economica,iv
+2026-12-01 13:16,GIG,LGW,2027-04-19,2027-05-03,3988,Tap Air Portugal,1,explorar,,,Londres,Europa,economica,iv
+2026-12-01 13:16,GIG,SIN,2027-03-08,2027-03-22,7746,American e Qatar Airways,2,explorar,,,Singapura,Ásia,economica,iv
+2026-12-01 13:16,GIG,FCO,2027-03-21,2027-04-03,4657,LATAM e Tap Air Portugal,1,explorar,,,Roma,Europa,economica,iv
+2026-12-01 13:16,GIG,BCN,2027-03-07,2027-03-23,4312,LATAM,1,explorar,,,Barcelona,Europa,economica,iv
+2026-12-01 13:16,GIG,SFO,2027-01-24,2027-02-08,4269,Air Canada,1,explorar,,,São Francisco,América do Norte,economica,iv
+2026-12-01 13:16,GIG,LAX,2027-03-22,2027-04-06,3993,COPA,1,explorar,,,Los Angeles,América do Norte,economica,iv
+2026-12-01 13:16,GIG,AMS,2027-03-01,2027-03-14,4518,LATAM e Tap Air Portugal,1,explorar,,,Amsterdã,Europa,economica,iv
+2026-12-01 13:16,GIG,DXB,2027-02-18,2027-03-04,6364,Emirates,0,explorar,,,Dubai,Oriente Médio,economica,iv
+2026-12-01 13:16,GIG,VCE,2027-03-01,2027-03-14,4971,Tap Air Portugal,1,explorar,,,Veneza,Europa,economica,iv
+2026-12-01 13:16,GIG,ORD,2027-02-20,2027-03-08,2703,Avianca,1,explorar,,,Chicago,América do Norte,economica,iv
+2026-12-01 13:16,GIG,DCA,2027-01-24,2027-02-09,3997,Air Canada,1,explorar,,,"Washington, D.C.",América do Norte,economica,iv
+2026-12-01 13:16,GIG,HKG,2027-02-04,2027-02-18,7169,United,2,explorar,,,Hong Kong,Ásia,economica,iv
+2026-12-01 13:16,GIG,HND,2026-12-07,2026-12-20,7378,American,1,explorar,,,Tóquio,Ásia,economica,iv
+2026-12-01 13:16,GIG,BKK,2027-04-24,2027-05-07,7774,Iberia e Qatar Airways,2,explorar,,,Bangkok,Ásia,economica,iv
+2026-12-01 13:16,GIG,BER,2027-03-19,2027-04-04,4978,Tap Air Portugal,1,explorar,,,Berlim,Europa,economica,iv
+2026-12-01 13:16,GIG,LAS,2027-01-24,2027-02-08,4597,Air Canada,1,explorar,,,Las Vegas,América do Norte,economica,iv
+2026-12-01 13:16,GIG,FLR,2027-05-20,2027-06-02,6135,Air Dolomiti e Lufthansa,1,explorar,,,Florença,Europa,economica,iv
+2026-12-01 13:16,GIG,FLL,2027-04-04,2027-04-17,3924,Avianca,1,explorar,,,Miami,América do Norte,economica,iv
+2026-12-01 13:16,GIG,EDI,2027-05-23,2027-06-07,5682,British Airways,1,explorar,,,Edimburgo,Europa,economica,iv
+2026-12-01 13:16,GIG,SYD,2027-05-27,2027-06-09,9015,LATAM e Qantas,3,explorar,,,Sydney,Oceania,economica,iv
+2026-12-01 13:16,GIG,BOS,2027-03-08,2027-03-22,2717,COPA,1,explorar,,,Boston,América do Norte,economica,iv
+2026-12-01 13:16,GIG,PRG,2027-02-01,2027-02-16,6786,KLM,1,explorar,,,Praga,Europa,economica,iv
+2026-12-01 13:16,GIG,MAD,2027-03-11,2027-03-24,4721,LATAM e Tap Air Portugal,1,explorar,,,Madrid,Europa,economica,iv
+2026-12-01 13:16,GIG,ATH,2027-03-19,2027-04-01,4989,Tap Air Portugal,2,explorar,,,Atenas,Europa,economica,iv
+2026-12-01 13:16,GIG,IST,2027-04-26,2027-05-12,5666,British Airways,1,explorar,,,Istambul,Europa,economica,iv
+2026-12-01 13:16,GIG,VIE,2027-05-23,2027-06-05,4945,Iberia,1,explorar,,,Viena,Europa,economica,iv
+2026-12-01 13:16,GIG,BUD,2027-02-22,2027-03-07,6828,KLM,1,explorar,,,Budapeste,Europa,economica,iv
+2026-12-01 13:16,GIG,SAN,2027-02-28,2027-03-16,4231,Air Canada,1,explorar,,,San Diego,América do Norte,economica,iv
+2026-12-01 13:16,GIG,SEA,2027-02-28,2027-03-13,4792,Air Canada,2,explorar,,,Seattle,América do Norte,economica,iv
+2026-12-01 13:16,GIG,CPT,2027-02-26,2027-03-11,4295,LATAM,1,explorar,,,Cidade do Cabo,África,economica,iv
+2026-12-01 13:16,GIG,MLA,2027-05-28,2027-06-11,5475,ITA,1,explorar,,,Malta,Europa,economica,iv
+2026-12-01 13:16,GIG,JTR,2027-05-14,2027-05-28,7624,British Airways e LATAM,2,explorar,,,Santorini,Europa,economica,iv
+2026-12-01 13:16,GIG,MEL,2027-03-04,2027-03-17,10510,LATAM,1,explorar,,,Melbourne,Oceania,economica,iv
+2026-12-01 13:16,GIG,YYZ,2027-02-01,2027-02-15,3149,Avianca,1,explorar,,,Toronto,América do Norte,economica,iv
+2026-12-01 13:16,GIG,DUB,2027-03-08,2027-03-22,4909,Tap Air Portugal,1,explorar,,,Dublin,Europa,economica,iv
+2026-12-01 13:16,GIG,YVR,2027-02-07,2027-02-20,4207,Air Canada,2,explorar,,,Vancouver,América do Norte,economica,iv
+2026-12-01 13:16,GIG,CPH,2027-03-07,2027-03-22,4848,Tap Air Portugal,1,explorar,,,Copenhague,Europa,economica,iv
+2026-12-01 13:16,GIG,MSY,2027-01-29,2027-02-11,4687,Air Canada,1,explorar,,,Nova Orleans,América do Norte,economica,iv
+2026-12-01 13:16,GIG,MRU,2026-12-03,2026-12-16,11787,Air France e Air Mauritius,1,explorar,,,Ilha Maurícia,África,economica,iv
+2026-12-01 13:16,GIG,YUL,2027-02-18,2027-03-03,3723,Delta,1,explorar,,,Montreal,América do Norte,economica,iv
+2026-12-01 13:16,GIG,BOM,2027-01-25,2027-02-08,9713,Lufthansa e SWISS,2,explorar,,,Mumbai,Ásia,economica,iv
+2026-12-01 13:16,GIG,AEP,2027-03-15,2027-03-28,1659,JetSMART,0,explorar,,,Buenos Aires,América do Sul,economica,iv
+2026-12-01 13:16,GIG,PER,2026-12-03,2026-12-16,21024,LATAM e Qantas,2,explorar,,,Perth,Oceania,economica,iv
+2026-12-01 13:16,GIG,KIX,2027-02-26,2027-03-11,9712,United,2,explorar,,,Osaka,Ásia,economica,iv
+2026-12-01 13:16,GIG,YQB,2026-12-03,2026-12-16,13375,Air Canada e LATAM,2,explorar,,,Quebec,América do Norte,economica,iv
+2026-12-01 13:16,GIG,ZQN,2026-12-03,2026-12-16,24035,LATAM e Qantas,2,explorar,,,Queenstown,Oceania,economica,iv
+2026-12-01 13:16,GIG,HNL,2027-02-05,2027-02-19,4897,Air Canada,2,explorar,,,Honolulu,América do Norte,economica,iv
+2026-12-01 13:16,GIG,JNB,2027-03-06,2027-03-21,3878,LATAM,1,explorar,,,Johanesburgo,África,economica,iv
+2026-12-01 13:16,GIG,LIH,2026-12-03,2026-12-16,9999,American,2,explorar,,,Kauai,América do Norte,economica,iv
+2026-12-01 13:16,GIG,LIM,2027-05-22,2027-06-07,2404,JetSMART,1,explorar,,,Lima,América do Sul,economica,iv
+2026-12-01 13:16,GIG,ANC,2026-12-03,2026-12-16,10954,United,2,explorar,,,Anchorage,América do Norte,economica,iv
+2026-12-01 13:16,GIG,CGK,2027-03-07,2027-03-23,9264,"Iberia, LATAM e Qatar Airways",2,explorar,,,Jacarta,Ásia,economica,iv
+2026-12-01 13:16,GIG,PPT,2026-12-03,2026-12-16,44175,"COPA, Delta e Air Tahiti Nui",2,explorar,,,Taiti,Oceania,economica,iv
+2026-12-01 13:16,GIG,FAI,2026-12-03,2026-12-16,12674,Delta,2,explorar,,,Fairbanks,América do Norte,economica,iv
+2026-12-01 13:16,GIG,DUD,2026-12-03,2026-12-16,24512,"LATAM, Air New Zealand e Qantas",3,explorar,,,Dunedin,Oceania,economica,iv
+2026-12-01 13:16,GIG,SSA,2027-03-01,2027-03-14,835,LATAM,0,explorar,,,Salvador,Brasil,economica,iv
+2026-12-01 13:16,GIG,USH,2027-04-19,2027-05-03,2015,JetSMART,1,explorar,,,Ushuaia,América do Sul,economica,iv
+2026-12-01 13:16,GIG,FTE,2026-12-03,2026-12-16,5612,JetSMART,1,explorar,,,El Calafate,América do Sul,economica,iv
+2026-12-01 13:16,GIG,SEZ,2026-12-03,2026-12-16,15462,Emirates e Gol,2,explorar,,,Ilha de Mahé,África,economica,iv
+2026-12-01 13:16,GIG,UBN,2026-12-03,2026-12-16,15057,"ITA, Lufthansa e MIAT",2,explorar,,,Ulan Bator,Ásia,economica,iv
+2026-12-01 13:16,GIG,HRB,2026-12-03,2026-12-16,15713,Air France e China Eastern,2,explorar,,,Harbin,Ásia,economica,iv
+2026-12-01 13:16,GIG,NQZ,2026-12-03,2026-12-16,13994,"Gol, LATAM e Turkish Airlines",2,explorar,,,Astana,Ásia,economica,iv
+2026-12-01 13:16,GIG,FEN,2027-02-19,2027-03-04,2000,LATAM,1,explorar,,,Fernando de Noronha,Brasil,economica,iv
+2026-12-01 13:16,GIG,KZN,2026-12-03,2026-12-16,10897,Emirates e flydubai,1,explorar,,,Cazã,Ásia,economica,iv
+2026-12-01 13:16,GIG,GPS,2026-12-03,2026-12-16,4526,Avianca,3,explorar,,,Ilha de Baltra,América do Sul,economica,iv
+2026-12-01 13:16,GIG,WKJ,2026-12-03,2026-12-16,29601,Lufthansa e ANA,2,explorar,,,Wakkanai,Ásia,economica,iv
+2026-12-01 13:16,GRU,BOB,2027-02-22,2027-03-03,13256,Delta + Air Tahiti Nui + Air Moana,3,google,15000,42000,Bora Bora,Oceania,economica,iv
+2026-12-01 13:16,CNF,BOM,2026-12-17,2026-12-21,12979,Azul + Ethiopian,2,google,7100,11000,Mumbai,Ásia,economica,iv
+2026-12-01 13:16,GIG,LIM,2027-04-08,2027-04-12,2495,JetSMART,1,google,2050,3400,Lima,América do Sul,economica,iv
+2026-12-01 13:16,GRU,BUD,2027-02-11,2027-02-15,6043,United + Lufthansa,2,google,6100,7100,Budapeste,Europa,economica,iv
+2026-12-01 13:16,CNF,BOB,2026-12-03,2026-12-07,14759,COPA + Air Tahiti Nui + Air Tahiti,4,google,19500,48000,Bora Bora,Oceania,economica,iv
+2026-12-01 13:16,CNF,PRG,2027-01-25,2027-02-08,10262,LATAM + Lufthansa,2,google,7600,11500,Praga,Europa,economica,iv
+2026-12-01 13:16,GRU,PPT,2027-05-15,2027-05-21,9904,Emirates + Air Tahiti Nui,2,google,9800,17500,Taiti,Oceania,economica,iv
+2026-12-01 13:16,GRU,BCN,2027-04-08,2027-04-15,3352,Royal Air Maroc,1,google,4350,6700,Barcelona,Europa,economica,iv
+2026-12-01 13:16,GIG,YQB,2026-12-24,2026-12-30,5307,American,2,google,6000,9500,Quebec,América do Norte,economica,iv
+2026-12-01 13:16,GIG,SIN,2027-03-08,2027-03-22,7746,LATAM + Qatar Airways,2,google,7100,9400,Singapura,Ásia,economica,iv
+2026-12-01 13:16,CNF,YYZ,2027-03-04,2027-03-07,4875,Azul + United,2,google,3500,5400,Toronto,América do Norte,economica,iv
+2026-12-01 13:16,GRU,BOB,2026-12-25,2026-12-28,19160,LATAM + Air France + Air Tahiti,2,google,21500,52000,Bora Bora,Oceania,economica,iv
+2026-12-01 13:16,CNF,LIM,2027-04-29,2027-05-03,3088,COPA,1,google,2700,3650,Lima,América do Sul,economica,iv
+2026-12-01 13:16,CNF,AEP,2027-05-09,2027-05-18,2623,LATAM,1,google,1850,2350,Buenos Aires,América do Sul,economica,iv
+2026-12-01 13:16,CNF,AEP,2027-05-16,2027-06-01,2634,LATAM,1,google,1850,2350,Buenos Aires,América do Sul,economica,iv
+2026-12-01 13:16,GIG,LGA,2027-03-04,2027-03-07,2734,Gol + United,2,google,2650,5400,Nova Iorque,América do Norte,economica,iv
+2026-12-01 13:16,GIG,LGA,2027-02-26,2027-03-05,3173,Delta,1,google,2800,4600,Nova Iorque,América do Norte,economica,iv
+2026-12-01 13:16,GIG,LGA,2027-02-26,2027-03-11,3173,Gol + American,2,google,2700,4000,Nova Iorque,América do Norte,economica,iv
+2026-12-01 13:16,CNF,DMK,2027-04-29,2027-05-02,10199,Gol + Emirates + flydubai,2,google,12500,30000,Bangkok,Ásia,economica,iv
+2026-12-01 13:16,GIG,DCA,2027-01-24,2027-02-09,3997,American,1,google,3400,9800,"Washington, D.C.",América do Norte,economica,iv
+2026-12-01 13:16,CNF,LAS,2027-03-25,2027-04-02,5554,Azul + Air Canada,2,google,3500,5100,Las Vegas,América do Norte,economica,iv
+2026-12-01 13:16,CNF,FLR,2027-01-25,2027-02-01,6827,Azul + ITA,2,google,6800,12000,Florença,Europa,economica,iv
+2026-12-01 13:16,CNF,EDI,2027-02-22,2027-03-02,6340,Gol + KLM,2,google,6000,7500,Edimburgo,Europa,economica,iv
+2026-12-01 13:16,CNF,SYD,2027-03-01,2027-03-10,8987,LATAM + Qantas,2,google,8500,11000,Sydney,Oceania,economica,iv
+2026-12-01 13:16,GRU,EWR,2027-03-18,2027-03-22,2705,Air Canada + United,1,google,3200,4700,Nova Iorque,América do Norte,economica,iv
+2026-12-01 13:16,GRU,SFB,2027-05-21,2027-05-23,2442,Arajet,1,google,2950,4700,Orlando,América do Norte,economica,iv
+2026-12-01 13:16,GRU,SFB,2027-03-07,2027-03-13,2660,Arajet,1,google,2050,3950,Orlando,América do Norte,economica,iv
+2026-12-01 13:16,GRU,SCL,2026-12-07,2026-12-13,1595,LATAM,0,google,1600,2550,Santiago,América do Sul,economica,iv
+2026-12-01 13:16,GRU,EWR,2027-03-18,2027-04-01,2899,Air Canada,1,google,2600,4150,Nova Iorque,América do Norte,economica,iv
+2026-12-01 13:16,GRU,SFB,2027-04-25,2027-05-09,2754,Arajet,1,google,2500,4850,Orlando,América do Norte,economica,iv
+2026-12-01 13:16,GIG,KZN,2026-12-17,2026-12-21,16775,Gol + Turkish Airlines,2,google,,,Cazã,Ásia,economica,iv
+2026-12-01 13:16,GIG,LIS,2027-02-22,2027-03-08,4580,LATAM,1,google,4300,5400,Lisboa,Europa,economica,iv
+2026-12-01 13:16,GIG,JTR,2027-05-14,2027-05-28,8895,Lufthansa + Discover Airlines,1,google,8400,10000,Santorini,Europa,economica,iv
+2026-12-01 13:16,CNF,ATH,2027-02-11,2027-02-18,5338,LATAM + Air France,2,google,5900,7400,Atenas,Europa,economica,iv
+2026-12-01 13:16,CNF,MLA,2027-04-11,2027-04-20,5981,Gol + KLM + KM Malta Airlines,2,google,5900,9500,Malta,Europa,economica,iv
+2026-12-01 13:16,CNF,YYZ,2027-03-11,2027-03-17,4875,Azul + United,2,google,3450,5000,Toronto,América do Norte,economica,iv
+2026-12-01 13:16,CNF,YVR,2027-02-22,2027-03-01,5165,Gol + United,2,google,4450,5700,Vancouver,América do Norte,economica,iv
+2026-12-01 13:16,CNF,YUL,2027-02-27,2027-03-05,4845,Gol + United + Air Canada,2,google,4250,5500,Montreal,América do Norte,economica,iv
+2026-12-01 13:16,GIG,PPT,2027-02-25,2027-03-03,10074,Delta + Air France,2,google,12000,23500,Taiti,Oceania,economica,iv
+2026-12-01 13:16,CNF,ORD,2027-02-11,2027-02-15,4283,Gol + Aeromexico,2,google,5000,9100,Chicago,América do Norte,economica,iv
+2026-12-01 13:16,CNF,USH,2027-04-17,2027-04-19,4061,LATAM + Aerolineas Argentinas,2,google,3400,5300,Ushuaia,América do Sul,economica,iv
+2026-12-01 13:16,CNF,SEZ,2026-12-17,2026-12-21,10746,Gol + Emirates,2,google,,,Ilha de Mahé,África,economica,iv
+2026-12-01 13:16,CNF,WKJ,2026-12-17,2026-12-21,27278,Azul + United + ANA,3,google,,,Wakkanai,Ásia,economica,iv
+2026-12-01 13:16,CNF,LIS,2027-02-22,2027-03-08,4820,LATAM + Tap Air Portugal,1,google,4000,5700,Lisboa,Europa,economica,iv
+2026-12-01 13:16,CNF,JFK,2027-02-01,2027-02-16,3815,COPA,1,google,3550,4650,Nova Iorque,América do Norte,economica,iv
+2026-12-01 13:16,GIG,WKJ,2026-12-17,2026-12-21,28457,United + ANA,3,google,,,Wakkanai,Ásia,economica,iv
+2026-12-01 13:16,CNF,MRU,2026-12-17,2026-12-21,14125,Gol + ITA,2,google,,,Ilha Maurícia,África,economica,iv
+2026-12-01 13:16,CNF,SAN,2027-01-29,2027-02-05,5198,Azul + United,2,google,3950,8700,San Diego,América do Norte,economica,iv
+2026-12-01 13:16,GIG,JFK,2027-05-22,2027-05-28,12633,Avianca,1,explorar,,,Nova Iorque,América do Norte,executiva,iv
+2026-12-01 13:16,GIG,LIS,2027-02-19,2027-02-25,11741,Iberia e LATAM,1,explorar,,,Lisboa,Europa,executiva,iv
+2026-12-01 13:16,GIG,ORY,2027-02-19,2027-02-25,12776,Tap Air Portugal,1,explorar,,,Paris,Europa,executiva,iv
+2026-12-01 13:16,GIG,LGW,2027-02-19,2027-02-25,12860,Tap Air Portugal,1,explorar,,,Londres,Europa,executiva,iv
+2026-12-01 13:16,GIG,SIN,2027-03-04,2027-03-10,34903,"LATAM, Qantas e Qatar Airways",2,explorar,,,Singapura,Ásia,executiva,iv
+2026-12-01 13:16,GIG,FCO,2027-02-19,2027-02-25,12090,Iberia e LATAM,1,explorar,,,Roma,Europa,executiva,iv
+2026-12-01 13:16,GIG,BCN,2027-03-14,2027-03-23,11950,LATAM,1,explorar,,,Barcelona,Europa,executiva,iv
+2026-12-01 13:16,GIG,SFO,2027-03-04,2027-03-10,13137,Avianca,2,explorar,,,São Francisco,América do Norte,executiva,iv
+2026-12-01 13:16,GIG,LAX,2027-03-05,2027-03-11,14268,Avianca,2,explorar,,,Los Angeles,América do Norte,executiva,iv
+2026-12-01 13:16,GIG,AMS,2027-02-19,2027-02-25,12878,Iberia e LATAM,1,explorar,,,Amsterdã,Europa,executiva,iv
+2026-12-01 13:16,GIG,DXB,2027-02-22,2027-03-01,25179,LATAM e Qatar Airways,2,explorar,,,Dubai,Oriente Médio,executiva,iv
+2026-12-01 13:16,GIG,VCE,2027-02-18,2027-02-26,12927,"Avianca, Iberia e Air Europa",2,explorar,,,Veneza,Europa,executiva,iv
+2026-12-01 13:16,GIG,ORD,2027-04-10,2027-04-16,15931,Avianca,1,explorar,,,Chicago,América do Norte,executiva,iv
+2026-12-01 13:16,GIG,IAD,2027-02-25,2027-03-03,14041,Avianca,1,explorar,,,"Washington, D.C.",América do Norte,executiva,iv
+2026-12-01 13:16,GIG,HKG,2027-05-27,2027-06-02,35842,LATAM e Qatar Airways,2,explorar,,,Hong Kong,Ásia,executiva,iv
+2026-12-01 13:16,GIG,HND,2027-04-29,2027-05-05,34361,British Airways,1,explorar,,,Tóquio,Ásia,executiva,iv
+2026-12-01 13:16,GIG,BKK,2027-03-08,2027-03-15,33396,LATAM e Qatar Airways,2,explorar,,,Bangkok,Ásia,executiva,iv
+2026-12-01 13:16,GIG,BER,2027-02-19,2027-02-25,12914,Tap Air Portugal,1,explorar,,,Berlim,Europa,executiva,iv
+2026-12-01 13:16,GIG,LAS,2027-03-18,2027-03-24,19697,COPA,1,explorar,,,Las Vegas,América do Norte,executiva,iv
+2026-12-01 13:16,GIG,FLR,2027-02-21,2027-03-01,13028,Tap Air Portugal,2,explorar,,,Florença,Europa,executiva,iv
+2026-12-01 13:16,GIG,MIA,2027-02-18,2027-02-24,12141,COPA,1,explorar,,,Miami,América do Norte,executiva,iv
+2026-12-01 13:16,GIG,EDI,2027-02-19,2027-02-26,15507,"Air France, KLM e LATAM",2,explorar,,,Edimburgo,Europa,executiva,iv
+2026-12-01 13:16,GIG,SYD,2027-05-24,2027-05-30,28704,LATAM e Qantas,2,explorar,,,Sydney,Oceania,executiva,iv
+2026-12-01 13:16,GIG,BOS,2027-03-29,2027-04-07,13841,Avianca e United,2,explorar,,,Boston,América do Norte,executiva,iv
+2026-12-01 13:16,GIG,PRG,2027-02-19,2027-02-25,14438,Tap Air Portugal,1,explorar,,,Praga,Europa,executiva,iv
+2026-12-01 13:16,GIG,MAD,2027-03-13,2027-03-21,11948,Iberia e LATAM,1,explorar,,,Madrid,Europa,executiva,iv
+2026-12-01 13:16,GIG,ATH,2027-04-08,2027-04-15,17467,Tap Air Portugal,2,explorar,,,Atenas,Europa,executiva,iv
+2026-12-01 13:16,GIG,SAW,2027-02-21,2027-03-02,17964,ITA e Pegasus,1,explorar,,,Istambul,Europa,executiva,iv
+2026-12-01 13:16,GIG,VIE,2027-02-18,2027-02-26,14097,Avianca e Austrian,2,explorar,,,Viena,Europa,executiva,iv
+2026-12-01 13:16,GIG,BUD,2027-03-25,2027-04-01,14218,Avianca e British Airways,2,explorar,,,Budapeste,Europa,executiva,iv
+2026-12-01 13:16,GIG,SAN,2027-04-09,2027-04-17,20041,COPA,1,explorar,,,San Diego,América do Norte,executiva,iv
+2026-12-01 13:16,GIG,SEA,2027-04-18,2027-04-25,20867,Alaska e Avianca,2,explorar,,,Seattle,América do Norte,executiva,iv
+2026-12-01 13:16,GIG,CPT,2027-05-27,2027-06-03,19190,"Gol, LATAM e South African",2,explorar,,,Cidade do Cabo,África,executiva,iv
+2026-12-01 13:16,GIG,MLA,2027-04-08,2027-04-15,13977,"Air France, Gol, KLM e KM Malta Airlines",2,explorar,,,Malta,Europa,executiva,iv
+2026-12-01 13:16,GIG,JTR,2027-04-01,2027-04-08,21201,"Aegean, ITA, LATAM e Lufthansa",3,explorar,,,Santorini,Europa,executiva,iv
+2026-12-01 13:16,GIG,AVV,2027-05-07,2027-05-13,32965,"Jetstar, LATAM e Qantas",3,explorar,,,Melbourne,Oceania,executiva,iv
+2026-12-01 13:16,GIG,YYZ,2027-05-27,2027-06-02,13633,Avianca,1,explorar,,,Toronto,América do Norte,executiva,iv
+2026-12-01 13:16,GIG,DUB,2027-04-24,2027-05-03,14649,Tap Air Portugal,1,explorar,,,Dublin,Europa,executiva,iv
+2026-12-01 13:16,GIG,YVR,2027-04-25,2027-05-02,18875,Air Canada e Avianca,2,explorar,,,Vancouver,América do Norte,executiva,iv
+2026-12-01 13:16,GIG,CPH,2027-03-01,2027-03-07,15517,Tap Air Portugal,2,explorar,,,Copenhague,Europa,executiva,iv
+2026-12-01 13:16,GIG,MSY,2027-04-30,2027-05-06,22395,COPA e United,2,explorar,,,Nova Orleans,América do Norte,executiva,iv
+2026-12-01 13:16,GIG,MRU,2027-01-25,2027-02-01,29823,"Gol, LATAM e South African",3,explorar,,,Ilha Maurícia,África,executiva,iv
+2026-12-01 13:16,GIG,YUL,2027-04-22,2027-04-30,13138,Avianca,1,explorar,,,Montreal,América do Norte,executiva,iv
+2026-12-01 13:16,GIG,BOM,2027-04-01,2027-04-07,34605,British Airways e LATAM,2,explorar,,,Mumbai,Ásia,executiva,iv
+2026-12-01 13:16,GIG,EZE,2027-03-18,2027-03-25,3324,British Airways,0,explorar,,,Buenos Aires,América do Sul,executiva,iv
+2026-12-01 13:16,GIG,PER,2027-05-09,2027-05-15,36290,LATAM e Qantas,3,explorar,,,Perth,Oceania,executiva,iv
+2026-12-01 13:16,GIG,KIX,2027-03-08,2027-03-15,28704,"Cathay Pacific, Ethiopian e Gol",3,explorar,,,Osaka,Ásia,executiva,iv
+2026-12-01 13:16,GIG,YQB,2027-01-23,2027-01-30,16035,Air Canada e Avianca,2,explorar,,,Quebec,América do Norte,executiva,iv
+2026-12-01 13:16,GIG,ZQN,2026-12-05,2026-12-11,45698,LATAM e Air New Zealand,3,explorar,,,Queenstown,Oceania,executiva,iv
+2026-12-01 13:16,GIG,HNL,2027-03-12,2027-03-20,27483,COPA e United,2,explorar,,,Honolulu,América do Norte,executiva,iv
+2026-12-01 13:16,GIG,JNB,2027-04-12,2027-04-19,16660,Gol e South African,1,explorar,,,Johanesburgo,África,executiva,iv
+2026-12-01 13:16,GIG,LIH,2026-12-03,2026-12-09,45470,American,2,explorar,,,Kauai,América do Norte,executiva,iv
+2026-12-01 13:16,GIG,LIM,2027-05-07,2027-05-16,5664,LATAM,1,explorar,,,Lima,América do Sul,executiva,iv
+2026-12-01 13:16,GIG,ANC,2027-01-21,2027-01-28,31388,Delta,2,explorar,,,Anchorage,América do Norte,executiva,iv
+2026-12-01 13:16,GIG,BOB,2027-03-12,2027-03-19,64001,"COPA, Air Tahiti Nui e Air Tahiti",3,explorar,,,Bora Bora,Oceania,executiva,iv
+2026-12-01 13:16,GIG,CGK,2027-03-14,2027-03-21,32717,Ethiopian e Gol,3,explorar,,,Jacarta,Ásia,executiva,iv
+2026-12-01 13:16,GIG,PPT,2027-01-21,2027-01-27,30042,"LATAM, Air New Zealand e Air Tahiti Nui",2,explorar,,,Taiti,Oceania,executiva,iv
+2026-12-01 13:16,GIG,IPC,2027-02-28,2027-03-07,12853,LATAM,1,explorar,,,Ilha de Páscoa,América do Sul,executiva,iv
+2026-12-01 13:16,GIG,FAI,2026-12-03,2026-12-09,47801,Delta,2,explorar,,,Fairbanks,América do Norte,executiva,iv
+2026-12-01 13:16,GIG,FTE,2027-02-18,2027-02-24,13432,Aerolineas Argentinas e Emirates,2,explorar,,,El Calafate,América do Sul,executiva,iv
+2026-12-01 13:16,GIG,SEZ,2026-12-10,2026-12-16,32609,Ethiopian e Gol,2,explorar,,,Ilha de Mahé,África,executiva,iv
+2026-12-01 13:16,GIG,UBN,2026-12-03,2026-12-09,49575,"ITA, Gol, Lufthansa e MIAT",2,explorar,,,Ulan Bator,Ásia,executiva,iv
+2026-12-01 13:16,GIG,HRB,2026-12-03,2026-12-09,105198,"Air China, Delta, Lufthansa e Asiana Airlines",2,explorar,,,Harbin,Ásia,executiva,iv
+2026-12-01 13:16,GIG,NQZ,2026-12-03,2026-12-09,60876,Gol e Turkish Airlines,2,explorar,,,Astana,Ásia,executiva,iv
+2026-12-01 13:16,GIG,KZN,2026-12-03,2026-12-09,56442,LATAM e Turkish Airlines,2,explorar,,,Cazã,Ásia,executiva,iv
+2026-12-01 13:16,GIG,GPS,2026-12-10,2026-12-16,10292,Avianca,2,explorar,,,Ilha de Baltra,América do Sul,executiva,iv
+2026-12-01 13:16,GIG,WKJ,2026-12-03,2026-12-09,117909,"American, JAL, Lufthansa e ANA",2,explorar,,,Wakkanai,Ásia,executiva,iv
+2026-12-01 13:16,GIG,JFK,2027-03-03,,1775,COPA,1,explorar,,,Nova Iorque,América do Norte,economica,ida
+2026-12-01 13:16,GIG,LIS,2027-03-19,,2162,Gol,0,explorar,,,Lisboa,Europa,economica,ida
+2026-12-01 13:16,GIG,CDG,2027-03-11,,2175,LATAM,1,explorar,,,Paris,Europa,economica,ida
+2026-12-01 13:16,GIG,LGW,2027-05-21,,1666,Tap Air Portugal,1,explorar,,,Londres,Europa,economica,ida
+2026-12-01 13:16,GIG,SIN,2027-03-17,,4192,American e Qatar Airways,2,explorar,,,Singapura,Ásia,economica,ida
+2026-12-01 13:16,GIG,FCO,2027-02-17,,2286,LATAM,1,explorar,,,Roma,Europa,economica,ida
+2026-12-01 13:16,GIG,BCN,2027-03-11,,2272,Iberia,1,explorar,,,Barcelona,Europa,economica,ida
+2026-12-01 13:16,GIG,SFO,2027-01-27,,3099,Air Canada,1,explorar,,,São Francisco,América do Norte,economica,ida
+2026-12-01 13:16,GIG,LAX,2027-01-27,,2929,Air Canada,1,explorar,,,Los Angeles,América do Norte,economica,ida
+2026-12-01 13:16,GIG,AMS,2027-02-20,,2059,LATAM,1,explorar,,,Amsterdã,Europa,economica,ida
+2026-12-01 13:16,GIG,DXB,2027-04-28,,3022,LATAM e Qatar Airways,2,explorar,,,Dubai,Oriente Médio,economica,ida
+2026-12-01 13:16,GIG,VCE,2027-03-10,,2479,Tap Air Portugal,1,explorar,,,Veneza,Europa,economica,ida
+2026-12-01 13:16,GIG,ORD,2027-04-21,,1742,Avianca e Gol,2,explorar,,,Chicago,América do Norte,economica,ida
+2026-12-01 13:16,GIG,BWI,2027-03-17,,2607,COPA,1,explorar,,,"Washington, D.C.",América do Norte,economica,ida
+2026-12-01 13:16,GIG,HKG,2027-03-12,,5186,ITA e Etihad,2,explorar,,,Hong Kong,Ásia,economica,ida
+2026-12-01 13:16,GIG,NRT,2027-01-27,,5127,JAL e LATAM,2,explorar,,,Tóquio,Ásia,economica,ida
+2026-12-01 13:16,GIG,BKK,2026-12-10,,4232,"ITA, Condor e Etihad",2,explorar,,,Bangkok,Ásia,economica,ida
+2026-12-01 13:16,GIG,BER,2027-03-10,,2254,Tap Air Portugal,1,explorar,,,Berlim,Europa,economica,ida
+2026-12-01 13:16,GIG,LAS,2027-03-03,,2724,COPA,1,explorar,,,Las Vegas,América do Norte,economica,ida
+2026-12-01 13:16,GIG,FLR,2027-03-10,,2479,Tap Air Portugal,1,explorar,,,Florença,Europa,economica,ida
+2026-12-01 13:16,GIG,FLL,2027-02-24,,2444,Air Canada,1,explorar,,,Miami,América do Norte,economica,ida
+2026-12-01 13:16,GIG,EDI,2027-01-27,,3631,United,2,explorar,,,Edimburgo,Europa,economica,ida
+2026-12-01 13:16,GIG,SYD,2027-03-15,,5201,"LATAM, Qatar Airways e Virgin Australia",2,explorar,,,Sydney,Oceania,economica,ida
+2026-12-01 13:16,GIG,BOS,2027-02-24,,2109,Avianca e Gol,2,explorar,,,Boston,América do Norte,economica,ida
+2026-12-01 13:16,GIG,PRG,2027-03-10,,2365,Tap Air Portugal,1,explorar,,,Praga,Europa,economica,ida
+2026-12-01 13:16,GIG,MAD,2027-03-10,,2308,Tap Air Portugal,1,explorar,,,Madrid,Europa,economica,ida
+2026-12-01 13:16,GIG,ATH,2026-12-10,,3604,ITA,1,explorar,,,Atenas,Europa,economica,ida
+2026-12-01 13:16,GIG,IST,2026-12-10,,4372,ITA e Turkish Airlines,1,explorar,,,Istambul,Europa,economica,ida
+2026-12-01 13:16,GIG,VIE,2027-05-23,,2298,Iberia,1,explorar,,,Viena,Europa,economica,ida
+2026-12-01 13:16,GIG,BUD,2026-12-11,,3842,ITA e Air Serbia,2,explorar,,,Budapeste,Europa,economica,ida
+2026-12-01 13:16,GIG,SAN,2027-03-03,,2874,COPA,1,explorar,,,San Diego,América do Norte,economica,ida
+2026-12-01 13:16,GIG,SEA,2027-03-03,,2680,Air Canada,2,explorar,,,Seattle,América do Norte,economica,ida
+2026-12-01 13:16,GIG,CPT,2027-02-24,,4329,LATAM,1,explorar,,,Cidade do Cabo,África,economica,ida
+2026-12-01 13:16,GIG,MLA,2026-12-10,,3582,ITA e KM Malta Airlines,1,explorar,,,Malta,Europa,economica,ida
+2026-12-01 13:16,GIG,JTR,2027-04-28,,4836,British Airways e LATAM,2,explorar,,,Santorini,Europa,economica,ida
+2026-12-01 13:16,GIG,MEL,2027-03-10,,5484,"Gol, Qatar Airways e Virgin Australia",2,explorar,,,Melbourne,Oceania,economica,ida
+2026-12-01 13:16,GIG,YYZ,2027-02-24,,1988,United,2,explorar,,,Toronto,América do Norte,economica,ida
+2026-12-01 13:16,GIG,DUB,2027-05-12,,2428,Tap Air Portugal,1,explorar,,,Dublin,Europa,economica,ida
+2026-12-01 13:16,GIG,YVR,2027-01-27,,2138,United,2,explorar,,,Vancouver,América do Norte,economica,ida
+2026-12-01 13:16,GIG,CPH,2027-03-10,,2137,Tap Air Portugal,1,explorar,,,Copenhague,Europa,economica,ida
+2026-12-01 13:16,GIG,MSY,2027-02-17,,2395,Air Canada,1,explorar,,,Nova Orleans,América do Norte,economica,ida
+2026-12-01 13:16,GIG,MRU,2026-12-11,,6277,Ethiopian e Gol,2,explorar,,,Ilha Maurícia,África,economica,ida
+2026-12-01 13:16,GIG,YUL,2027-01-29,,1911,Air Transat,0,explorar,,,Montreal,América do Norte,economica,ida
+2026-12-01 13:16,GIG,BOM,2027-03-03,,4020,American e Qatar Airways,2,explorar,,,Mumbai,Ásia,economica,ida
+2026-12-01 13:16,GIG,EZE,2026-12-16,,508,JetSMART,0,explorar,,,Buenos Aires,América do Sul,economica,ida
+2026-12-01 13:16,GIG,PER,2027-02-18,,7242,Iberia e Qatar Airways,2,explorar,,,Perth,Oceania,economica,ida
+2026-12-01 13:16,GIG,ITM,2027-01-27,,5154,JAL e LATAM,3,explorar,,,Osaka,Ásia,economica,ida
+2026-12-01 13:16,GIG,YQB,2027-02-24,,2358,Air Canada,1,explorar,,,Quebec,América do Norte,economica,ida
+2026-12-01 13:16,GIG,ZQN,2027-01-20,,9991,American e Jetstar,2,explorar,,,Queenstown,Oceania,economica,ida
+2026-12-01 13:16,GIG,HNL,2027-01-27,,3264,Air Canada,2,explorar,,,Honolulu,América do Norte,economica,ida
+2026-12-01 13:16,GIG,JNB,2027-02-15,,3546,LATAM,1,explorar,,,Johanesburgo,África,economica,ida
+2026-12-01 13:16,GIG,LIH,2026-12-16,,4990,United,2,explorar,,,Kauai,América do Norte,economica,ida
+2026-12-01 13:16,GIG,LIM,2027-04-28,,1071,JetSMART,1,explorar,,,Lima,América do Sul,economica,ida
+2026-12-01 13:16,GIG,ANC,2027-01-27,,4212,COPA e United,2,explorar,,,Anchorage,América do Norte,economica,ida
+2026-12-01 13:16,GIG,BOB,2027-03-04,,21937,"COPA, Air Tahiti Nui e Air Tahiti",4,explorar,,,Bora Bora,Oceania,economica,ida
+2026-12-01 13:16,GIG,CGK,2027-02-24,,5047,American e Qatar Airways,2,explorar,,,Jacarta,Ásia,economica,ida
+2026-12-01 13:16,GIG,PPT,2027-02-26,,6579,"Iberia, Air New Zealand e Qatar Airways",4,explorar,,,Taiti,Oceania,economica,ida
+2026-12-01 13:16,GIG,IPC,2027-02-18,,4250,LATAM,2,explorar,,,Ilha de Páscoa,América do Sul,economica,ida
+2026-12-01 13:16,GIG,FAI,2026-12-21,,5296,Delta,2,explorar,,,Fairbanks,América do Norte,economica,ida
+2026-12-01 13:16,GIG,DUD,2026-12-17,,14764,"LATAM, Air New Zealand e Qantas",4,explorar,,,Dunedin,Oceania,economica,ida
+2026-12-01 13:16,GIG,SSA,2027-05-20,,381,Gol,2,explorar,,,Salvador,Brasil,economica,ida
+2026-12-01 13:16,GIG,USH,2027-04-22,,825,JetSMART,1,explorar,,,Ushuaia,América do Sul,economica,ida
+2026-12-01 13:16,GIG,FTE,2027-04-21,,908,JetSMART,1,explorar,,,El Calafate,América do Sul,economica,ida
+2026-12-01 13:16,GIG,SEZ,2026-12-02,,5566,Ethiopian e Gol,2,explorar,,,Ilha de Mahé,África,economica,ida
+2026-12-01 13:16,GIG,UBN,2026-12-16,,10038,Gol e Turkish Airlines,2,explorar,,,Ulan Bator,Ásia,economica,ida
+2026-12-01 13:16,GIG,HRB,2026-12-18,,12805,Air France e China Eastern,2,explorar,,,Harbin,Ásia,economica,ida
+2026-12-01 13:16,GIG,NQZ,2026-12-17,,7107,Gol e Turkish Airlines,2,explorar,,,Astana,Ásia,economica,ida
+2026-12-01 13:16,GIG,FEN,2027-02-17,,989,Gol,1,explorar,,,Fernando de Noronha,Brasil,economica,ida
+2026-12-01 13:16,GIG,KZN,2026-12-17,,8100,Gol e Turkish Airlines,2,explorar,,,Cazã,Ásia,economica,ida
+2026-12-01 13:16,GIG,GPS,2027-03-11,,2253,Avianca,2,explorar,,,Ilha de Baltra,América do Sul,economica,ida
+2026-12-01 13:16,GIG,WKJ,2026-12-22,,10134,ANA e United,3,explorar,,,Wakkanai,Ásia,economica,ida
+2026-12-01 13:16,GIG,JFK,2027-03-08,2027-03-14,9219,Delta,0,explorar,,,Nova Iorque,América do Norte,premium,iv
+2026-12-01 13:16,GIG,LIS,2027-05-06,2027-05-12,8128,Tap Air Portugal,0,explorar,,,Lisboa,Europa,premium,iv
+2026-12-01 13:16,GIG,ORY,2027-03-04,2027-03-11,8002,Tap Air Portugal,1,explorar,,,Paris,Europa,premium,iv
+2026-12-01 13:16,GIG,LGW,2027-03-19,2027-03-25,5630,Tap Air Portugal,1,explorar,,,Londres,Europa,premium,iv
+2026-12-01 13:16,GIG,SIN,2027-01-25,2027-02-03,16545,Air France e KLM,2,explorar,,,Singapura,Ásia,premium,iv
+2026-12-01 13:16,GIG,FCO,2027-02-19,2027-02-25,7303,Tap Air Portugal,1,explorar,,,Roma,Europa,premium,iv
+2026-12-01 13:16,GIG,BCN,2027-03-04,2027-03-10,7329,Tap Air Portugal,1,explorar,,,Barcelona,Europa,premium,iv
+2026-12-01 13:16,GIG,SFO,2027-02-18,2027-02-27,11084,United,1,explorar,,,São Francisco,América do Norte,premium,iv
+2026-12-01 13:16,GIG,LAX,2027-02-25,2027-03-03,10768,United,1,explorar,,,Los Angeles,América do Norte,premium,iv
+2026-12-01 13:16,GIG,AMS,2027-05-20,2027-05-26,7839,Tap Air Portugal,1,explorar,,,Amsterdã,Europa,premium,iv
+2026-12-01 13:16,GIG,DXB,2027-05-27,2027-06-02,10427,Lufthansa,1,explorar,,,Dubai,Oriente Médio,premium,iv
+2026-12-01 13:16,GIG,VCE,2027-03-26,2027-04-03,7700,Tap Air Portugal,1,explorar,,,Veneza,Europa,premium,iv
+2026-12-01 13:16,GIG,ORD,2027-03-07,2027-03-14,9493,United,1,explorar,,,Chicago,América do Norte,premium,iv
+2026-12-01 13:16,GIG,BWI,2027-02-19,2027-02-28,9876,Delta,1,explorar,,,"Washington, D.C.",América do Norte,premium,iv
+2026-12-01 13:16,GIG,HKG,2027-01-30,2027-02-07,15046,Air France,1,explorar,,,Hong Kong,Ásia,premium,iv
+2026-12-01 13:16,GIG,HND,2027-01-31,2027-02-08,13733,Air France,1,explorar,,,Tóquio,Ásia,premium,iv
+2026-12-01 13:16,GIG,BKK,2027-05-17,2027-05-25,14876,Air France e KLM,2,explorar,,,Bangkok,Ásia,premium,iv
+2026-12-01 13:16,GIG,BER,2027-02-19,2027-02-25,8032,Tap Air Portugal,1,explorar,,,Berlim,Europa,premium,iv
+2026-12-01 13:16,GIG,LAS,2027-02-25,2027-03-03,10402,Delta,1,explorar,,,Las Vegas,América do Norte,premium,iv
+2026-12-01 13:16,GIG,FLR,2027-04-29,2027-05-05,7696,Tap Air Portugal,1,explorar,,,Florença,Europa,premium,iv
+2026-12-01 13:16,GIG,MIA,2027-05-27,2027-06-03,8729,Aerolineas Argentinas,1,explorar,,,Miami,América do Norte,premium,iv
+2026-12-01 13:16,GIG,EDI,2027-02-25,2027-03-04,10442,ITA e Lufthansa,2,explorar,,,Edimburgo,Europa,premium,iv
+2026-12-01 13:16,GIG,SYD,2027-05-07,2027-05-16,18828,LATAM e Qantas,2,explorar,,,Sydney,Oceania,premium,iv
+2026-12-01 13:16,GIG,BOS,2027-05-27,2027-06-02,10131,American,1,explorar,,,Boston,América do Norte,premium,iv
+2026-12-01 13:16,GIG,PRG,2027-04-29,2027-05-05,8416,Tap Air Portugal,1,explorar,,,Praga,Europa,premium,iv
+2026-12-01 13:16,GIG,MAD,2027-03-04,2027-03-11,7335,Tap Air Portugal,1,explorar,,,Madrid,Europa,premium,iv
+2026-12-01 13:16,GIG,ATH,2027-03-26,2027-04-01,8181,Tap Air Portugal,2,explorar,,,Atenas,Europa,premium,iv
+2026-12-01 13:16,GIG,IST,2027-02-22,2027-03-01,9084,British Airways e LATAM,2,explorar,,,Istambul,Europa,premium,iv
+2026-12-01 13:16,GIG,VIE,2027-03-04,2027-03-10,8059,Tap Air Portugal,2,explorar,,,Viena,Europa,premium,iv
+2026-12-01 13:16,GIG,BUD,2027-02-21,2027-02-28,9684,"ITA, LATAM e Lufthansa",2,explorar,,,Budapeste,Europa,premium,iv
+2026-12-01 13:16,GIG,SAN,2027-02-22,2027-03-03,10275,Air Canada e LATAM,2,explorar,,,San Diego,América do Norte,premium,iv
+2026-12-01 13:16,GIG,SEA,2027-02-26,2027-03-04,12020,Air Canada,2,explorar,,,Seattle,América do Norte,premium,iv
+2026-12-01 13:16,GIG,MLA,2027-02-26,2027-03-06,9232,"ITA, KM Malta Airlines e Lufthansa",2,explorar,,,Malta,Europa,premium,iv
+2026-12-01 13:16,GIG,JTR,2027-04-08,2027-04-17,10436,"Discover Airlines, Aegean, ITA e Lufthansa",3,explorar,,,Santorini,Europa,premium,iv
+2026-12-01 13:16,GIG,MEL,2027-05-08,2027-05-17,17335,"Air France, KLM e Qantas",2,explorar,,,Melbourne,Oceania,premium,iv
+2026-12-01 13:16,GIG,YYZ,2027-01-23,2027-02-01,10246,Air Canada e LATAM,1,explorar,,,Toronto,América do Norte,premium,iv
+2026-12-01 13:16,GIG,DUB,2027-03-04,2027-03-10,7462,Tap Air Portugal,1,explorar,,,Dublin,Europa,premium,iv
+2026-12-01 13:16,GIG,YVR,2027-03-14,2027-03-23,11069,Air Canada,2,explorar,,,Vancouver,América do Norte,premium,iv
+2026-12-01 13:16,GIG,CPH,2027-03-05,2027-03-12,8496,Tap Air Portugal,1,explorar,,,Copenhague,Europa,premium,iv
+2026-12-01 13:16,GIG,MSY,2027-02-22,2027-03-02,10570,Air Canada e Gol,2,explorar,,,Nova Orleans,América do Norte,premium,iv
+2026-12-01 13:16,GIG,MRU,2026-12-10,2026-12-17,15861,ITA e Gol,2,explorar,,,Ilha Maurícia,África,premium,iv
+2026-12-01 13:16,GIG,YUL,2027-01-24,2027-01-31,10295,Air Canada e LATAM,1,explorar,,,Montreal,América do Norte,premium,iv
+2026-12-01 13:16,GIG,BOM,2027-03-12,2027-03-21,13951,Air France e Gol,2,explorar,,,Mumbai,Ásia,premium,iv
+2026-12-01 13:16,GIG,EZE,2027-03-11,2027-03-17,2547,British Airways,0,explorar,,,Buenos Aires,América do Sul,premium,iv
+2026-12-01 13:16,GIG,PER,2027-05-08,2027-05-17,17482,"Air France, KLM, Malaysia Airlines e Qantas",2,explorar,,,Perth,Oceania,premium,iv
+2026-12-01 13:16,GIG,KIX,2027-02-22,2027-03-03,15947,"Gol, KLM e LATAM",2,explorar,,,Osaka,Ásia,premium,iv
+2026-12-01 13:16,GIG,YQB,2027-01-15,2027-01-22,10993,"Air Canada, Gol e LATAM",2,explorar,,,Quebec,América do Norte,premium,iv
+2026-12-01 13:16,GIG,ZQN,2026-12-07,2026-12-13,30750,Emirates e Qantas,2,explorar,,,Queenstown,Oceania,premium,iv
+2026-12-01 13:16,GIG,HNL,2027-02-07,2027-02-16,11965,Air Canada,2,explorar,,,Honolulu,América do Norte,premium,iv
+2026-12-01 13:16,GIG,LIH,2026-12-03,2026-12-09,23991,American,2,explorar,,,Kauai,América do Norte,premium,iv
+2026-12-01 13:16,GIG,LIM,2027-05-03,2027-05-11,4794,LATAM,0,explorar,,,Lima,América do Sul,premium,iv
+2026-12-01 13:16,GIG,ANC,2027-01-14,2027-01-20,14909,United,2,explorar,,,Anchorage,América do Norte,premium,iv
+2026-12-01 13:16,GIG,BOB,2027-03-12,2027-03-19,25643,"COPA, Air Tahiti Nui e Air Tahiti",3,explorar,,,Bora Bora,Oceania,premium,iv
+2026-12-01 13:16,GIG,CGK,2027-02-13,2027-02-20,16654,ANA e United,2,explorar,,,Jacarta,Ásia,premium,iv
+2026-12-01 13:16,GIG,PPT,2026-12-31,2027-01-06,27531,Air France e Delta,2,explorar,,,Taiti,Oceania,premium,iv
+2026-12-01 13:16,GIG,IPC,2027-02-28,2027-03-07,12536,LATAM,2,explorar,,,Ilha de Páscoa,América do Sul,premium,iv
+2026-12-01 13:16,GIG,FAI,2026-12-03,2026-12-09,38743,Delta,2,explorar,,,Fairbanks,América do Norte,premium,iv
+2026-12-01 13:16,GIG,SSA,2027-03-04,2027-03-10,1167,LATAM,0,explorar,,,Salvador,Brasil,premium,iv
+2026-12-01 13:16,GIG,USH,2026-12-04,2026-12-10,5083,Gol,2,explorar,,,Ushuaia,América do Sul,premium,iv
+2026-12-01 13:16,GIG,FTE,2026-12-04,2026-12-10,4920,Gol,2,explorar,,,El Calafate,América do Sul,premium,iv
+2026-12-01 13:16,GIG,SEZ,2026-12-12,2026-12-19,16860,"Discover Airlines, Lufthansa e Edelweiss Air",2,explorar,,,Ilha de Mahé,África,premium,iv
+2026-12-01 13:16,GIG,UBN,2026-12-03,2026-12-09,87086,ITA e MIAT,2,explorar,,,Ulan Bator,Ásia,premium,iv
+2026-12-01 13:16,GIG,HRB,2026-12-03,2026-12-09,99727,Air China e Lufthansa,2,explorar,,,Harbin,Ásia,premium,iv
+2026-12-01 13:16,GIG,FEN,2027-04-01,2027-04-07,2512,LATAM,1,explorar,,,Fernando de Noronha,Brasil,premium,iv
+2026-12-01 13:16,GIG,GPS,2026-12-04,2026-12-11,6712,LATAM,3,explorar,,,Ilha de Baltra,América do Sul,premium,iv
+2026-12-01 13:16,GIG,WKJ,2026-12-03,2026-12-09,29818,Lufthansa e ANA,2,explorar,,,Wakkanai,Ásia,premium,iv
+2026-12-01 13:16,GIG,LIS,2027-03-18,2027-03-24,49274,LATAM e SWISS,2,explorar,,,Lisboa,Europa,primeira,iv
+2026-12-01 13:16,GIG,CDG,2027-03-27,2027-04-05,57527,LATAM e SWISS,2,explorar,,,Paris,Europa,primeira,iv
+2026-12-01 13:16,GIG,LGW,2027-03-18,2027-03-27,60454,LATAM e SWISS,2,explorar,,,Londres,Europa,primeira,iv
+2026-12-01 13:16,GIG,SIN,2026-12-13,2026-12-21,75477,British Airways e Iberia,2,explorar,,,Singapura,Ásia,primeira,iv
+2026-12-01 13:16,GIG,FCO,2027-04-08,2027-04-14,56421,LATAM e SWISS,2,explorar,,,Roma,Europa,primeira,iv
+2026-12-01 13:16,GIG,BCN,2027-03-18,2027-03-27,47106,LATAM e SWISS,2,explorar,,,Barcelona,Europa,primeira,iv
+2026-12-01 13:16,GIG,AMS,2027-04-01,2027-04-07,57822,LATAM e SWISS,2,explorar,,,Amsterdã,Europa,primeira,iv
+2026-12-01 13:16,GIG,DXB,2027-03-27,2027-04-05,72161,"Emirates, Gol e South African",2,explorar,,,Dubai,Oriente Médio,primeira,iv
+2026-12-01 13:16,GIG,VCE,2027-03-04,2027-03-10,57585,LATAM e SWISS,2,explorar,,,Veneza,Europa,primeira,iv
+2026-12-01 13:16,GIG,HKG,2027-04-16,2027-04-24,82669,"Cathay Pacific, Gol, LATAM e SWISS",2,explorar,,,Hong Kong,Ásia,primeira,iv
+2026-12-01 13:16,GIG,HND,2027-02-01,2027-02-10,62239,"British Airways, Iberia e LATAM",2,explorar,,,Tóquio,Ásia,primeira,iv
+2026-12-01 13:16,GIG,BKK,2027-02-25,2027-03-03,100929,Emirates,1,explorar,,,Bangkok,Ásia,primeira,iv
+2026-12-01 13:16,GIG,BER,2027-03-04,2027-03-10,57498,LATAM e SWISS,2,explorar,,,Berlim,Europa,primeira,iv
+2026-12-01 13:16,GIG,FLR,2027-03-18,2027-03-24,57572,LATAM e SWISS,2,explorar,,,Florença,Europa,primeira,iv
+2026-12-01 13:16,GIG,EDI,2027-04-16,2027-04-23,57539,"LATAM, SWISS e Edelweiss Air",2,explorar,,,Edimburgo,Europa,primeira,iv
+2026-12-01 13:16,GIG,SYD,2026-12-19,2026-12-28,89204,British Airways e Qantas,2,explorar,,,Sydney,Oceania,primeira,iv
+2026-12-01 13:16,GIG,PRG,2027-04-01,2027-04-07,49237,LATAM e SWISS,2,explorar,,,Praga,Europa,primeira,iv
+2026-12-01 13:16,GIG,MAD,2027-04-08,2027-04-17,47113,LATAM e SWISS,2,explorar,,,Madrid,Europa,primeira,iv
+2026-12-01 13:16,GIG,ATH,2027-04-08,2027-04-14,49313,LATAM e SWISS,2,explorar,,,Atenas,Europa,primeira,iv
+2026-12-01 13:16,GIG,IST,2027-04-03,2027-04-10,49297,LATAM e Lufthansa,2,explorar,,,Istambul,Europa,primeira,iv
+2026-12-01 13:16,GIG,VIE,2027-04-01,2027-04-08,58741,"LATAM, SWISS e Austrian",2,explorar,,,Viena,Europa,primeira,iv
+2026-12-01 13:16,GIG,BUD,2027-03-18,2027-03-24,49286,LATAM e SWISS,2,explorar,,,Budapeste,Europa,primeira,iv
+2026-12-01 13:16,GIG,MLA,2027-04-09,2027-04-15,57561,"KM Malta Airlines, LATAM e SWISS",2,explorar,,,Malta,Europa,primeira,iv
+2026-12-01 13:16,GIG,JTR,2027-05-01,2027-05-09,49662,"Discover Airlines, LATAM, Lufthansa, SWISS e Edelweiss Air",2,explorar,,,Santorini,Europa,primeira,iv
+2026-12-01 13:16,GIG,MEL,2027-01-14,2027-01-20,89625,British Airways e Iberia,3,explorar,,,Melbourne,Oceania,primeira,iv
+2026-12-01 13:16,GIG,DUB,2027-03-18,2027-03-24,54643,LATAM e SWISS,2,explorar,,,Dublin,Europa,primeira,iv
+2026-12-01 13:16,GIG,CPH,2027-03-18,2027-03-24,55073,LATAM e SWISS,2,explorar,,,Copenhague,Europa,primeira,iv
+2026-12-01 13:16,GIG,MRU,2026-12-14,2026-12-21,77326,"LATAM, SWISS, Austrian e Edelweiss Air",3,explorar,,,Ilha Maurícia,África,primeira,iv
+2026-12-01 13:16,GIG,BOM,2027-03-25,2027-04-02,77146,"Gol, LATAM, Lufthansa e SWISS",2,explorar,,,Mumbai,Ásia,primeira,iv
+2026-12-01 13:16,GIG,EZE,2027-05-20,2027-05-29,30137,Emirates,0,explorar,,,Buenos Aires,América do Sul,primeira,iv
+2026-12-01 13:16,GIG,PER,2026-12-03,2026-12-11,93315,British Airways e Qantas,2,explorar,,,Perth,Oceania,primeira,iv
+2026-12-01 13:16,GIG,ITM,2027-02-18,2027-02-24,91904,"LATAM, Lufthansa, SWISS e ANA",3,explorar,,,Osaka,Ásia,primeira,iv
+2026-12-01 13:16,GIG,ZQN,2026-12-21,2026-12-27,159524,"Emirates, Jetstar e Qantas",2,explorar,,,Queenstown,Oceania,primeira,iv
+2026-12-01 13:16,GIG,HNL,2027-01-23,2027-02-01,30680,"Avianca, COPA e United",2,explorar,,,Honolulu,América do Norte,primeira,iv
+2026-12-01 13:16,GIG,CGK,2027-04-12,2027-04-18,102667,"Lufthansa, SWISS e Singapore Airlines",3,explorar,,,Jacarta,Ásia,primeira,iv
+2026-12-01 13:16,GIG,PPT,2027-02-11,2027-02-17,152028,"Emirates, Qantas e Air Tahiti Nui",3,explorar,,,Taiti,Oceania,primeira,iv
+2026-12-01 13:16,GIG,FTE,2027-02-25,2027-03-03,33364,Aerolineas Argentinas e Emirates,2,explorar,,,El Calafate,América do Sul,primeira,iv
+2026-12-01 13:16,GIG,SEZ,2026-12-07,2026-12-14,76899,"Discover Airlines, LATAM, Lufthansa e SWISS",3,explorar,,,Ilha de Mahé,África,primeira,iv
