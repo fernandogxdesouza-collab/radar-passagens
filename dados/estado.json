@@ -1,5 +1,5 @@
 {
- "cursor": 344,
+ "cursor": 374,
  "ciclo": 3,
  "alertados": {
   "CNF-BSB": [
@@ -81,32 +81,17 @@
   "GIG-JNB": [
    3905,
    "2026-12-03"
+  ],
+  "GRU-SDU": [
+   513,
+   "2026-12-03"
+  ],
+  "GIG-JFK": [
+   3069,
+   "2026-12-03"
   ]
  },
  "feeds_vistos": [
-  "https://passageirodeprimeira.com/ultimas-horas-para-receber-ate-388-000-pontos-ao-assinar-o-clube-livelo-premium-milheiro-a-partir-de-r-2417/",
-  "https://passageirodeprimeira.com/hospede-se-trancoso-ate-22-desconto-10-off-usando-cupom-pp/",
-  "https://passageirodeprimeira.com/5-sugestoes-de-trechos-com-a-azul-a-partir-de-3-120-pontos-taxas/",
-  "https://passageirodeprimeira.com/qatar-airways-amplia-pre-selecao-de-refeicoes-para-primeira-classe-e-executiva/",
-  "https://passageirodeprimeira.com/american-airlines-volta-oferecer-flagship-dining-aeroporto-los-angeles/",
-  "https://passageirodeprimeira.com/lufthansa-lanca-colecao-limitada-de-loungewear-para-passageiros-da-primeira-classe/",
-  "https://passageirodeprimeira.com/airbus-a350-1000ulr-bate-recorde-mundial-de-distancia-em-voo-comercial/",
-  "https://passageirodeprimeira.com/united-inaugura-novo-terminal-no-aeroporto-de-washington-dulles-com-novo-united-club/",
-  "https://passageirodeprimeira.com/brussels-airlines-apresenta-novos-amenity-kits-classe-executiva/",
-  "https://passageirodeprimeira.com/azul-vila-gale-fecham-parceira-servir-vinhos-portugueses-voos-internacionais/",
-  "https://passageirodeprimeira.com/5-sugestoes-de-voos-a-partir-de-8-100-milhas-smiles/",
-  "https://passageirodeprimeira.com/blackissima-esfera-mes-para-comprar-juntar-pontos-resgatar-beneficios/",
-  "https://passageirodeprimeira.com/black-da-udm-aproveite-50-off-no-universo-aadvantage/",
-  "https://passageirodeprimeira.com/cartao-azul-itau-platinum-ganhe-ate-16-000-pontos-na-adesao-e-anuidade-gratis-na-meta-de-gastos/",
-  "https://passageirodeprimeira.com/mundo-avios-com-60-off-na-black-da-udm-o-maior-desconto-da-historia/",
-  "https://passageirodeprimeira.com/aproveite-os-proximos-feriados-estacionando-com-10-de-desconto-com-a-estapar/",
-  "https://passageirodeprimeira.com/aprenda-a-usar-avios-para-fazer-upgrade-de-cabine/",
-  "https://passageirodeprimeira.com/eua-suspendem-todas-as-decolagens-por-motivos-de-seguranca/",
-  "https://passageirodeprimeira.com/proteja-orcamento-menor-taxa-cambio/",
-  "https://passageirodeprimeira.com/iberia-conclui-instalacao-de-wi-fi-starlink-em-toda-a-frota-de-airbus-a321xlr/",
-  "https://passageirodeprimeira.com/ganhe-3-000-pontos-ao-abrir-a-conta-global-revolut/",
-  "https://passageirodeprimeira.com/muito-bom-voe-barcelona-a-partir-94-mil-pontos-azul-taxas/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-taiwan-e477/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-the-philippines-e559-2/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-cancun-e667/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-hong-kong-e390/",
@@ -883,9 +868,80 @@
   "https://www.fly4free.com/flight-deals/europe/ryanair-could-cut-more-than-40-routes-from-sofia/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-italy-spain-to-indonesia-e487/",
   "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-rome-italy-e69/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-cancun-e577/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-cancun-e577/",
+  "https://www.melhoresdestinos.com.br/msc-inaugura-virtuosa-brasil.html",
+  "https://www.melhoresdestinos.com.br/voos-sp-cabo-frio-latam.html",
+  "https://www.melhoresdestinos.com.br/itaparica-bahia-taxa-turistas-2027.html",
+  "https://www.melhoresdestinos.com.br/promocao/aguas-termais-voos-diretos-caldas-novas-480",
+  "https://www.melhoresdestinos.com.br/promocao/bom-demais-passagens-baratas-para-cancun-punta-cana-03dez26",
+  "https://www.melhoresdestinos.com.br/promocao/italia-selecao-passagens-roma-veneza-milao-3787",
+  "https://www.melhoresdestinos.com.br/voos-sao-paulo-munique-lufthansa.html",
+  "https://www.melhoresdestinos.com.br/promocao/partiu-disney-e-universal-passagens-orlando-03dez26",
+  "https://www.melhoresdestinos.com.br/promocao/seguro-viagem-ultimo-dia-2",
+  "https://www.melhoresdestinos.com.br/promocao/cupom-pacotes-de-viagem-buenos-aires-03dez26",
+  "https://passageirodeprimeira.com/voe-para-bogota-a-partir-38-mil-milhas-latam-pass-taxas/",
+  "https://passageirodeprimeira.com/azul-oferece-trecho-para-porto-a-partir-de-r-1-230-ou-87-mil-pontos-taxas/",
+  "https://passageirodeprimeira.com/aeromexico-disponibiliza-stopover-ate-sete-dias-cidade-do-mexico/",
+  "https://passageirodeprimeira.com/marriott-bonvoy-oferece-experiencias-exclusivas-para-o-carnaval-de-sao-paulo-com-resgate-de-pontos/",
+  "https://passageirodeprimeira.com/ganhe-3-000-pontos-na-revolut-com-apenas-r-150-em-compras/",
+  "https://passageirodeprimeira.com/azul-tem-passagens-nacionais-a-partir-de-3-120-pontos-ou-r-43-taxas/",
+  "https://passageirodeprimeira.com/air-france-klm-muda-de-nome-e-passa-a-se-chamar-aravel-group/",
+  "https://passageirodeprimeira.com/hilton-honors-oferece-120-de-bonus-na-compra-de-pontos-2/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-macau-p329-2/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-thailand-e559/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-the-hawaii-e566/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-the-philippines-e457/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-budapest-e59-5/"
  ],
  "promos": [
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Latam estreia voos para Cabo Frio, primeiro novo destino com o jato Embraer E195-E2",
+   "link": "https://www.melhoresdestinos.com.br/voos-sp-cabo-frio-latam.html",
+   "visto_em": "2026-12-03"
+  },
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Relax nas águas termais! Voos diretos para Caldas Novas a partir de R$ 480 ida e volta – incluindo datas nas férias!",
+   "link": "https://www.melhoresdestinos.com.br/promocao/aguas-termais-voos-diretos-caldas-novas-480",
+   "visto_em": "2026-12-03"
+  },
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Bom demais! Passagens baratas para Cancún ou Punta Cana a partir de R$ 2.266 saindo de São Paulo",
+   "link": "https://www.melhoresdestinos.com.br/promocao/bom-demais-passagens-baratas-para-cancun-punta-cana-03dez26",
+   "visto_em": "2026-12-03"
+  },
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Itália! Seleção de passagens aéreas para Roma, Veneza e Milão a partir de R$ 3.787 ida e volta",
+   "link": "https://www.melhoresdestinos.com.br/promocao/italia-selecao-passagens-roma-veneza-milao-3787",
+   "visto_em": "2026-12-03"
+  },
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Lufthansa vai aumentar número de voos entre São Paulo e Munique em 2027 – veja como fica a operação",
+   "link": "https://www.melhoresdestinos.com.br/voos-sao-paulo-munique-lufthansa.html",
+   "visto_em": "2026-12-03"
+  },
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Partiu Disney e Universal! Passagens para Orlando a partir de R$ 2.691 e ingressos com desconto",
+   "link": "https://www.melhoresdestinos.com.br/promocao/partiu-disney-e-universal-passagens-orlando-03dez26",
+   "visto_em": "2026-12-03"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Azul tem passagens nacionais a partir de 3.120 pontos ou R$ 43 + taxas",
+   "link": "https://passageirodeprimeira.com/azul-tem-passagens-nacionais-a-partir-de-3-120-pontos-ou-r-43-taxas/",
+   "visto_em": "2026-12-03"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Hilton Honors oferece 120% de bônus na compra de pontos",
+   "link": "https://passageirodeprimeira.com/hilton-honors-oferece-120-de-bonus-na-compra-de-pontos-2/",
+   "visto_em": "2026-12-03"
+  },
   {
    "fonte": "Passageiro de Primeira",
    "titulo": "Decolar oferece cupom de 15% de desconto em passagens para Portugal + 4 pontos Livelo por dólar gasto",
@@ -1077,54 +1133,6 @@
    "titulo": "Histórico! Latam estreia operação do Embraer E195-E2 com voo entre São Paulo e Vitória",
    "link": "https://www.melhoresdestinos.com.br/latam-inicia-voos-e2.html",
    "visto_em": "2026-11-30"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Último dia! Latam Friday tem passagens para a Europa a partir de R$ 3.687 ida e volta, em 10x sem juros",
-   "link": "https://www.melhoresdestinos.com.br/promocao/ultimo-dia-latam-friday-passagens-europa-3687",
-   "visto_em": "2026-11-30"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Últimas horas! ALL Accor oferece até 25% de bônus nas transferências de milhas do LATAM Pass",
-   "link": "https://passageirodeprimeira.com/ultimas-horas-all-accor-oferece-ate-25-de-bonus-nas-transferencias-de-milhas-do-latam-pass/",
-   "visto_em": "2026-11-30"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Ganhe até 120% de bônus nas transferências de pontos do UAU Caixa para o Azul Fidelidade",
-   "link": "https://passageirodeprimeira.com/so-hoje-voce-pode-ganhar-ate-120-bonus-transferencias-pontos-uau-caixa/",
-   "visto_em": "2026-11-30"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Último dia para ganhar até 100.000 milhas bônus ao pedir o cartão LATAM Pass Itaú",
-   "link": "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-ate-100-000-milhas-bonus-ao-pedir-o-cartao-latam-pass-itau/",
-   "visto_em": "2026-11-29"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "IHG Rewards oferece até 100% de bônus na compra de pontos",
-   "link": "https://passageirodeprimeira.com/ihg-rewards-oferece-ate-100-de-bonus-na-compra-de-pontos-18/",
-   "visto_em": "2026-11-29"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Último dia para ganhar 25% de bônus nas transferências de pontos dos cartões para o LATAM Pass",
-   "link": "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-25-de-bonus-nas-transferencias-de-pontos-dos-cartoes-para-o-latam-pass/",
-   "visto_em": "2026-11-29"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Smiles tem passagens para Miami a partir de 75 mil milhas + taxas",
-   "link": "https://passageirodeprimeira.com/smiles-tem-trecho-para-miami-a-partir-de-75-mil-milhas-taxas/",
-   "visto_em": "2026-11-28"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Voe para Barcelona em Executiva por R$ 3.874 + taxas com a Livelo – confira o passo a passo",
-   "link": "https://passageirodeprimeira.com/voe-para-barcelona-em-executiva-por-r-3-874-taxas-com-a-livelo/",
-   "visto_em": "2026-11-28"
   }
  ],
  "falhas_seguidas": 0,
@@ -1314,8 +1322,8 @@
    "2026-11-28 18:00"
   ],
   "CNF-KIX-1": [
-   16543,
-   "2026-12-03 13:37"
+   13653,
+   "2026-12-03 19:03"
   ],
   "CNF-YQB-1": [
    12044,
@@ -1338,8 +1346,8 @@
    "2026-11-28 18:00"
   ],
   "CNF-LAX-2": [
-   4253,
-   "2026-11-27 18:10"
+   4879,
+   "2026-12-03 19:03"
   ],
   "CNF-CDG-2": [
    4717,
@@ -1474,8 +1482,8 @@
    "2026-11-30 00:18"
   ],
   "CNF-MEL-2": [
-   8349,
-   "2026-11-27 18:10"
+   10985,
+   "2026-12-03 19:03"
   ],
   "CNF-YYZ-2": [
    4875,
@@ -1506,8 +1514,8 @@
    "2026-11-28 18:00"
   ],
   "CNF-GIG-2": [
-   321,
-   "2026-11-27 18:10"
+   629,
+   "2026-12-03 19:03"
   ],
   "CNF-EZE-2": [
    2628,
@@ -1638,8 +1646,8 @@
    "2026-11-30 00:18"
   ],
   "CNF-SSA-2": [
-   1402,
-   "2026-12-03 07:53"
+   1172,
+   "2026-12-03 19:03"
   ],
   "CNF-USH-2": [
    3674,
@@ -1650,8 +1658,8 @@
    "2026-11-28 00:07"
   ],
   "CNF-SEZ-2": [
-   10543,
-   "2026-11-27 18:10"
+   10825,
+   "2026-12-03 19:03"
   ],
   "CNF-UBN-2": [
    63026,
@@ -1670,8 +1678,8 @@
    "2026-11-28 18:00"
   ],
   "CNF-GPS-2": [
-   5230,
-   "2026-11-27 18:10"
+   6811,
+   "2026-12-03 19:03"
   ],
   "CNF-WKJ-2": [
    40341,
@@ -1746,8 +1754,8 @@
    "2026-11-30 00:18"
   ],
   "CNF-NRT-3": [
-   8427,
-   "2026-11-27 18:10"
+   9803,
+   "2026-12-03 19:03"
   ],
   "CNF-BKK-3": [
    8423,
@@ -1818,8 +1826,8 @@
    "2026-12-02 01:31"
   ],
   "CNF-DUB-3": [
-   5353,
-   "2026-11-27 12:12"
+   6015,
+   "2026-12-03 19:03"
   ],
   "CNF-JTR-3": [
    10505,
@@ -1838,8 +1846,8 @@
    "2026-12-01 19:06"
   ],
   "CNF-CPH-3": [
-   10076,
-   "2026-12-02 01:31"
+   8107,
+   "2026-12-03 19:03"
   ],
   "CNF-MSY-3": [
    8084,
@@ -1902,8 +1910,8 @@
    "2026-11-30 00:18"
   ],
   "CNF-CGK-3": [
-   13037,
-   "2026-11-27 18:10"
+   16352,
+   "2026-12-03 19:03"
   ],
   "CNF-IPC-3": [
    14776,
@@ -1914,20 +1922,20 @@
    "2026-11-28 00:07"
   ],
   "CNF-DUD-3": [
-   28621,
-   "2026-11-27 18:10"
+   26041,
+   "2026-12-03 19:03"
   ],
   "CNF-SSA-3": [
    592,
    "2026-11-28 00:07"
   ],
   "CNF-USH-3": [
-   5383,
-   "2026-11-27 18:10"
+   7758,
+   "2026-12-03 19:03"
   ],
   "CNF-SEZ-3": [
-   9969,
-   "2026-11-27 18:10"
+   9707,
+   "2026-12-03 19:03"
   ],
   "CNF-UBN-3": [
    63538,
@@ -1942,8 +1950,8 @@
    "2026-11-29 18:02"
   ],
   "CNF-KZN-3": [
-   14740,
-   "2026-11-27 18:10"
+   20498,
+   "2026-12-03 19:03"
   ],
   "CNF-GPS-3": [
    5230,
@@ -2034,8 +2042,8 @@
    "2026-12-02 07:45"
   ],
   "GRU-IAD-1": [
-   3842,
-   "2026-12-02 19:10"
+   3424,
+   "2026-12-03 19:03"
   ],
   "GRU-HKG-1": [
    7069,
@@ -2442,8 +2450,8 @@
    "2026-12-02 01:31"
   ],
   "CNF-SAW-1": [
-   8015,
-   "2026-11-27 12:12"
+   8318,
+   "2026-12-03 19:03"
   ],
   "CNF-ITM-1": [
    9026,
@@ -2950,8 +2958,8 @@
    "2026-11-29 18:02"
   ],
   "CNF-FTE-3": [
-   5940,
-   "2026-11-27 18:10"
+   7657,
+   "2026-12-03 19:03"
   ],
   "GRU-IST-1": [
    6076,
@@ -3402,8 +3410,8 @@
    "2026-11-30 00:18"
   ],
   "GRU-SDU-3": [
-   357,
-   "2026-11-27 06:25"
+   513,
+   "2026-12-03 19:03"
   ],
   "GIG-FLL-1": [
    3927,
@@ -3502,8 +3510,8 @@
    "2026-11-30 00:18"
   ],
   "GIG-SSA-2": [
-   863,
-   "2026-12-01 07:48"
+   722,
+   "2026-12-03 19:03"
   ],
   "GIG-USH-2": [
    2113,
@@ -3578,16 +3586,16 @@
    "2026-11-30 18:01"
   ],
   "GIG-AMS-3": [
-   4855,
-   "2026-11-27 06:25"
+   4792,
+   "2026-12-03 19:03"
   ],
   "GIG-DXB-3": [
    5915,
    "2026-12-01 19:06"
   ],
   "GIG-KIX-2": [
-   8716,
-   "2026-11-27 06:25"
+   9536,
+   "2026-12-03 19:03"
   ],
   "GIG-VCE-3": [
    4982,
@@ -3646,8 +3654,8 @@
    "2026-11-30 18:01"
   ],
   "GIG-MAD-3": [
-   3968,
-   "2026-11-27 06:25"
+   4277,
+   "2026-12-03 19:03"
   ],
   "GIG-ATH-3": [
    6026,
@@ -3670,12 +3678,12 @@
    "2026-11-30 18:01"
   ],
   "GIG-SEA-3": [
-   4596,
-   "2026-11-27 12:12"
+   5229,
+   "2026-12-03 19:03"
   ],
   "GIG-CPT-3": [
-   4034,
-   "2026-11-27 12:12"
+   4123,
+   "2026-12-03 19:03"
   ],
   "GIG-MLA-3": [
    5597,
@@ -3706,8 +3714,8 @@
    "2026-11-28 00:07"
   ],
   "GIG-MSY-3": [
-   4619,
-   "2026-11-27 06:25"
+   6240,
+   "2026-12-03 19:03"
   ],
   "GIG-MRU-3": [
    11787,
@@ -3722,8 +3730,8 @@
    "2026-12-01 07:48"
   ],
   "GIG-AEP-3": [
-   1451,
-   "2026-11-27 12:12"
+   1391,
+   "2026-12-03 19:03"
   ],
   "GIG-PER-3": [
    15762,
@@ -3746,16 +3754,16 @@
    "2026-12-01 07:48"
   ],
   "GIG-JNB-3": [
-   3643,
-   "2026-11-27 06:25"
+   3905,
+   "2026-12-03 19:03"
   ],
   "GIG-LIH-3": [
    8088,
    "2026-12-03 07:53"
   ],
   "GIG-LIM-3": [
-   2392,
-   "2026-11-27 12:12"
+   3655,
+   "2026-12-03 19:03"
   ],
   "GIG-KIX-3": [
    9499,
@@ -3782,12 +3790,12 @@
    "2026-12-01 07:48"
   ],
   "GIG-SSA-3": [
-   866,
-   "2026-12-01 07:48"
+   767,
+   "2026-12-03 19:03"
   ],
   "GIG-USH-3": [
-   2187,
-   "2026-11-27 12:12"
+   2644,
+   "2026-12-03 19:03"
   ],
   "GIG-FTE-3": [
    3712,
@@ -3818,16 +3826,16 @@
    "2026-11-30 00:18"
   ],
   "GIG-GPS-3": [
-   4270,
-   "2026-11-27 12:12"
+   5348,
+   "2026-12-03 19:03"
   ],
   "GIG-WKJ-3": [
    29601,
    "2026-12-01 07:48"
   ],
   "GRU-SDU-1": [
-   615,
-   "2026-12-03 07:53"
+   513,
+   "2026-12-03 19:03"
   ],
   "GRU-SCL-2": [
    1595,
@@ -3922,8 +3930,8 @@
    "2026-11-28 00:07"
   ],
   "GIG-IAD-3": [
-   3709,
-   "2026-11-27 12:12"
+   4120,
+   "2026-12-03 19:03"
   ],
   "GIG-LHR-2": [
    4075,
@@ -4048,9 +4056,21 @@
   "GRU-CPH-1": [
    6045,
    "2026-12-03 13:37"
+  ],
+  "CNF-SHJ-2": [
+   5748,
+   "2026-12-03 19:03"
+  ],
+  "GRU-SHJ-1": [
+   4822,
+   "2026-12-03 19:03"
+  ],
+  "GIG-SHJ-2": [
+   5688,
+   "2026-12-03 19:03"
   ]
  },
  "promos_fila": [],
- "rodadas": 71,
+ "rodadas": 72,
  "vigilia_resumo": "2026-12-03"
 }
