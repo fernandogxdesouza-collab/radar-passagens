@@ -1,39 +1,7 @@
 {
- "cursor": 394,
+ "cursor": 424,
  "ciclo": 3,
  "alertados": {
-  "CNF-BSB": [
-   346,
-   "2026-11-30"
-  ],
-  "CNF-GRU": [
-   389,
-   "2026-11-30"
-  ],
-  "GRU-SSA": [
-   650,
-   "2026-11-30"
-  ],
-  "CNF-FLN": [
-   584,
-   "2026-11-30"
-  ],
-  "CNF-MAO": [
-   1003,
-   "2026-11-30"
-  ],
-  "CNF-BEL": [
-   1116,
-   "2026-11-30"
-  ],
-  "GRU-OPO": [
-   3899,
-   "2026-11-30"
-  ],
-  "GIG-FTE": [
-   2179,
-   "2026-11-30"
-  ],
   "GIG-VIE": [
    5103,
    "2026-12-01"
@@ -83,30 +51,27 @@
    "2026-12-03"
   ],
   "GRU-SDU": [
-   513,
-   "2026-12-03"
+   420,
+   "2026-12-04"
   ],
   "GIG-JFK": [
    3069,
    "2026-12-03"
+  ],
+  "CNF-BSB": [
+   384,
+   "2026-12-04"
+  ],
+  "GRU-SSA": [
+   598,
+   "2026-12-04"
+  ],
+  "GRU-LGW": [
+   3447,
+   "2026-12-04"
   ]
  },
  "feeds_vistos": [
-  "https://www.fly4free.com/news/bookings-up-225-travellers-rush-to-see-the-northern-lights-before-solar-activity-fades/",
-  "https://www.fly4free.com/flight-deals/europe/holiday-in-hurghada-from-prague-e375/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-malta-e36/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-mauritius-e568/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-munich-e65-3/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-penang-e483/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-madeira-p57/",
-  "https://www.fly4free.com/flight-deals/europe/lot-direct-flights-from-warsaw-to-phuket-e632/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-jeju/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-bangkok-e465/",
-  "https://www.fly4free.com/news/wizz-air-switches-brussels-airports-reach-the-city-centre-in-under-20-minutes/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-hainan-p468/",
-  "https://www.fly4free.com/flight-deals/europe/singapore-airlines-flights-from-frankfurt-to-new-york-e486/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-bali-e512/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-london-stockholm-to-new-zealand-e621/",
   "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-porto-santo-e62/",
   "https://www.fly4free.com/flight-deals/europe/air-france-flights-from-italy-to-fortaleza-e506/",
   "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-venice-e80/",
@@ -891,9 +856,36 @@
   "https://www.fly4free.com/news/new-airasia-surcharge-heres-how-much-youll-pay-from-2027/",
   "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-czechia-romania-to-dubai-e301/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-bangkok-e519/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-south-korea-china-e563/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-south-korea-china-e563/",
+  "https://passageirodeprimeira.com/nomad-oferece-bonus-de-ate-45-mil-milhas-smiles-para-novos-clientes/",
+  "https://passageirodeprimeira.com/receba-ate-100-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2268/",
+  "https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-36-mil-milhas-smiles-taxas/",
+  "https://passageirodeprimeira.com/azul-viagens-oferece-cupom-15-desconto-reservas-hoteis-carros/",
+  "https://passageirodeprimeira.com/premio-passageiro-de-primeira-2026-vencedores/",
+  "https://passageirodeprimeira.com/azul-oferece-ate-100-de-bonus-nas-transferencias-de-pontos-do-c6-bank-2/",
+  "https://passageirodeprimeira.com/mercado-livre-oferece-cupom-de-ate-r500-de-desconto-em-compras-2/",
+  "https://passageirodeprimeira.com/hora-de-viajar-trecho-para-buenos-aires-a-partir-de-23-mil-milhas-smiles-taxas/",
+  "https://passageirodeprimeira.com/muito-bom-porto-bank-oferece-cupom-de-15-de-desconto-na-amazon/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-krakow-e56-5/",
+  "https://www.fly4free.com/flight-deals/europe/oman-air-flights-from-europe-to-malaysia-e459/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-perth-p577/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-riga-e51/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-thailand-vietnam-e490/",
+  "https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-the-seychelles-e518/"
  ],
  "promos": [
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Nomad oferece bônus de até 45 mil milhas Smiles para novos clientes",
+   "link": "https://passageirodeprimeira.com/nomad-oferece-bonus-de-ate-45-mil-milhas-smiles-para-novos-clientes/",
+   "visto_em": "2026-12-04"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Azul oferece até 100% de bônus nas transferências de pontos do C6 Bank",
+   "link": "https://passageirodeprimeira.com/azul-oferece-ate-100-de-bonus-nas-transferencias-de-pontos-do-c6-bank-2/",
+   "visto_em": "2026-12-04"
+  },
   {
    "fonte": "Melhores Destinos",
    "titulo": "Latam estreia voos para Cabo Frio, primeiro novo destino com o jato Embraer E195-E2",
@@ -1121,21 +1113,9 @@
    "titulo": "Últimas horas da Latam Friday! Passagens para Nova Zelândia ou Austrália a partir de R$ 5.904 em até 10x sem juros",
    "link": "https://www.melhoresdestinos.com.br/promocao/ultimo-dia-da-latam-friday-australia-30nov26",
    "visto_em": "2026-11-30"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Termina hoje! Latam Friday tem voos para os Estados Unidos a partir de R$ 2.669 ida e volta, em 10x sem juros",
-   "link": "https://www.melhoresdestinos.com.br/promocao/termina-hoje-latam-friday-voos-estados-unidos-2669",
-   "visto_em": "2026-11-30"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Histórico! Latam estreia operação do Embraer E195-E2 com voo entre São Paulo e Vitória",
-   "link": "https://www.melhoresdestinos.com.br/latam-inicia-voos-e2.html",
-   "visto_em": "2026-11-30"
   }
  ],
- "falhas_seguidas": 2,
+ "falhas_seguidas": 0,
  "explorar": {
   "CNF-GIG-1": [
    309,
@@ -1274,8 +1254,8 @@
    "2026-12-01 07:48"
   ],
   "CNF-CPT-1": [
-   6703,
-   "2026-11-30 00:18"
+   5834,
+   "2026-12-04 12:23"
   ],
   "CNF-MLA-1": [
    7572,
@@ -1770,8 +1750,8 @@
    "2026-12-02 07:45"
   ],
   "CNF-FLR-3": [
-   7769,
-   "2026-12-02 01:31"
+   6928,
+   "2026-12-04 12:23"
   ],
   "CNF-EDI-3": [
    6557,
@@ -1854,8 +1834,8 @@
    "2026-11-28 00:07"
   ],
   "CNF-MRU-3": [
-   16724,
-   "2026-12-02 13:32"
+   14624,
+   "2026-12-04 12:23"
   ],
   "CNF-YUL-3": [
    4853,
@@ -2434,8 +2414,8 @@
    "2026-11-26 06:26"
   ],
   "GIG-BKK-1": [
-   9088,
-   "2026-12-02 19:10"
+   7833,
+   "2026-12-04 12:23"
   ],
   "GIG-BER-1": [
    6333,
@@ -2510,8 +2490,8 @@
    "2026-12-03 13:37"
   ],
   "GRU-LGW-2": [
-   4517,
-   "2026-12-03 01:36"
+   3447,
+   "2026-12-04 12:23"
   ],
   "GRU-CPT-2": [
    3662,
@@ -2750,8 +2730,8 @@
    "2026-11-30 00:18"
   ],
   "GRU-SSA-2": [
-   682,
-   "2026-12-02 13:32"
+   598,
+   "2026-12-04 12:23"
   ],
   "GRU-USH-2": [
    2473,
@@ -2934,8 +2914,8 @@
    "2026-12-01 13:16"
   ],
   "GRU-SDU-2": [
-   705,
-   "2026-12-03 07:53"
+   420,
+   "2026-12-04 12:23"
   ],
   "GRU-BUD-3": [
    6277,
@@ -3078,8 +3058,8 @@
    "2026-11-29 18:02"
   ],
   "GRU-SSA-3": [
-   682,
-   "2026-12-02 19:10"
+   598,
+   "2026-12-04 12:23"
   ],
   "GRU-USH-3": [
    2622,
@@ -4071,6 +4051,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 74,
+ "rodadas": 75,
  "vigilia_resumo": "2026-12-04"
 }
