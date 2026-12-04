@@ -1,5 +1,5 @@
 {
- "cursor": 374,
+ "cursor": 384,
  "ciclo": 3,
  "alertados": {
   "CNF-BSB": [
@@ -1135,7 +1135,7 @@
    "visto_em": "2026-11-30"
   }
  ],
- "falhas_seguidas": 0,
+ "falhas_seguidas": 1,
  "explorar": {
   "CNF-GIG-1": [
    309,
@@ -4071,6 +4071,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 72,
+ "rodadas": 73,
  "vigilia_resumo": "2026-12-03"
 }
