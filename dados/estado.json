@@ -1,5 +1,5 @@
 {
- "cursor": 484,
+ "cursor": 514,
  "ciclo": 3,
  "alertados": {
   "GIG-BOS": [
@@ -64,8 +64,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://www.fly4free.com/news/chinese-airlines-cut-flights-to-europe-with-cancellations-affecting-major-hubs/",
-  "https://www.fly4free.com/flight-deals/europe/direct-flights-from-prague-to-beijing-e585/",
   "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-athens-e47/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-the-dominican-republic-e620/",
   "https://www.fly4free.com/flight-deals/europe/%e2%9a%a1%e2%9a%a1-wizz-air-plans-loyalty-programme-with-points-and-miles/",
@@ -863,7 +861,9 @@
   "https://www.melhoresdestinos.com.br/promocao/porto-de-galinhas-pacotes-voos-hotel-1093",
   "https://www.melhoresdestinos.com.br/projeto-bondes-eletricos-sao-paulo.html",
   "https://www.melhoresdestinos.com.br/promocao/partiu-bahia-voos-salvador-583",
-  "https://passageirodeprimeira.com/porto-a-partir-r-2-748-ou-192-mil-pontos-azul-taxas-trecho-passagem-cortesia/"
+  "https://passageirodeprimeira.com/porto-a-partir-r-2-748-ou-192-mil-pontos-azul-taxas-trecho-passagem-cortesia/",
+  "https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-sri-lanka-e547/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-boise-e456-2/"
  ],
  "promos": [
   {
@@ -1326,8 +1326,8 @@
    "2026-12-05 00:16"
   ],
   "CNF-LHR-2": [
-   4929,
-   "2026-11-27 12:12"
+   5290,
+   "2026-12-05 06:08"
   ],
   "CNF-JFK-2": [
    3824,
@@ -2178,8 +2178,8 @@
    "2026-12-02 07:45"
   ],
   "GRU-PPT-1": [
-   19855,
-   "2026-12-05 00:16"
+   17723,
+   "2026-12-05 06:08"
   ],
   "GRU-IPC-1": [
    4604,
@@ -2714,8 +2714,8 @@
    "2026-12-04 18:04"
   ],
   "GRU-FAI-2": [
-   10209,
-   "2026-11-28 00:07"
+   10255,
+   "2026-12-05 06:08"
   ],
   "GRU-DUD-2": [
    19565,
@@ -2726,16 +2726,16 @@
    "2026-12-04 12:23"
   ],
   "GRU-USH-2": [
-   2473,
-   "2026-11-28 00:07"
+   2810,
+   "2026-12-05 06:08"
   ],
   "GRU-FTE-2": [
    2392,
    "2026-11-28 18:00"
   ],
   "GRU-SEZ-2": [
-   7996,
-   "2026-11-28 00:07"
+   8478,
+   "2026-12-05 06:08"
   ],
   "GRU-UBN-2": [
    14331,
@@ -2842,8 +2842,8 @@
    "2026-11-20 06:17"
   ],
   "GRU-NRT-2": [
-   6948,
-   "2026-11-27 18:10"
+   8747,
+   "2026-12-05 06:08"
   ],
   "GRU-VCE-3": [
    3761,
@@ -3302,8 +3302,8 @@
    "2026-11-21 12:00"
   ],
   "GIG-NRT-2": [
-   7807,
-   "2026-11-21 12:00"
+   8727,
+   "2026-12-05 06:08"
   ],
   "GIG-FLL-2": [
    3927,
@@ -3738,8 +3738,8 @@
    "2026-12-03 19:03"
   ],
   "GIG-KIX-3": [
-   9499,
-   "2026-12-02 19:10"
+   7757,
+   "2026-12-05 06:08"
   ],
   "GIG-ANC-3": [
    9782,
@@ -3890,8 +3890,8 @@
    "2026-12-02 19:10"
   ],
   "GRU-ITM-2": [
-   8786,
-   "2026-12-04 18:04"
+   7746,
+   "2026-12-05 06:08"
   ],
   "GRU-ITM-3": [
    7617,
@@ -4071,6 +4071,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 77,
+ "rodadas": 78,
  "vigilia_resumo": "2026-12-04"
 }
