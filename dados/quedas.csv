@@ -34,3 +34,5 @@ noite,dia_semana,hora_minimo,origem,destino,ida,volta,cia,referencia,minimo,qued
 2026-12-02,quarta,06,CNF,POA,2027-01-29,2027-02-01,Gol,1118,860,0.231,860,sim,não
 2026-12-02,quarta,08,CNF,IGU,2027-01-29,2027-02-01,Gol,1897,1661,0.124,1661,sim,não
 2026-12-03,quinta,08,GRU,POA,2027-01-29,2027-02-01,Azul,1021,879,0.139,879,sim,não
+2026-12-04,sexta,08,CNF,POA,2027-01-29,2027-02-01,Gol,1370,1159,0.154,1159,sim,não
+2026-12-04,sexta,08,CNF,BSB,2027-01-01,2027-01-04,Gol,1204,1026,0.148,1026,sim,não
