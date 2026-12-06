@@ -1,5 +1,5 @@
 {
- "cursor": 46,
+ "cursor": 76,
  "ciclo": 4,
  "alertados": {
   "GRU-CPT": [
@@ -72,14 +72,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://passageirodeprimeira.com/ultimo-dia-garantir-10-off-proxima-reserva-nosso-cupom-exclusivo-hoteis-com/",
-  "https://passageirodeprimeira.com/conheca-os-indicados-ao-premio-de-melhor-influenciador-de-milhas-e-pontos-do-brasil-com-ate-100k-seguidores/",
-  "https://passageirodeprimeira.com/latam-tem-passagens-internacionais-na-america-do-sul-a-partir-de-r-380-ou-15-mil-milhas-taxas/",
-  "https://passageirodeprimeira.com/quantas-garrafas-de-vinho-posso-trazer-da-viagem-internacional/",
-  "https://passageirodeprimeira.com/voe-de-porto-alegre-para-punta-del-este-a-partir-de-r-177-ou-13-mil-pontos-azul-taxas/",
-  "https://passageirodeprimeira.com/nubank-croma-oferece-10-de-bonus-em-transferencias-para-a-livelo/",
-  "https://passageirodeprimeira.com/latam-tem-passagens-nacionais-a-partir-de-r-100-ou-3-887-milhas-taxas/",
-  "https://www.fly4free.com/flight-deals/europe/iconic-hotel-bangkok-baiyoke/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-puerto-rico-e570/",
   "https://www.fly4free.com/flight-deals/europe/canada-hawaii-usa-vietnam-from-italy/",
   "https://www.fly4free.com/news/a-schengen-for-southeast-asia-vietnam-cambodia-and-laos-discuss-a-single-visa/",
@@ -871,7 +863,15 @@
   "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-warsaw-e56/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-south-east-asia-p383/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-sydney-e665/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-cape-town-e380/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-cape-town-e380/",
+  "https://passageirodeprimeira.com/viaje-com-azul-pelo-brasil-a-partir-4-000-pontos-taxas/",
+  "https://passageirodeprimeira.com/ultimo-dia-para-receber-ate-100-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2268/",
+  "https://www.fly4free.com/flight-deals/europe/5-star-hotel-in-da-nang-vietnam-e56-2/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-singapore-oman-e531/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-barcelona-to-new-york-e349-2/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-krabi-e57-3/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-taiwan-e468/",
+  "https://www.fly4free.com/flight-deals/europe/lot-flights-from-prague-to-vietnam-thailand-e523/"
  ],
  "promos": [
   {
@@ -1602,8 +1602,8 @@
    "2026-12-03 07:53"
   ],
   "CNF-LIH-2": [
-   38577,
-   "2026-12-06 06:06"
+   23096,
+   "2026-12-06 12:00"
   ],
   "CNF-LIM-2": [
    3097,
@@ -1790,8 +1790,8 @@
    "2026-12-02 01:31"
   ],
   "CNF-SAN-3": [
-   8952,
-   "2026-12-01 19:06"
+   7778,
+   "2026-12-06 12:00"
   ],
   "CNF-SEA-3": [
    5713,
@@ -2142,8 +2142,8 @@
    "2026-12-02 07:45"
   ],
   "GRU-ZQN-1": [
-   13104,
-   "2026-12-05 18:01"
+   10984,
+   "2026-12-06 12:00"
   ],
   "GRU-HNL-1": [
    5837,
@@ -2186,8 +2186,8 @@
    "2026-12-02 07:45"
   ],
   "GRU-PPT-1": [
-   17723,
-   "2026-12-05 06:08"
+   12502,
+   "2026-12-06 12:00"
   ],
   "GRU-IPC-1": [
    5037,
@@ -2386,8 +2386,8 @@
    "2026-12-02 13:32"
   ],
   "GIG-AMS-1": [
-   4488,
-   "2026-11-30 12:22"
+   5093,
+   "2026-12-06 12:00"
   ],
   "GIG-DXB-1": [
    6523,
@@ -2906,8 +2906,8 @@
    "2026-12-06 00:06"
   ],
   "GRU-VIE-3": [
-   4606,
-   "2026-11-30 12:22"
+   4916,
+   "2026-12-06 12:00"
   ],
   "CNF-DMK-1": [
    10199,
@@ -3178,8 +3178,8 @@
    "2026-12-02 13:32"
   ],
   "GIG-MSY-1": [
-   6816,
-   "2026-11-30 12:22"
+   6999,
+   "2026-12-06 12:00"
   ],
   "GIG-MRU-1": [
    11736,
@@ -3202,8 +3202,8 @@
    "2026-12-06 06:06"
   ],
   "GIG-KIX-1": [
-   9499,
-   "2026-11-30 12:22"
+   9366,
+   "2026-12-06 12:00"
   ],
   "GIG-YQB-1": [
    5427,
@@ -3322,24 +3322,24 @@
    "2026-12-02 07:45"
   ],
   "GIG-IST-2": [
-   5684,
-   "2026-11-30 00:18"
+   5795,
+   "2026-12-06 12:00"
   ],
   "GIG-VIE-2": [
    5301,
    "2026-12-02 01:31"
   ],
   "GIG-BUD-2": [
-   6841,
-   "2026-11-30 00:18"
+   6989,
+   "2026-12-06 12:00"
   ],
   "GIG-SAN-2": [
-   4355,
-   "2026-11-30 00:18"
+   5072,
+   "2026-12-06 12:00"
   ],
   "GIG-SEA-2": [
-   4967,
-   "2026-11-30 00:18"
+   5260,
+   "2026-12-06 12:00"
   ],
   "GIG-CPT-2": [
    4123,
@@ -3350,8 +3350,8 @@
    "2026-12-04 18:04"
   ],
   "GIG-JTR-2": [
-   6949,
-   "2026-11-30 00:18"
+   6873,
+   "2026-12-06 12:00"
   ],
   "GIG-MEL-2": [
    9690,
@@ -3362,20 +3362,20 @@
    "2026-12-02 07:45"
   ],
   "GIG-DUB-2": [
-   4933,
-   "2026-11-30 00:18"
+   5169,
+   "2026-12-06 12:00"
   ],
   "GIG-YVR-2": [
-   4328,
-   "2026-11-30 00:18"
+   4858,
+   "2026-12-06 12:00"
   ],
   "CNF-ITM-2": [
    10333,
    "2026-12-02 01:31"
   ],
   "CNF-DMK-3": [
-   10814,
-   "2026-11-21 17:54"
+   10454,
+   "2026-12-06 12:00"
   ],
   "GRU-HND-1": [
    7490,
@@ -3394,8 +3394,8 @@
    "2026-12-05 00:16"
   ],
   "GIG-FLL-1": [
-   3927,
-   "2026-11-30 12:22"
+   4935,
+   "2026-12-06 12:00"
   ],
   "GIG-EZE-1": [
    1709,
@@ -3418,12 +3418,12 @@
    "2026-12-03 13:37"
   ],
   "GIG-YUL-2": [
-   3453,
-   "2026-11-30 12:22"
+   3813,
+   "2026-12-06 12:00"
   ],
   "GIG-BOM-2": [
-   6490,
-   "2026-11-30 12:22"
+   8414,
+   "2026-12-06 12:00"
   ],
   "GIG-AEP-2": [
    1391,
@@ -3446,16 +3446,16 @@
    "2026-12-01 07:48"
   ],
   "GIG-HNL-2": [
-   5072,
-   "2026-11-30 12:22"
+   5643,
+   "2026-12-06 12:00"
   ],
   "GIG-JNB-2": [
    3905,
    "2026-12-03 13:37"
   ],
   "GIG-LIH-2": [
-   8019,
-   "2026-11-30 12:22"
+   9846,
+   "2026-12-06 12:00"
   ],
   "GIG-LIM-2": [
    3364,
@@ -3482,12 +3482,12 @@
    "2026-12-05 00:16"
   ],
   "GIG-FAI-2": [
-   8562,
-   "2026-11-30 12:22"
+   11804,
+   "2026-12-06 12:00"
   ],
   "GIG-DUD-2": [
-   14601,
-   "2026-11-30 00:18"
+   28035,
+   "2026-12-06 12:00"
   ],
   "GIG-SSA-2": [
    722,
@@ -3522,8 +3522,8 @@
    "2026-12-06 00:06"
   ],
   "GIG-KZN-2": [
-   12364,
-   "2026-11-30 12:22"
+   19699,
+   "2026-12-06 12:00"
   ],
   "GIG-WKJ-2": [
    29601,
@@ -3782,8 +3782,8 @@
    "2026-12-03 01:36"
   ],
   "GIG-SEZ-3": [
-   13904,
-   "2026-11-30 00:18"
+   19625,
+   "2026-12-06 12:00"
   ],
   "GIG-UBN-3": [
    15252,
@@ -3802,8 +3802,8 @@
    "2026-12-06 00:06"
   ],
   "GIG-KZN-3": [
-   11338,
-   "2026-11-30 00:18"
+   21367,
+   "2026-12-06 12:00"
   ],
   "GIG-GPS-3": [
    5348,
@@ -3938,8 +3938,8 @@
    "2026-11-28 18:00"
   ],
   "GRU-JFK-3": [
-   3703,
-   "2026-11-28 18:00"
+   3844,
+   "2026-12-06 12:00"
   ],
   "GIG-LHR-3": [
    4287,
@@ -4083,6 +4083,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 82,
+ "rodadas": 83,
  "vigilia_resumo": "2026-12-06"
 }
