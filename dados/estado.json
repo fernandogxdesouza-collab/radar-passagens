@@ -1,5 +1,5 @@
 {
- "cursor": 136,
+ "cursor": 146,
  "ciclo": 4,
  "alertados": {
   "GRU-SDU": [
@@ -52,9 +52,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://www.melhoresdestinos.com.br/promocao/caribe-passagens-para-cancun-ou-punta-cana-13nov26",
-  "https://www.melhoresdestinos.com.br/promocao/florida-em-16x-sem-juros-pacotes-de-viagem-para-orlando-13nov26",
-  "https://www.melhoresdestinos.com.br/norwegian-aura-caribe.html",
   "https://www.melhoresdestinos.com.br/promocao/cupom-rentcars-aluguel-carro",
   "https://www.melhoresdestinos.com.br/promocao/muito-bom-voos-diretos-nova-york-rio-13nov26",
   "https://www.melhoresdestinos.com.br/promocao/porto-de-galinhas-voos-hospedagem-all-inclusive-no-enotel-13nov26",
@@ -851,7 +848,10 @@
   "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-singapore-thailand-e474/",
   "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-vilnius-e68/",
   "https://www.fly4free.com/flight-deals/europe/etihad-airways-flights-from-warsaw-to-the-philippines-e556/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-sri-lanka-p477/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-sri-lanka-p477/",
+  "https://www.fly4free.com/flight-deals/europe/holiday-in-phuket-from-prague-e623/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-cape-verde-e298/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-helsinki-to-hong-kong-e438/"
  ],
  "promos": [
   {
@@ -1095,7 +1095,7 @@
    "visto_em": "2026-11-30"
   }
  ],
- "falhas_seguidas": 0,
+ "falhas_seguidas": 1,
  "explorar": {
   "CNF-GIG-1": [
    555,
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 85,
+ "rodadas": 86,
  "vigilia_resumo": "2026-12-06"
 }
