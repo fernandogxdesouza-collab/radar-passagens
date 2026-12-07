@@ -1,5 +1,5 @@
 {
- "cursor": 146,
+ "cursor": 176,
  "ciclo": 4,
  "alertados": {
   "GRU-SDU": [
@@ -52,22 +52,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://www.melhoresdestinos.com.br/promocao/cupom-rentcars-aluguel-carro",
-  "https://www.melhoresdestinos.com.br/promocao/muito-bom-voos-diretos-nova-york-rio-13nov26",
-  "https://www.melhoresdestinos.com.br/promocao/porto-de-galinhas-voos-hospedagem-all-inclusive-no-enotel-13nov26",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-boa-vista/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-thailand-malaysia-e427/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-cancun-e569/",
-  "https://passageirodeprimeira.com/ganhe-ate-600-mil-pontos-no-ano-ao-fazer-upgrade-do-clube-azul-milheiro-a-partir-de-r-1281/",
-  "https://passageirodeprimeira.com/assine-o-clube-smiles-1-000-e-ganhe-14-mil-milhas-na-hora/",
-  "https://passageirodeprimeira.com/latam-atualiza-criterios-politica-alteracoes-involuntarias-voos/",
-  "https://passageirodeprimeira.com/como-emitir-voos-tabela-fixa-latam/",
-  "https://passageirodeprimeira.com/voe-para-madri-a-partir-de-r-801-ou-63-mil-pontos-azul-taxas/",
-  "https://passageirodeprimeira.com/azul-fidelidade-oferece-70-desconto-tarifa-congelada/",
-  "https://passageirodeprimeira.com/prorrogado-garanta-10-off-proxima-reserva-nosso-cupom-exclusivo-hoteis-com/",
-  "https://passageirodeprimeira.com/aeroporto-de-vitoria-recebera-investimento-de-r-17-bilhao-com-quatro-novos-empreendimentos/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-south-africa-and-zanzibar-e383/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-cape-verde-e293/",
   "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-rome-e74/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-mauritius-e375/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-peru-p578/",
@@ -851,9 +835,49 @@
   "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-sri-lanka-p477/",
   "https://www.fly4free.com/flight-deals/europe/holiday-in-phuket-from-prague-e623/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-cape-verde-e298/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-helsinki-to-hong-kong-e438/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-helsinki-to-hong-kong-e438/",
+  "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-de-pontos-do-itau-3/",
+  "https://passageirodeprimeira.com/livelo-oferece-ate-20-off-em-voos-para-navegantes/",
+  "https://passageirodeprimeira.com/hoteis-luxo-nordeste-a-partir-r-1-442-por-noite-duas-pessoas-azul-viagens/",
+  "https://passageirodeprimeira.com/transfira-pontos-sicredi-para-smiles-com-ate-70-bonus/",
+  "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-120-de-bonus-nas-transferencias-de-pontos-do-inter-loop-3/",
+  "https://passageirodeprimeira.com/e-amanha-r10-no-1o-mes-dos-grupos-de-alerta-do-pp/",
+  "https://passageirodeprimeira.com/mercado-livre-oferece-cupom-de-ate-15-de-desconto-em-compras-4/",
+  "https://passageirodeprimeira.com/onde-sentar-no-aviao-em-diversos-tipos-de-mapa-de-assentos/",
+  "https://passageirodeprimeira.com/all-accor-lanca-promocao-com-5-000-pontos-bonus-e-sem-estadia-minima/",
+  "https://passageirodeprimeira.com/stj-decide-unanimidade-milhas-aereas-podem-ser-herdadas/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-vienna-e61-6/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-kuwait-nepal-e387/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-new-york-e455/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-gili-trawangan-e38-2/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-the-philippines-e544/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-zimbabwe-p568/"
  ],
  "promos": [
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências de pontos do Itaú",
+   "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-de-pontos-do-itau-3/",
+   "visto_em": "2026-12-07"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Transfira pontos Sicredi para a Smiles com até 70% de bônus",
+   "link": "https://passageirodeprimeira.com/transfira-pontos-sicredi-para-smiles-com-ate-70-bonus/",
+   "visto_em": "2026-12-07"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências de pontos do Inter Loop",
+   "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-120-de-bonus-nas-transferencias-de-pontos-do-inter-loop-3/",
+   "visto_em": "2026-12-07"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "ALL Accor lança promoção com 5.000 pontos bônus e sem estadia mínima",
+   "link": "https://passageirodeprimeira.com/all-accor-lanca-promocao-com-5-000-pontos-bonus-e-sem-estadia-minima/",
+   "visto_em": "2026-12-07"
+  },
   {
    "fonte": "Passageiro de Primeira",
    "titulo": "Riyadh Air revela cabines do A321 com suítes de porta na Executiva",
@@ -1069,33 +1093,9 @@
    "titulo": "LATAM Pass oferece 25% de bônus nas transferências de pontos do Sicredi",
    "link": "https://passageirodeprimeira.com/latam-pass-oferece-25-bonus-transferencias-pontos-sicredi/",
    "visto_em": "2026-12-01"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Travel Tuesday! Iberia ainda tem passagens a partir de € 18 por trecho",
-   "link": "https://passageirodeprimeira.com/travel-tuesday-iberia-ainda-tem-passagens-a-partir-de-e-18-por-trecho/",
-   "visto_em": "2026-12-01"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Só hoje! Bom demais: voos para Foz do Iguaçu partir de R$ 426 ida e volta saindo de SP e mais cidades",
-   "link": "https://www.melhoresdestinos.com.br/promocao/foz-do-iguacu-black-friday-passagens-aereas-469",
-   "visto_em": "2026-11-30"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Só hoje! Cyber Monday tem passagens aéreas nacionais a partir de R$ 245 ida e volta!",
-   "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-nacionais-cyber-monday-30-11-26",
-   "visto_em": "2026-11-30"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Termina hoje! Latam Friday tem voos para Argentina, Chile, Colômbia e Peru a partir de R$ 1.368 ida e volta, em 10x sem juros",
-   "link": "https://www.melhoresdestinos.com.br/promocao/termina-hoje-latam-friday-voos-argentina-chile-1368",
-   "visto_em": "2026-11-30"
   }
  ],
- "falhas_seguidas": 1,
+ "falhas_seguidas": 0,
  "explorar": {
   "CNF-GIG-1": [
    555,
@@ -1710,8 +1710,8 @@
    "2026-12-01 19:06"
   ],
   "CNF-HKG-3": [
-   11182,
-   "2026-12-06 06:06"
+   9917,
+   "2026-12-07 12:23"
   ],
   "CNF-NRT-3": [
    9803,
@@ -2262,8 +2262,8 @@
    "2026-12-02 13:32"
   ],
   "GIG-DXB-2": [
-   6523,
-   "2026-12-05 18:01"
+   5820,
+   "2026-12-07 12:23"
   ],
   "GIG-VCE-2": [
    5277,
@@ -2346,8 +2346,8 @@
    "2026-12-03 13:37"
   ],
   "GIG-SIN-1": [
-   9086,
-   "2026-12-05 18:01"
+   7785,
+   "2026-12-07 12:23"
   ],
   "GIG-FCO-1": [
    4991,
@@ -3266,8 +3266,8 @@
    "2026-12-06 06:06"
   ],
   "GIG-HRB-1": [
-   18946,
-   "2026-12-03 07:53"
+   16165,
+   "2026-12-07 12:23"
   ],
   "GIG-NQZ-1": [
    10260,
@@ -3282,8 +3282,8 @@
    "2026-12-05 18:01"
   ],
   "GIG-WKJ-1": [
-   25519,
-   "2026-12-01 19:06"
+   13824,
+   "2026-12-07 12:23"
   ],
   "GIG-MDW-2": [
    2897,
@@ -3494,8 +3494,8 @@
    "2026-12-07 00:15"
   ],
   "GIG-NQZ-2": [
-   14748,
-   "2026-12-05 00:16"
+   8026,
+   "2026-12-07 12:23"
   ],
   "GIG-FEN-2": [
    1935,
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 86,
+ "rodadas": 87,
  "vigilia_resumo": "2026-12-07"
 }
