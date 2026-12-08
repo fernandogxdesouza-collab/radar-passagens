@@ -1,5 +1,5 @@
 {
- "cursor": 236,
+ "cursor": 266,
  "ciclo": 4,
  "alertados": {
   "GRU-SDU": [
@@ -52,9 +52,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-australia-e652/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-the-hawaii-e606/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-budapest-e45/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-milan-to-malaysia-e458/",
   "https://www.fly4free.com/flight-deals/europe/skis-and-snowboards-on-planes-how-much-does-it-cost/",
   "https://passageirodeprimeira.com/seguro-viagem-mastercard/",
@@ -851,7 +848,10 @@
   "https://www.fly4free.com/news/beyond-the-beach-10-european-islands-worth-planning-a-trip-around/",
   "https://www.fly4free.com/flight-deals/europe/cheap-flights-to-new-york-or-boston/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-the-philippines-e556-2/",
-  "https://passageirodeprimeira.com/aeroporto-de-natal-instala-e-gates-para-brasileiros-em-voos-internacionais/"
+  "https://passageirodeprimeira.com/aeroporto-de-natal-instala-e-gates-para-brasileiros-em-voos-internacionais/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-chicago-and-new-york-e521/",
+  "https://www.fly4free.com/flight-deals/europe/holiday-in-hurghada-from-budapest-e345/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-cape-town-e566/"
  ],
  "promos": [
   {
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 89,
+ "rodadas": 90,
  "vigilia_resumo": "2026-12-07"
 }

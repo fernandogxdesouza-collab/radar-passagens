@@ -50053,3 +50053,11 @@ coletado_em,origem,destino,ida,volta,preco,cia,paradas,fonte,faixa_baixa,faixa_a
 2026-12-08 00:15,GRU,UBN,2026-12-25,2027-01-01,109747,Lufthansa e MIAT,2,explorar,,,Ulan Bator,Ásia,primeira,iv
 2026-12-08 00:15,GRU,NQZ,2027-01-14,2027-01-21,90358,Air Astana e Lufthansa,1,explorar,,,Astana,Ásia,primeira,iv
 2026-12-08 00:15,GRU,KZN,2027-01-28,2027-02-04,97206,Emirates e flydubai,1,explorar,,,Cazã,Ásia,primeira,iv
+2026-12-08 06:27,GRU,SCL,2027-03-10,2027-03-14,1990,Aerolineas Argentinas,1,google,1200,1950,,,economica,iv
+2026-12-08 06:27,GRU,MIA,2027-02-13,2027-02-18,3616,Avianca,1,google,2350,3100,,,economica,iv
+2026-12-08 06:27,GRU,JFK,2027-02-15,2027-02-18,4841,Avianca,1,google,3850,5100,,,economica,iv
+2026-12-08 06:27,GRU,YYZ,2027-02-17,2027-02-22,3920,United,1,google,2950,3650,,,economica,iv
+2026-12-08 06:27,GRU,MEX,2027-02-18,2027-02-28,3468,Avianca,1,google,2400,3350,,,economica,iv
+2026-12-08 06:27,GRU,PUJ,2027-02-20,2027-02-24,3363,COPA,1,google,2050,3550,,,economica,iv
+2026-12-08 06:27,GRU,OPO,2027-02-22,2027-03-04,4399,Air France,1,google,3850,5200,,,economica,iv
+2026-12-08 06:27,GRU,MAD,2027-02-23,2027-02-26,4008,Avianca,1,google,3350,4750,,,economica,iv
