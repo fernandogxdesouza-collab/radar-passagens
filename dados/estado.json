@@ -1,5 +1,5 @@
 {
- "cursor": 366,
+ "cursor": 396,
  "ciclo": 4,
  "alertados": {
   "GRU-NQZ": [
@@ -16,33 +16,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://passageirodeprimeira.com/5-sugestoes-de-voos-em-classe-executiva-a-partir-de-44-mil-milhas-smiles/",
-  "https://passageirodeprimeira.com/ate-quantos-trechos-voce-pode-incluir-em-uma-emissao-aadvantage/",
-  "https://passageirodeprimeira.com/voos-com-destino-ao-nordeste-a-partir-de-r-95-ou-3-mil-milhas-latam-taxas/",
-  "https://passageirodeprimeira.com/gol-e-alaska-airlines-firmam-acordo-e-ampliam-conexoes-entre-brasil-e-estados-unidos/",
-  "https://passageirodeprimeira.com/finnair-plus-passa-a-exigir-saldo-de-avios-para-consultar-disponibilidade-de-voos-via-chat/",
-  "https://passageirodeprimeira.com/compre-marcas-favoritas-acumule-pontos-blackissima/",
-  "https://passageirodeprimeira.com/trecho-belo-horizonte-para-maceio-a-partir-16-mil-pontos-azul-ou-205-taxas/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-lisbon-to-sao-tome/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-rome-to-thailand-3-2/",
-  "https://www.fly4free.com/flight-deals/europe/hainan-airlines-flights-from-brussels-to-thailand-e425/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-barbados-condor-2/",
-  "https://www.fly4free.com/flight-deals/europe/toronto-tokyo-in-one-trip/",
-  "https://www.melhoresdestinos.com.br/o-que-e-proibido-levar-cruzeiro.html",
-  "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-nacionais-18-11-26",
-  "https://www.melhoresdestinos.com.br/promocao/diarias-promocionais-hoteis-zarpo-18-11-26",
-  "https://www.melhoresdestinos.com.br/latam-executiva-economica-a321-xlr.html",
-  "https://www.melhoresdestinos.com.br/cirque-du-soleil-curitiba-2026.html",
-  "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-asia-18-11-26",
-  "https://www.melhoresdestinos.com.br/promocao/nomad-oferta-bf-nov26",
-  "https://www.melhoresdestinos.com.br/beto-carrero-nova-area-tematica-anuncio-2027.html",
-  "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-espanha-madri-barcelona-18-11-26",
-  "https://www.melhoresdestinos.com.br/black-friday-passagem-aerea-vale-a-pena.html",
-  "https://passageirodeprimeira.com/barato-voe-para-buenos-aires-a-partir-de-r-235-ou-18-mil-pontos-azul-taxas/",
-  "https://passageirodeprimeira.com/nomad-oferece-ate-30-mil-pontos-azul-e-acesso-ao-nomad-lounge-na-primeira-conversao/",
-  "https://passageirodeprimeira.com/black-friday-ganhe-ate-80-000-pontos-bonus-ao-pedir-o-seu-cartao-azul-itau/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-vietnam-e388-3/",
-  "https://www.fly4free.com/flight-deals/europe/direct-flights-from-poland-to-vietnam-thailand/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-trinidad-and-tobago-e386/",
   "https://www.fly4free.com/flight-deals/europe/travel-insurance-sale-black-friday-3/",
   "https://passageirodeprimeira.com/receba-ate-104-mil-pontos-ao-assinar-o-clube-livelo-especial-com-nosso-cupom-exclusivo/",
@@ -815,9 +788,90 @@
   "https://www.fly4free.com/flight-deals/europe/direct-flights-from-vienna-to-chicago-los-angeles-e537/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-namibia-e552/",
   "https://www.fly4free.com/flight-deals/europe/direct-flights-from-dusseldorf-to-curacao-e417/",
-  "https://www.fly4free.com/flight-deals/europe/holiday-in-cape-verde-from-warsaw-e801/"
+  "https://www.fly4free.com/flight-deals/europe/holiday-in-cape-verde-from-warsaw-e801/",
+  "https://www.melhoresdestinos.com.br/promocao/patachocas-pacotes-voos-diarias-1240",
+  "https://www.melhoresdestinos.com.br/promocao/florida-passagens-baratas-miami-09dez26",
+  "https://www.melhoresdestinos.com.br/promocao/ultimos-dias-cupom-exclusivo-beto-carrero-09dez26",
+  "https://guia.melhoresdestinos.com.br/onde-comer-em-porto-de-galinhas-restaurantes.html",
+  "https://www.melhoresdestinos.com.br/japaratinga-quartos-casais-piscina-terraco-2028.html",
+  "https://www.melhoresdestinos.com.br/promocao/turquia-muito-bom-voos-air-france-istambul-3-655",
+  "https://www.melhoresdestinos.com.br/voos-brasilia-jericoacoara-latam.html",
+  "https://www.melhoresdestinos.com.br/voos-recife-orlando-azul.html",
+  "https://www.melhoresdestinos.com.br/promocao/passagens-de-ida-e-volta-para-nova-york-08dez26",
+  "https://www.melhoresdestinos.com.br/promocao/explore-o-brasil-em-2027-passagens-belem-para-442",
+  "https://passageirodeprimeira.com/priority-pass-anuncia-aumento-no-preco-dos-acessos-as-salas-vip-a-partir-de-janeiro/",
+  "https://passageirodeprimeira.com/livelo-oferece-20-de-desconto-em-passagens-para-cancun-e-punta-cana/",
+  "https://passageirodeprimeira.com/mercado-livre-oferece-cupom-de-ate-r-500-de-desconto-em-compras-2/",
+  "https://passageirodeprimeira.com/gere-o-milheiro-smiles-a-partir-de-r-1634-transferindo-pontos-livelo-dinheiro/",
+  "https://passageirodeprimeira.com/nova-la-premiere-no-brasil-e-mais-voos-air-france-klm-anuncia-novidades-para-2027/",
+  "https://passageirodeprimeira.com/receba-24-mil-pontos-ao-assinar-o-clube-livelo-essencial-milheiro-a-partir-de-r-2245/",
+  "https://passageirodeprimeira.com/smiles-oferece-ate-80-de-bonus-nas-transferencias-de-pontos-dos-bancos-775-de-desconto-na-compra-de-milhas/",
+  "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-14-pontos-por-real-gasto-magalu-renner/",
+  "https://passageirodeprimeira.com/curta-shows-shakira-brasil-com-ate-42-off-hoteis-com/",
+  "https://passageirodeprimeira.com/gru-airport-assina-memorando-conectar-sao-paulo-atenas-voos-diretos/",
+  "https://www.fly4free.com/flight-deals/europe/direct-flights-from-copenhagen-to-south-korea-e582-2/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-madeira-e75/",
+  "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-europe-the-caribbean-to-south-america-e440/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-athens-e56-3/",
+  "https://www.fly4free.com/flight-deals/europe/wizz-air-expands-its-budapest-network-with-seven-routes-to-mediterranean-resorts/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-new-york-e304/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-nice-to-egypt-maldives-e456/"
  ],
  "promos": [
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Pé na areia na Bahia! Voos + diárias no Patachocas Resort, em Morro de São Paulo, a partir de R$ 1.620 por pessoa",
+   "link": "https://www.melhoresdestinos.com.br/promocao/patachocas-pacotes-voos-diarias-1240",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Flórida! Passagens para Miami a partir de R$ 1.901 com datas na primavera e verão",
+   "link": "https://www.melhoresdestinos.com.br/promocao/florida-passagens-baratas-miami-09dez26",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Turquia muito bom! Voos da Air France para Istambul a partir de R$ 3.655 ida e volta saindo de Salvador",
+   "link": "https://www.melhoresdestinos.com.br/promocao/turquia-muito-bom-voos-air-france-istambul-3-655",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Confirmado! Latam terá voos diretos de Brasília para Jericoacoara – passagens já estão à venda a partir de R$ 1.684",
+   "link": "https://www.melhoresdestinos.com.br/voos-brasilia-jericoacoara-latam.html",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Verão na Disney! Azul retoma voos diretos entre Recife e Orlando, mas apenas na alta temporada",
+   "link": "https://www.melhoresdestinos.com.br/voos-recife-orlando-azul.html",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Big Apple! Passagens de ida e volta para Nova York a partir de R$ 2.749 saindo do Rio e mais cidades",
+   "link": "https://www.melhoresdestinos.com.br/promocao/passagens-de-ida-e-volta-para-nova-york-08dez26",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Viaje pelo Brasil! Bons preços: voos para Belém do Pará a partir de R$ 442 ida e volta",
+   "link": "https://www.melhoresdestinos.com.br/promocao/explore-o-brasil-em-2027-passagens-belem-para-442",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Livelo oferece 20% de desconto em passagens para Cancún e Punta Cana",
+   "link": "https://passageirodeprimeira.com/livelo-oferece-20-de-desconto-em-passagens-para-cancun-e-punta-cana/",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Smiles oferece até 80% de bônus nas transferências de pontos dos bancos + 77,5% de desconto na compra de milhas",
+   "link": "https://passageirodeprimeira.com/smiles-oferece-ate-80-de-bonus-nas-transferencias-de-pontos-dos-bancos-775-de-desconto-na-compra-de-milhas/",
+   "visto_em": "2026-12-09"
+  },
   {
    "fonte": "Passageiro de Primeira",
    "titulo": "De malas prontas? LATAM tem passagens nacionais a partir de 4.152 milhas + taxas",
@@ -1003,60 +1057,6 @@
    "titulo": "Collection of cheap flights from many European cities to Fortaleza, Brazil 😎 🍹  from €486",
    "link": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-fortaleza-e486/",
    "visto_em": "2026-12-03"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Classe Executiva para Madri a partir de 74 mil Avios Iberia Club + taxas",
-   "link": "https://passageirodeprimeira.com/classe-executiva-para-madri-a-partir-de-74-mil-avios-iberia-club-taxas/",
-   "visto_em": "2026-12-02"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Ganhe 25% de bônus no LATAM Pass ao transferir pontos do PicPay",
-   "link": "https://passageirodeprimeira.com/ganhe-25-bonus-latam-pass-transferir-pontos-picpay/",
-   "visto_em": "2026-12-02"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Smiles oferece até 375% de bônus na compra de milhas",
-   "link": "https://passageirodeprimeira.com/smiles-oferece-ate-375-bonus-compra-milhas/",
-   "visto_em": "2026-12-02"
-  },
-  {
-   "fonte": "Fly4free",
-   "titulo": "Cheap Iberia flights from Portugal to Fortaleza, Brazil 🌞🇧🇷 from €491",
-   "link": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-lisbon-to-brazil-from-e491/",
-   "visto_em": "2026-12-02"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "São Paulo para Roma na Classe Executiva a partir de 198 mil milhas LATAM Pass + taxas",
-   "link": "https://passageirodeprimeira.com/oma-na-classe-executiva-a-partir-de-198-mil-milhas-latam-pass-taxas/",
-   "visto_em": "2026-12-02"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Classe Executiva da Air France para Londres por R$ 5.529 ou 63 mil milhas Flying Blue",
-   "link": "https://passageirodeprimeira.com/classe-executiva-da-air-france-para-londres-por-r-5-529-ou-63-mil-milhas-flying-blue/",
-   "visto_em": "2026-12-02"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Voltou: Ganhe 10 mil milhas bônus assinando o Clube Smiles 1.000",
-   "link": "https://passageirodeprimeira.com/voltou-ganhe-10-mil-milhas-bonus-assinando-o-clube-smiles-1-000/",
-   "visto_em": "2026-12-02"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências da Livelo",
-   "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-da-livelo-2/",
-   "visto_em": "2026-12-02"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Ganhe 3 meses do AwardWallet Plus e assuma o controle das suas milhas",
-   "link": "https://passageirodeprimeira.com/ganhe-3-meses-awardwallet/",
-   "visto_em": "2026-12-02"
   }
  ],
  "falhas_seguidas": 0,
@@ -1618,8 +1618,8 @@
    "2026-12-05 11:57"
   ],
   "CNF-LAX-3": [
-   4879,
-   "2026-12-03 07:53"
+   5035,
+   "2026-12-09 12:55"
   ],
   "CNF-CDG-3": [
    5628,
@@ -1638,8 +1638,8 @@
    "2026-12-06 06:06"
   ],
   "CNF-FCO-3": [
-   5068,
-   "2026-12-03 07:53"
+   4948,
+   "2026-12-09 12:55"
   ],
   "CNF-BCN-3": [
    5376,
@@ -1742,8 +1742,8 @@
    "2026-12-08 00:15"
   ],
   "CNF-CPT-3": [
-   5034,
-   "2026-12-03 07:53"
+   5190,
+   "2026-12-09 12:55"
   ],
   "CNF-MLA-3": [
    5690,
@@ -1802,8 +1802,8 @@
    "2026-12-04 18:04"
   ],
   "CNF-KIX-3": [
-   12884,
-   "2026-12-06 06:06"
+   11260,
+   "2026-12-09 12:55"
   ],
   "CNF-YQB-3": [
    14959,
@@ -1818,16 +1818,16 @@
    "2026-12-06 06:06"
   ],
   "CNF-JNB-3": [
-   4257,
-   "2026-12-03 07:53"
+   4387,
+   "2026-12-09 12:55"
   ],
   "CNF-LIH-3": [
    13021,
    "2026-12-07 00:15"
   ],
   "CNF-LIM-3": [
-   3109,
-   "2026-12-03 07:53"
+   3205,
+   "2026-12-09 12:55"
   ],
   "CNF-ANC-3": [
    21331,
@@ -1838,8 +1838,8 @@
    "2026-12-03 19:03"
   ],
   "CNF-IPC-3": [
-   14776,
-   "2026-12-03 07:53"
+   19897,
+   "2026-12-09 12:55"
   ],
   "CNF-FAI-3": [
    17804,
@@ -1918,8 +1918,8 @@
    "2026-12-05 11:57"
   ],
   "GRU-LGW-1": [
-   3940,
-   "2026-12-04 18:04"
+   3537,
+   "2026-12-09 12:55"
   ],
   "GRU-MAD-1": [
    3813,
@@ -1930,8 +1930,8 @@
    "2026-12-04 18:04"
   ],
   "GRU-FCO-1": [
-   4243,
-   "2026-12-03 07:53"
+   4372,
+   "2026-12-09 12:55"
   ],
   "GRU-SIN-1": [
    8425,
@@ -2034,8 +2034,8 @@
    "2026-12-07 18:13"
   ],
   "GRU-MLA-1": [
-   6982,
-   "2026-12-08 18:05"
+   5148,
+   "2026-12-09 12:55"
   ],
   "GRU-JTR-1": [
    7791,
@@ -2050,12 +2050,12 @@
    "2026-12-06 06:06"
   ],
   "GRU-YYZ-1": [
-   3828,
-   "2026-12-08 18:05"
+   3246,
+   "2026-12-09 12:55"
   ],
   "GRU-YVR-1": [
-   5061,
-   "2026-12-09 00:34"
+   4062,
+   "2026-12-09 12:55"
   ],
   "GRU-MRU-1": [
    9828,
@@ -2110,16 +2110,16 @@
    "2026-12-08 18:05"
   ],
   "GRU-BOB-1": [
-   23014,
-   "2026-12-08 00:15"
+   14497,
+   "2026-12-09 12:55"
   ],
   "CNF-MSY-1": [
    6409,
    "2026-12-03 13:37"
   ],
   "CNF-HND-3": [
-   7814,
-   "2026-12-03 07:53"
+   10091,
+   "2026-12-09 12:55"
   ],
   "GRU-LHR-1": [
    4469,
@@ -2262,8 +2262,8 @@
    "2026-12-09 00:34"
   ],
   "GIG-FLR-2": [
-   5627,
-   "2026-12-02 19:10"
+   5824,
+   "2026-12-09 12:55"
   ],
   "GIG-EDI-2": [
    5797,
@@ -2394,8 +2394,8 @@
    "2026-12-03 01:36"
   ],
   "GRU-EZE-2": [
-   1614,
-   "2026-12-03 01:36"
+   1665,
+   "2026-12-09 12:55"
   ],
   "GRU-LIS-2": [
    4143,
@@ -2410,8 +2410,8 @@
    "2026-12-02 07:45"
   ],
   "GRU-CUN-2": [
-   2305,
-   "2026-12-02 19:10"
+   2346,
+   "2026-12-09 12:55"
   ],
   "GRU-MAD-2": [
    3651,
@@ -2422,8 +2422,8 @@
    "2026-12-09 00:34"
   ],
   "GRU-MIA-2": [
-   2727,
-   "2026-12-03 01:36"
+   3315,
+   "2026-12-09 12:55"
   ],
   "GRU-BOS-2": [
    4709,
@@ -2446,8 +2446,8 @@
    "2026-12-09 00:34"
   ],
   "GRU-SIN-2": [
-   7824,
-   "2026-12-02 19:10"
+   8092,
+   "2026-12-09 12:55"
   ],
   "GRU-BCN-2": [
    4020,
@@ -2470,8 +2470,8 @@
    "2026-12-08 00:15"
   ],
   "GRU-IAD-2": [
-   4787,
-   "2026-12-08 18:05"
+   3980,
+   "2026-12-09 12:55"
   ],
   "GRU-HKG-2": [
    7394,
@@ -2514,8 +2514,8 @@
    "2026-12-03 13:37"
   ],
   "GRU-PRG-2": [
-   5494,
-   "2026-12-02 19:10"
+   5197,
+   "2026-12-09 12:55"
   ],
   "GRU-ATH-2": [
    5198,
@@ -2618,8 +2618,8 @@
    "2026-11-19 12:12"
   ],
   "GRU-EZE-1": [
-   1657,
-   "2026-11-27 18:10"
+   1665,
+   "2026-12-09 12:55"
   ],
   "GRU-EWR-1": [
    3606,
@@ -2642,8 +2642,8 @@
    "2026-12-04 18:04"
   ],
   "GRU-LIM-2": [
-   2651,
-   "2026-12-02 13:32"
+   2755,
+   "2026-12-09 12:55"
   ],
   "GRU-ANC-2": [
    7958,
@@ -2750,16 +2750,16 @@
    "2026-12-02 07:45"
   ],
   "GRU-BOS-3": [
-   3639,
-   "2026-12-02 19:10"
+   3885,
+   "2026-12-09 12:55"
   ],
   "GRU-AMS-3": [
    4711,
    "2026-12-05 00:16"
   ],
   "GRU-LGW-3": [
-   4155,
-   "2026-12-03 13:37"
+   3537,
+   "2026-12-09 12:55"
   ],
   "GRU-FCO-3": [
    4312,
@@ -2774,8 +2774,8 @@
    "2026-12-06 00:06"
   ],
   "GRU-SFO-3": [
-   5254,
-   "2026-12-02 19:10"
+   4980,
+   "2026-12-09 12:55"
   ],
   "GRU-DXB-3": [
    4674,
@@ -2802,8 +2802,8 @@
    "2026-12-06 18:03"
   ],
   "GRU-ORD-3": [
-   3913,
-   "2026-12-03 01:36"
+   3731,
+   "2026-12-09 12:55"
   ],
   "GRU-DCA-3": [
    3897,
@@ -2830,20 +2830,20 @@
    "2026-12-06 00:06"
   ],
   "GRU-FLR-3": [
-   5242,
-   "2026-12-02 19:10"
+   5604,
+   "2026-12-09 12:55"
   ],
   "GRU-EDI-3": [
    6119,
    "2026-12-06 00:06"
   ],
   "GRU-PRG-3": [
-   5021,
-   "2026-12-02 19:10"
+   4943,
+   "2026-12-09 12:55"
   ],
   "GRU-ATH-3": [
-   5178,
-   "2026-12-02 19:10"
+   5359,
+   "2026-12-09 12:55"
   ],
   "GRU-IST-3": [
    5652,
@@ -3022,8 +3022,8 @@
    "2026-12-02 19:10"
   ],
   "GRU-HRB-3": [
-   15913,
-   "2026-12-06 06:06"
+   13114,
+   "2026-12-09 12:55"
   ],
   "GRU-NQZ-3": [
    7931,
@@ -3034,8 +3034,8 @@
    "2026-12-06 00:06"
   ],
   "GRU-GPS-3": [
-   4280,
-   "2026-12-02 19:10"
+   6027,
+   "2026-12-09 12:55"
   ],
   "GRU-WKJ-3": [
    40987,
@@ -3410,8 +3410,8 @@
    "2026-12-05 18:01"
   ],
   "GIG-BOB-2": [
-   15158,
-   "2026-12-02 19:10"
+   32402,
+   "2026-12-09 12:55"
   ],
   "GIG-CGK-2": [
    8741,
@@ -3442,8 +3442,8 @@
    "2026-12-07 18:13"
   ],
   "GIG-FTE-2": [
-   2607,
-   "2026-12-09 00:34"
+   2324,
+   "2026-12-09 12:55"
   ],
   "GIG-SEZ-2": [
    9654,
@@ -4027,6 +4027,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 94,
+ "rodadas": 95,
  "vigilia_resumo": "2026-12-09"
 }
