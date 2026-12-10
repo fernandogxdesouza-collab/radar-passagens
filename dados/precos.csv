@@ -53041,3 +53041,19 @@ coletado_em,origem,destino,ida,volta,preco,cia,paradas,fonte,faixa_baixa,faixa_a
 2026-12-09 18:22,GIG,SEZ,2027-01-09,2027-01-16,126921,"Emirates, Gol e LATAM",2,explorar,,,Ilha de Mahé,África,primeira,iv
 2026-12-09 18:22,GIG,NQZ,2026-12-10,2026-12-16,142507,Emirates e flydubai,1,explorar,,,Astana,Ásia,primeira,iv
 2026-12-09 18:22,GIG,KZN,2026-12-10,2026-12-16,119311,Emirates e flydubai,1,explorar,,,Cazã,Ásia,primeira,iv
+2026-12-10 00:55,CNF,BKK,2027-05-07,2027-05-17,10451,Gol + Emirates,2,google,7900,9200,,,economica,iv
+2026-12-10 00:55,GRU,EZE,2027-05-10,2027-05-15,2226,LATAM,1,google,1200,1850,,,economica,iv
+2026-12-10 00:55,GRU,SCL,2027-05-11,2027-05-21,1995,LATAM,0,google,1300,1750,,,economica,iv
+2026-12-10 00:55,GRU,MVD,2027-05-12,2027-05-15,2578,Aerolineas Argentinas,1,google,1800,2250,,,economica,iv
+2026-12-10 00:55,GRU,LIM,2027-05-13,2027-05-17,2714,LATAM,1,google,1900,2550,,,economica,iv
+2026-12-10 00:55,GRU,MEX,2027-04-21,2027-04-25,3477,COPA,1,google,2650,4550,,,economica,iv
+2026-12-10 00:55,GRU,CUN,2027-04-22,2027-04-27,2660,Avianca,1,google,2450,3750,,,economica,iv
+2026-12-10 00:55,GRU,PUJ,2027-04-23,2027-05-03,3008,LATAM,1,google,2400,3900,,,economica,iv
+2026-12-10 00:55,GRU,LIS,2027-04-24,2027-04-27,5166,Air France,1,google,4250,6800,,,economica,iv
+2026-12-10 00:55,GRU,OPO,2027-04-25,2027-04-29,4849,KLM + Air France,2,google,4600,7500,,,economica,iv
+2026-12-10 00:55,GRU,MAD,2027-04-26,2027-05-01,4158,Avianca,1,google,4350,6900,,,economica,iv
+2026-12-10 00:55,GRU,BCN,2027-04-27,2027-05-07,4508,Avianca,1,google,4400,7000,,,economica,iv
+2026-12-10 00:55,GRU,CDG,2027-04-28,2027-05-01,4051,Avianca,1,google,4900,7600,,,economica,iv
+2026-12-10 00:55,GRU,FCO,2027-04-29,2027-05-03,5004,Air Europa,1,google,4850,7600,,,economica,iv
+2026-12-10 00:55,GRU,LHR,2027-04-30,2027-05-05,5530,Avianca + British Airways,2,google,5100,7600,,,economica,iv
+2026-12-10 00:55,GRU,AMS,2027-05-01,2027-05-11,5505,Tap Air Portugal,1,google,5200,6600,,,economica,iv

@@ -1,5 +1,5 @@
 {
- "cursor": 426,
+ "cursor": 456,
  "ciclo": 4,
  "alertados": {
   "GRU-NQZ": [
@@ -48,7 +48,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-mauritius-e345/",
   "https://www.melhoresdestinos.com.br/gol-sorteio-passagens-milhas.html",
   "https://www.melhoresdestinos.com.br/promocao/black-friday-airalo-promocao-25-off-19nov26",
   "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-italia-19-11-26",
@@ -847,7 +846,8 @@
   "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-germany-to-malaysia-e559/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-chongqing-p457/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-paris-and-frankfurt-to-san-francisco-e513/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-berlin-e55-2/"
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-berlin-e55-2/",
+  "https://passageirodeprimeira.com/cathay-pacific-abrira-primeiro-lounge-proprio-terminal-6-jfk/"
  ],
  "promos": [
   {
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 96,
+ "rodadas": 97,
  "vigilia_resumo": "2026-12-09"
 }
