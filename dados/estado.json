@@ -1,5 +1,5 @@
 {
- "cursor": 546,
+ "cursor": 576,
  "ciclo": 4,
  "alertados": {
   "GIG-BOS": [
@@ -68,7 +68,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://www.melhoresdestinos.com.br/melhores-aeroportos-do-mundo-time.html",
   "https://www.melhoresdestinos.com.br/ruas-mais-descoladas-mundo-2026.html",
   "https://passageirodeprimeira.com/lufthansa-anuncia-nova-classe-executiva-para-rotas-de-curta-e-media-distancia/",
   "https://passageirodeprimeira.com/gol-apresenta-novo-menu-da-business-insignia-by-gol-em-voos-para-lisboa/",
@@ -867,7 +866,8 @@
   "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-puerto-vallarta/",
   "https://www.fly4free.com/flight-deals/europe/state-of-disaster-in-the-maldives-tourists-moved-to-land-as-cyclone-nears/",
   "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-porto-santo-e65-3/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-the-philippines-p380/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-the-philippines-p380/",
+  "https://passageirodeprimeira.com/inter-libera-pix-com-pontos-loop-e-da-pontos-no-agendamento-de-boletos/"
  ],
  "promos": [
   {
@@ -1746,8 +1746,8 @@
    "2026-12-08 12:21"
   ],
   "CNF-FLR-3": [
-   8752,
-   "2026-12-10 12:58"
+   7780,
+   "2026-12-11 00:54"
   ],
   "CNF-EDI-3": [
    6693,
@@ -1786,8 +1786,8 @@
    "2026-12-08 00:15"
   ],
   "CNF-SAN-3": [
-   7778,
-   "2026-12-06 12:00"
+   6678,
+   "2026-12-11 00:54"
   ],
   "CNF-SEA-3": [
    6290,
@@ -1850,24 +1850,24 @@
    "2026-12-10 18:34"
   ],
   "CNF-PER-3": [
-   26038,
-   "2026-12-10 18:34"
+   22146,
+   "2026-12-11 00:54"
   ],
   "CNF-KIX-3": [
    11260,
    "2026-12-09 12:55"
   ],
   "CNF-YQB-3": [
-   16595,
-   "2026-12-10 18:34"
+   10328,
+   "2026-12-11 00:54"
   ],
   "CNF-ZQN-3": [
    16387,
    "2026-12-06 00:06"
   ],
   "CNF-HNL-3": [
-   12159,
-   "2026-12-06 06:06"
+   8120,
+   "2026-12-11 00:54"
   ],
   "CNF-JNB-3": [
    4387,
@@ -1882,12 +1882,12 @@
    "2026-12-09 12:55"
   ],
   "CNF-ANC-3": [
-   13551,
-   "2026-12-10 07:18"
+   11890,
+   "2026-12-11 00:54"
   ],
   "CNF-CGK-3": [
-   21086,
-   "2026-12-10 12:58"
+   15888,
+   "2026-12-11 00:54"
   ],
   "CNF-IPC-3": [
    15108,
@@ -1906,8 +1906,8 @@
    "2026-12-10 18:34"
   ],
   "CNF-USH-3": [
-   8905,
-   "2026-12-10 18:34"
+   7438,
+   "2026-12-11 00:54"
   ],
   "CNF-SEZ-3": [
    12540,
@@ -1922,12 +1922,12 @@
    "2026-12-07 00:15"
   ],
   "CNF-NQZ-3": [
-   14650,
-   "2026-12-07 00:15"
+   13054,
+   "2026-12-11 00:54"
   ],
   "CNF-KZN-3": [
-   24873,
-   "2026-12-10 12:58"
+   21802,
+   "2026-12-11 00:54"
   ],
   "CNF-GPS-3": [
    7401,
@@ -1958,8 +1958,8 @@
    "2026-11-18 12:10"
   ],
   "GRU-CDG-1": [
-   5459,
-   "2026-12-02 01:31"
+   4072,
+   "2026-12-11 00:54"
   ],
   "GRU-BOS-1": [
    3747,
@@ -2626,8 +2626,8 @@
    "2026-12-05 11:57"
   ],
   "GRU-YUL-2": [
-   3716,
-   "2026-12-10 07:18"
+   3145,
+   "2026-12-11 00:54"
   ],
   "GRU-BOM-2": [
    6161,
@@ -2642,8 +2642,8 @@
    "2026-12-09 18:22"
   ],
   "GRU-PER-2": [
-   11313,
-   "2026-12-04 18:04"
+   11563,
+   "2026-12-11 00:54"
   ],
   "GRU-KIX-2": [
    7237,
@@ -2678,8 +2678,8 @@
    "2026-12-07 18:13"
   ],
   "GRU-YQB-2": [
-   3877,
-   "2026-12-04 18:04"
+   3961,
+   "2026-12-11 00:54"
   ],
   "GRU-ZQN-2": [
    10497,
@@ -3046,8 +3046,8 @@
    "2026-12-06 00:06"
   ],
   "GRU-FAI-3": [
-   11770,
-   "2026-12-06 06:06"
+   10558,
+   "2026-12-11 00:54"
   ],
   "GRU-DUD-3": [
    25223,
@@ -3582,8 +3582,8 @@
    "2026-12-07 00:15"
   ],
   "GIG-DCA-3": [
-   3997,
-   "2026-12-01 13:16"
+   4251,
+   "2026-12-11 00:54"
   ],
   "GIG-HKG-3": [
    7217,
@@ -3718,8 +3718,8 @@
    "2026-12-05 00:16"
   ],
   "GIG-YQB-3": [
-   14793,
-   "2026-12-10 07:18"
+   7878,
+   "2026-12-11 00:54"
   ],
   "GIG-ZQN-3": [
    14280,
@@ -3758,8 +3758,8 @@
    "2026-12-06 00:06"
   ],
   "GIG-FAI-3": [
-   11907,
-   "2026-12-10 07:18"
+   9802,
+   "2026-12-11 00:54"
   ],
   "GIG-DUD-3": [
    26071,
@@ -3774,8 +3774,8 @@
    "2026-12-08 12:21"
   ],
   "GIG-FTE-3": [
-   5845,
-   "2026-12-09 18:22"
+   4941,
+   "2026-12-11 00:54"
   ],
   "GIG-SEZ-3": [
    12370,
@@ -4034,8 +4034,8 @@
    "2026-12-10 18:34"
   ],
   "CNF-SHJ-2": [
-   7106,
-   "2026-12-10 18:34"
+   6382,
+   "2026-12-11 00:54"
   ],
   "GRU-SHJ-1": [
    6119,
@@ -4095,6 +4095,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 100,
+ "rodadas": 101,
  "vigilia_resumo": "2026-12-10"
 }
