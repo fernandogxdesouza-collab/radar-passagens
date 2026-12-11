@@ -1,5 +1,5 @@
 {
- "cursor": 48,
+ "cursor": 78,
  "ciclo": 5,
  "alertados": {
   "GIG-BOS": [
@@ -80,29 +80,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://passageirodeprimeira.com/copa-airlines-oferece-wi-fi-com-internet-starlink-em-21-aeronaves-e-preve-cobertura-total-em-2027/",
-  "https://passageirodeprimeira.com/american-airlines-vai-ampliar-e-reformar-tres-salas-vip-admirals-club-em-phoenix/",
-  "https://passageirodeprimeira.com/receba-ate-us-55-de-cashback-na-primeira-conversao-ao-abrir-sua-conta-nomad/",
-  "https://passageirodeprimeira.com/ultimo-dia-hilton-honors-oferece-120-de-bonus-na-compra-de-pontos/",
-  "https://passageirodeprimeira.com/planejando-a-proxima-viagem-veja-sugestoes-de-resgate-para-toquio-buenos-aires-e-muito-mais/",
-  "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-brussels-to-asia-e362/",
-  "https://www.fly4free.com/flight-deals/europe/direct-flights-from-the-uk-to-bangkok-p416/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-penang-e476/",
-  "https://www.fly4free.com/flight-deals/europe/holiday-in-baja-california-from-prague-vienna-e770/",
-  "https://www.fly4free.com/flight-deals/europe/a-czech-ryanair-smartwings-plans-more-scheduled-flights-under-pegasus-ownership/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-resort-in-the-tuscany-e58-5/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-kenya-e459-3/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-toronto-e357/",
-  "https://passageirodeprimeira.com/menor-taxa-de-conversao-e-cartao-fisico-gratis-compre-dolares-digitais-no-arq/",
-  "https://passageirodeprimeira.com/compre-panetone-ganhe-outro-de-graca-mastercard-surpreenda/",
-  "https://passageirodeprimeira.com/ultimo-dia-receba-ate-104-mil-pontos-ao-assinar-o-clube-livelo-especial-com-nosso-cupom-exclusivo/",
-  "https://passageirodeprimeira.com/5-sugestoes-de-trechos-para-destinos-de-praia-a-partir-de-4-200-pontos-azul-taxas/",
-  "https://www.fly4free.com/flight-deals/europe/oman-air-flights-from-europe-to-malaysia-e497/",
-  "https://www.fly4free.com/flight-deals/europe/holiday-in-tenerife-from-bucharest-e469/",
-  "https://www.fly4free.com/flight-deals/europe/kazakhstan-to-introduce-new-entry-authorisation-for-visa-free-travellers/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-venice-e75/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-seoul-e496/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-vietnam-e486/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-sri-lanka-e457/",
   "https://passageirodeprimeira.com/emirates-inaugura-lounge-temporario-primeira-classe-dubai/",
   "https://passageirodeprimeira.com/planejando-sua-proxima-viagem-aproveite-a-blackissima-para-acumular-pontos-esfera/",
@@ -879,9 +856,62 @@
   "https://www.fly4free.com/flight-deals/europe/cheap-flights-from-paris-to-reunion-e493/",
   "https://www.fly4free.com/flight-deals/europe/eurostars-hotel-in-valencia/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-istanbul-to-seoul-e137/",
-  "https://www.fly4free.com/flight-deals/europe/direct-flights-from-amsterdam-to-aruba-bonaire-curacao-e435/"
+  "https://www.fly4free.com/flight-deals/europe/direct-flights-from-amsterdam-to-aruba-bonaire-curacao-e435/",
+  "https://www.melhoresdestinos.com.br/promocao/desconto-voos-dezembro-gol-10-off-cupom",
+  "https://www.melhoresdestinos.com.br/comunidade-melhores-destinos-5-mil-inscritos.html",
+  "https://www.melhoresdestinos.com.br/promocao/cupom-rentcars-2027",
+  "https://www.melhoresdestinos.com.br/promocao/jeri-bom-demais-voos-diretos-jericoacoara-707",
+  "https://www.melhoresdestinos.com.br/big-land-foz-do-iguacu-ampliacao-2026.html",
+  "https://www.melhoresdestinos.com.br/promocao/12-12-passagens-aereas-293",
+  "https://www.melhoresdestinos.com.br/roda-gigante-cacau-park-montagem.html",
+  "https://www.melhoresdestinos.com.br/nova-atracao-ayrton-senna-gramado-inauguracao.html",
+  "https://www.melhoresdestinos.com.br/passaporte-policia-federal-conta-gov-br.html",
+  "https://www.melhoresdestinos.com.br/promocao/europa-com-a-latam-voos-diretos-11dez26",
+  "https://passageirodeprimeira.com/receba-ate-40-mil-milhas-adesao-cartao-latam-pass-itau/",
+  "https://passageirodeprimeira.com/itau-ganha-mais-uma-autorizacao-para-abrir-banco-nos-eua-e-espera-aval-final/",
+  "https://passageirodeprimeira.com/retrospectiva-2026-as-melhores-ofertas-de-hoteis-do-ano/",
+  "https://passageirodeprimeira.com/muito-bom-voe-para-nova-york-a-partir-de-63-mil-milhas-smiles-taxas/",
+  "https://passageirodeprimeira.com/peru-milhas-pontos/",
+  "https://passageirodeprimeira.com/mais-um-mercado-livre-oferece-cupom-de-ate-r-500-de-desconto-em-compras/",
+  "https://passageirodeprimeira.com/emita-passagens-nacionais-latam-a-partir-4-602-milhas-taxas/",
+  "https://passageirodeprimeira.com/conheca-os-estacionamentos-da-estapar-em-aeroportos-do-nordeste/",
+  "https://passageirodeprimeira.com/latam-pass-oferece-cupom-de-30-de-desconto-na-shopee/",
+  "https://www.fly4free.com/flight-deals/europe/5-star-hotel-in-warsaw-e81/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-punta-cana-e475/",
+  "https://www.fly4free.com/flight-deals/europe/3-in-1-trip-korea-turkey-australia/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-oslo-to-cape-town-e524/"
  ],
  "promos": [
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Voe em dezembro! Cupom exclusivo de 10% OFF em voos na Gol – inclusive para semana de Natal e Ano Novo",
+   "link": "https://www.melhoresdestinos.com.br/promocao/desconto-voos-dezembro-gol-10-off-cupom",
+   "visto_em": "2026-12-11"
+  },
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Jeri bom demais! Voos diretos para Jericoacoara a partir de R$ 707 ida e volta saindo de várias cidades",
+   "link": "https://www.melhoresdestinos.com.br/promocao/jeri-bom-demais-voos-diretos-jericoacoara-707",
+   "visto_em": "2026-12-11"
+  },
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Promo 12.12! Data dupla tem passagens nacionais a partir de R$ 293 ida e volta com Azul, Gol e Latam",
+   "link": "https://www.melhoresdestinos.com.br/promocao/12-12-passagens-aereas-293",
+   "visto_em": "2026-12-11"
+  },
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Europa com a Latam! Voos diretos para Lisboa, Madri, Roma e mais destinos a partir de R$ 3.797 ida e volta",
+   "link": "https://www.melhoresdestinos.com.br/promocao/europa-com-a-latam-voos-diretos-11dez26",
+   "visto_em": "2026-12-11"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Emita passagens nacionais na LATAM a partir de 4.602 milhas + taxas",
+   "link": "https://passageirodeprimeira.com/emita-passagens-nacionais-latam-a-partir-4-602-milhas-taxas/",
+   "visto_em": "2026-12-11"
+  },
   {
    "fonte": "Passageiro de Primeira",
    "titulo": "Azul Fidelidade oferece até 20% de desconto em passagens nacionais",
@@ -1091,36 +1121,6 @@
    "titulo": "ALL Accor lança promoção com 5.000 pontos bônus e sem estadia mínima",
    "link": "https://passageirodeprimeira.com/all-accor-lanca-promocao-com-5-000-pontos-bonus-e-sem-estadia-minima/",
    "visto_em": "2026-12-07"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Riyadh Air revela cabines do A321 com suítes de porta na Executiva",
-   "link": "https://passageirodeprimeira.com/riyadh-air-revela-cabines-do-a321-com-suites-de-porta-na-executiva/",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Bom preço! Voos para Dubai com a Qatar Airways a partir de R$ 4.708 ida e volta, com bagagem despachada",
-   "link": "https://www.melhoresdestinos.com.br/promocao/bom-preco-voos-dubai-4860-qatar",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Alta temporada! Copa Airlines adiciona voos em 6 das 8 cidades onde opera no Brasil – veja os detalhes",
-   "link": "https://www.melhoresdestinos.com.br/copa-voos-alta-temporada.html",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Ofertas nacionais! Passagens da Azul, Gol e Latam a partir de R$ 259 ida e volta para 61 destinos",
-   "link": "https://www.melhoresdestinos.com.br/promocao/ofertas-nacionais-passagens-azul-gol-latam-286",
-   "visto_em": "2026-12-05"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Muito bom! Voos Latam para Cabo Frio ou Macaé a partir de R$ 380 ida e volta, na melhor época para curtir Búzios e Arraial do Cabo",
-   "link": "https://www.melhoresdestinos.com.br/promocao/muito-bom-voos-cabo-frio-macae-419",
-   "visto_em": "2026-12-05"
   }
  ],
  "falhas_seguidas": 0,
@@ -4107,6 +4107,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 103,
+ "rodadas": 104,
  "vigilia_resumo": "2026-12-11"
 }

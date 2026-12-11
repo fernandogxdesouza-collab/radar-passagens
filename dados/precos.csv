@@ -58002,3 +58002,30 @@ coletado_em,origem,destino,ida,volta,preco,cia,paradas,fonte,faixa_baixa,faixa_a
 2026-12-11 12:50,CNF,SEZ,2026-12-17,2026-12-23,154612,Azul e Emirates,2,explorar,,,Ilha de Mahé,África,primeira,iv
 2026-12-11 12:50,CNF,NQZ,2026-12-17,2026-12-23,118234,"Azul, Emirates e flydubai",2,explorar,,,Astana,Ásia,primeira,iv
 2026-12-11 12:50,CNF,KZN,2026-12-17,2026-12-23,117194,"Azul, Emirates e flydubai",2,explorar,,,Cazã,Ásia,primeira,iv
+2026-12-11 18:25,GRU,MIA,2026-12-21,2026-12-25,4243,LATAM,1,google,3750,6200,,,economica,iv
+2026-12-11 18:25,GRU,MCO,2026-12-22,2026-12-27,5299,United,1,google,3800,5900,,,economica,iv
+2026-12-11 18:25,GRU,JFK,2026-12-23,2027-01-02,5551,Delta,1,google,4850,6800,,,economica,iv
+2026-12-11 18:25,GRU,LAX,2026-12-24,2026-12-27,7415,United,1,google,3850,7200,,,economica,iv
+2026-12-11 18:25,GRU,YYZ,2026-12-25,2026-12-29,4226,American,1,google,4300,6300,,,economica,iv
+2026-12-11 18:25,GRU,MEX,2026-12-26,2026-12-31,4314,Avianca,1,google,3400,4950,,,economica,iv
+2026-12-11 18:25,GRU,CUN,2026-12-27,2027-01-06,7180,Aeromexico,1,google,3400,6000,,,economica,iv
+2026-12-11 18:25,GRU,LIS,2026-12-29,2027-01-02,7069,LATAM + Air Europa,1,google,4950,6800,,,economica,iv
+2026-12-11 18:25,GRU,OPO,2026-12-30,2027-01-04,8509,LATAM + Tap Air Portugal,1,google,5300,7300,,,economica,iv
+2026-12-11 18:25,GRU,MAD,2026-12-31,2027-01-10,6087,Lufthansa + Lufthansa City Airlines,1,google,4800,6900,,,economica,iv
+2026-12-11 18:25,GRU,BCN,2027-01-01,2027-01-04,7766,ITA,1,google,5200,9100,,,economica,iv
+2026-12-11 18:25,GRU,CDG,2027-01-02,2027-01-06,9854,ITA,1,google,5200,9200,,,economica,iv
+2026-12-11 18:25,GRU,LHR,2027-01-04,2027-01-14,8904,KLM,1,google,5300,9300,,,economica,iv
+2026-12-11 18:25,GRU,AMS,2027-01-05,2027-01-08,9361,LATAM + British Airways,1,google,5100,9400,,,economica,iv
+2026-12-11 18:25,GRU,FRA,2027-01-06,2027-01-10,9788,KLM,1,google,5400,9700,,,economica,iv
+2026-12-11 18:25,GRU,NRT,2027-01-08,2027-01-18,11915,Qatar Airways,1,google,6300,11500,,,economica,iv
+2026-12-11 18:25,GRU,BKK,2027-01-09,2027-01-12,13146,Qatar Airways + Malaysia Airlines,2,google,7800,11000,,,economica,iv
+2026-12-11 18:25,GRU,JNB,2027-01-10,2027-01-14,9951,Ethiopian + South African,2,google,6200,11000,,,economica,iv
+2026-12-11 18:25,GRU,SYD,2027-01-11,2027-01-16,18526,LATAM + Qantas,2,google,12000,17500,,,economica,iv
+2026-12-11 18:25,GIG,EZE,2027-01-12,2027-01-22,2521,LATAM,2,google,1650,2550,,,economica,iv
+2026-12-11 18:25,GIG,SCL,2027-01-13,2027-01-16,2198,LATAM,1,google,1500,2350,,,economica,iv
+2026-12-11 18:25,GIG,MVD,2027-01-14,2027-01-18,2392,LATAM,1,google,1700,3250,,,economica,iv
+2026-12-11 18:25,GIG,LIM,2027-01-15,2027-01-20,2837,LATAM,1,google,2800,3800,,,economica,iv
+2026-12-11 18:25,GIG,BOG,2027-01-16,2027-01-26,3581,Gol + Avianca,1,google,2700,4150,,,economica,iv
+2026-12-11 18:25,GIG,CTG,2026-12-18,2026-12-21,3961,COPA,1,google,2700,5000,,,economica,iv
+2026-12-11 18:25,GIG,MIA,2026-12-19,2026-12-23,5864,LATAM,1,google,4950,6500,,,economica,iv
+2026-12-11 18:25,GIG,MCO,2026-12-20,2026-12-25,5013,American,2,google,3250,4900,,,economica,iv
