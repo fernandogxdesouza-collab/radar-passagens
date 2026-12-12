@@ -44,3 +44,4 @@ noite,dia_semana,hora_minimo,origem,destino,ida,volta,cia,referencia,minimo,qued
 2026-12-07,segunda,00,GRU,FLN,2027-02-05,2027-02-08,LATAM,700,594,0.151,594,sim,não
 2026-12-07,segunda,08,GRU,SSA,2027-02-05,2027-02-08,LATAM,2473,2109,0.147,2109,sim,não
 2026-12-07,segunda,08,GRU,FLN,2027-01-08,2027-01-11,LATAM,1150,983,0.145,983,sim,não
+2026-12-11,sexta,05,CNF,FLN,2027-02-05,2027-02-08,Gol,1038,838,0.193,838,sim,não
