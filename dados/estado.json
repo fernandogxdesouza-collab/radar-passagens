@@ -1,5 +1,5 @@
 {
- "cursor": 138,
+ "cursor": 168,
  "ciclo": 5,
  "alertados": {
   "GIG-BOS": [
@@ -81,20 +81,13 @@
   "GRU-NQZ": [
    8005,
    "2026-12-12"
+  ],
+  "GIG-SSA": [
+   690,
+   "2026-12-12"
   ]
  },
  "feeds_vistos": [
-  "https://passageirodeprimeira.com/singapore-airlines-oferece-30-de-desconto-em-trechos-selecionados-no-krisflyer-5/",
-  "https://passageirodeprimeira.com/onde-ficar-joao-pessoa-5-sugestoes-hoteis-ate-39-desconto/",
-  "https://www.fly4free.com/flight-deals/europe/trip-from-vienna-prague-to-thailand-e627/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-cambodia-e514/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-italy-belgium-to-south-korea-e455/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-e451/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-new-york-e290/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-sri-lanka-e26/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-berlin-to-new-york-e441/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-prague-or-berlin-to-abu-dhabi-and-sri-lanka-e463/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-malaysian-borneo-p486/",
   "https://www.fly4free.com/flight-deals/europe/direct-flights-from-stockholm-to-bangkok/",
   "https://www.melhoresdestinos.com.br/promocao/black-friday-rent-cars-2026-10-off",
   "https://www.melhoresdestinos.com.br/promocao/nomad-oferta-bf-23nov26",
@@ -883,9 +876,26 @@
   "https://passageirodeprimeira.com/descubra-encantos-canada-com-ate-40-off-hoteis-com/",
   "https://passageirodeprimeira.com/azul-viagens-oferece-cupom-10-off-pacotes-viagem/",
   "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-budapest-to-asia-e562/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-urumqi-istanbul-e325/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-urumqi-istanbul-e325/",
+  "https://passageirodeprimeira.com/comecou-o-12-12-novos-cupons-do-mercado-livre-com-ate-35-de-desconto-em-compras/",
+  "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-ate-80-000-pontos-bonus-ao-pedir-o-seu-cartao-azul-itau/",
+  "https://passageirodeprimeira.com/12-12-livelo-ganhe-ate-12-pontos-real-gasto-diversos-parceiros/",
+  "https://passageirodeprimeira.com/12-12-na-amazon-malas-de-viagem-com-ate-42-de-desconto-na-amazon/",
+  "https://passageirodeprimeira.com/5-voos-nacionais-a-partir-de-5-mil-milhas-smiles/",
+  "https://www.fly4free.com/flight-deals/europe/cheap-sheraton-hotel-in-london-e63/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-seoul-e566/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-china-p394/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-munich-e68/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-e451-2/",
+  "https://www.fly4free.com/flight-deals/europe/holiday-in-fuerteventura-from-vienna-e311/"
  ],
  "promos": [
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Último dia para ganhar até 80.000 pontos bônus ao pedir o seu cartão Azul Itaú",
+   "link": "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-ate-80-000-pontos-bonus-ao-pedir-o-seu-cartao-azul-itau/",
+   "visto_em": "2026-12-12"
+  },
   {
    "fonte": "Melhores Destinos",
    "titulo": "Voe em dezembro! Cupom exclusivo de 10% OFF em voos na Gol – inclusive para semana de Natal e Ano Novo",
@@ -1119,12 +1129,6 @@
    "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências de pontos do Inter Loop",
    "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-120-de-bonus-nas-transferencias-de-pontos-do-inter-loop-3/",
    "visto_em": "2026-12-07"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "ALL Accor lança promoção com 5.000 pontos bônus e sem estadia mínima",
-   "link": "https://passageirodeprimeira.com/all-accor-lanca-promocao-com-5-000-pontos-bonus-e-sem-estadia-minima/",
-   "visto_em": "2026-12-07"
   }
  ],
  "falhas_seguidas": 0,
@@ -1138,16 +1142,16 @@
    "2026-12-07 00:15"
   ],
   "CNF-LIS-1": [
-   4848,
-   "2026-12-06 18:03"
+   4739,
+   "2026-12-12 12:20"
   ],
   "CNF-BOS-1": [
    4280,
    "2026-12-11 12:50"
   ],
   "CNF-LAX-1": [
-   4967,
-   "2026-12-06 18:03"
+   5008,
+   "2026-12-12 12:20"
   ],
   "CNF-CDG-1": [
    5720,
@@ -1162,8 +1166,8 @@
    "2026-12-06 18:03"
   ],
   "CNF-SIN-1": [
-   9833,
-   "2026-12-06 18:03"
+   9754,
+   "2026-12-12 12:20"
   ],
   "CNF-FCO-1": [
    4893,
@@ -1182,8 +1186,8 @@
    "2026-12-08 12:21"
   ],
   "CNF-DXB-1": [
-   6518,
-   "2026-12-11 12:50"
+   5435,
+   "2026-12-12 12:20"
   ],
   "CNF-VCE-1": [
    6298,
@@ -1550,8 +1554,8 @@
    "2026-12-10 12:58"
   ],
   "CNF-BOB-1": [
-   33607,
-   "2026-12-07 00:15"
+   17021,
+   "2026-12-12 12:20"
   ],
   "CNF-CGK-1": [
    10820,
@@ -1918,8 +1922,8 @@
    "2026-12-10 12:58"
   ],
   "CNF-SSA-3": [
-   840,
-   "2026-12-11 12:50"
+   720,
+   "2026-12-12 12:20"
   ],
   "CNF-USH-3": [
    7438,
@@ -2154,8 +2158,8 @@
    "2026-12-08 18:05"
   ],
   "GRU-ZQN-1": [
-   10984,
-   "2026-12-06 12:00"
+   14032,
+   "2026-12-12 12:20"
   ],
   "GRU-HNL-1": [
    6497,
@@ -2398,8 +2402,8 @@
    "2026-12-08 18:05"
   ],
   "GIG-AMS-1": [
-   5093,
-   "2026-12-06 12:00"
+   5145,
+   "2026-12-12 12:20"
   ],
   "GIG-DXB-1": [
    5666,
@@ -2698,8 +2702,8 @@
    "2026-12-11 00:54"
   ],
   "GRU-ZQN-2": [
-   10938,
-   "2026-12-12 06:39"
+   8850,
+   "2026-12-12 12:20"
   ],
   "GRU-HNL-2": [
    6018,
@@ -2710,8 +2714,8 @@
    "2026-12-11 07:00"
   ],
   "GRU-LIM-2": [
-   2755,
-   "2026-12-09 12:55"
+   2295,
+   "2026-12-12 12:20"
   ],
   "GRU-ANC-2": [
    7805,
@@ -2918,8 +2922,8 @@
    "2026-12-12 00:44"
   ],
   "GRU-VIE-3": [
-   4916,
-   "2026-12-06 12:00"
+   5000,
+   "2026-12-12 12:20"
   ],
   "CNF-DMK-1": [
    10199,
@@ -2998,8 +3002,8 @@
    "2026-12-12 06:39"
   ],
   "GRU-BOM-3": [
-   7436,
-   "2026-12-12 06:39"
+   6393,
+   "2026-12-12 12:20"
   ],
   "GRU-GIG-3": [
    390,
@@ -3022,8 +3026,8 @@
    "2026-12-12 06:39"
   ],
   "GRU-ZQN-3": [
-   26366,
-   "2026-12-12 06:39"
+   23627,
+   "2026-12-12 12:20"
   ],
   "GRU-JNB-3": [
    3400,
@@ -3190,8 +3194,8 @@
    "2026-12-09 00:34"
   ],
   "GIG-MSY-1": [
-   6999,
-   "2026-12-06 12:00"
+   8429,
+   "2026-12-12 12:20"
   ],
   "GIG-MRU-1": [
    12041,
@@ -3334,24 +3338,24 @@
    "2026-12-08 12:21"
   ],
   "GIG-IST-2": [
-   5795,
-   "2026-12-06 12:00"
+   5853,
+   "2026-12-12 12:20"
   ],
   "GIG-VIE-2": [
    5401,
    "2026-12-08 12:21"
   ],
   "GIG-BUD-2": [
-   6989,
-   "2026-12-06 12:00"
+   7055,
+   "2026-12-12 12:20"
   ],
   "GIG-SAN-2": [
-   5072,
-   "2026-12-06 12:00"
+   5334,
+   "2026-12-12 12:20"
   ],
   "GIG-SEA-2": [
-   5260,
-   "2026-12-06 12:00"
+   5615,
+   "2026-12-12 12:20"
   ],
   "GIG-CPT-2": [
    4881,
@@ -3362,8 +3366,8 @@
    "2026-12-07 18:13"
   ],
   "GIG-JTR-2": [
-   6873,
-   "2026-12-06 12:00"
+   6695,
+   "2026-12-12 12:20"
   ],
   "GIG-MEL-2": [
    10317,
@@ -3374,12 +3378,12 @@
    "2026-12-08 12:21"
   ],
   "GIG-DUB-2": [
-   5169,
-   "2026-12-06 12:00"
+   5098,
+   "2026-12-12 12:20"
   ],
   "GIG-YVR-2": [
-   4858,
-   "2026-12-06 12:00"
+   4388,
+   "2026-12-12 12:20"
   ],
   "CNF-ITM-2": [
    12300,
@@ -3406,8 +3410,8 @@
    "2026-12-05 00:16"
   ],
   "GIG-FLL-1": [
-   4935,
-   "2026-12-06 12:00"
+   4975,
+   "2026-12-12 12:20"
   ],
   "GIG-EZE-1": [
    1709,
@@ -3430,8 +3434,8 @@
    "2026-12-10 18:34"
   ],
   "GIG-YUL-2": [
-   3813,
-   "2026-12-06 12:00"
+   3560,
+   "2026-12-12 12:20"
   ],
   "GIG-BOM-2": [
    6626,
@@ -3458,8 +3462,8 @@
    "2026-12-12 00:44"
   ],
   "GIG-HNL-2": [
-   5643,
-   "2026-12-06 12:00"
+   5693,
+   "2026-12-12 12:20"
   ],
   "GIG-JNB-2": [
    3608,
@@ -3494,8 +3498,8 @@
    "2026-12-11 07:00"
   ],
   "GIG-FAI-2": [
-   11804,
-   "2026-12-06 12:00"
+   12229,
+   "2026-12-12 12:20"
   ],
   "GIG-DUD-2": [
    28035,
@@ -3782,8 +3786,8 @@
    "2026-12-10 18:34"
   ],
   "GIG-SSA-3": [
-   675,
-   "2026-12-06 06:06"
+   690,
+   "2026-12-12 12:20"
   ],
   "GIG-USH-3": [
    2057,
@@ -3938,8 +3942,8 @@
    "2026-12-11 07:00"
   ],
   "GIG-GPS-1": [
-   4850,
-   "2026-11-28 00:07"
+   25633,
+   "2026-12-12 12:20"
   ],
   "GIG-IPC-3": [
    20000,
@@ -4115,6 +4119,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 106,
+ "rodadas": 107,
  "vigilia_resumo": "2026-12-12"
 }
