@@ -1,5 +1,5 @@
 {
- "cursor": 228,
+ "cursor": 258,
  "ciclo": 5,
  "alertados": {
   "GIG-CPT": [
@@ -56,9 +56,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://passageirodeprimeira.com/otimo-preco-voe-para-nova-york-a-partir-66-mil-milhas-smiles-taxas/",
-  "https://passageirodeprimeira.com/grupos-de-ofertas-whatsapp-pp/",
-  "https://passageirodeprimeira.com/status-marriott-bonvoy/",
   "https://passageirodeprimeira.com/azul-viagens-oferece-cupom-20-desconto-reservas-passagens-hoteis/",
   "https://passageirodeprimeira.com/reserve-sua-estadia-hoteis-com-usar-cupom-pp-10-off/",
   "https://passageirodeprimeira.com/classe-executiva-da-tap-para-roma-por-r-3-401-taxas-o-trecho-pela-livelo/",
@@ -855,7 +852,10 @@
   "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-penang-e497-2/",
   "https://www.fly4free.com/flight-deals/europe/etihad-airways-flights-from-manchester-to-hanoi-p564/",
   "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-phuket-e47/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-sri-lanka-e511/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-sri-lanka-e511/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-vietnam-e512/",
+  "https://www.fly4free.com/flight-deals/europe/direct-flights-from-paris-to-calgary-e342-3/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-cape-verde-e199-2/"
  ],
  "promos": [
   {
@@ -4087,6 +4087,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 109,
+ "rodadas": 110,
  "vigilia_resumo": "2026-12-12"
 }
