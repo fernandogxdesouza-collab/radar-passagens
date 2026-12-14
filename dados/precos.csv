@@ -63188,3 +63188,28 @@ coletado_em,origem,destino,ida,volta,preco,cia,paradas,fonte,faixa_baixa,faixa_a
 2026-12-13 18:15,CNF,SEA,2027-01-22,2027-02-07,6341,Gol + American,2,google,5000,10000,Seattle,América do Norte,economica,iv
 2026-12-13 18:15,CNF,MLA,2027-02-22,2027-03-07,5485,Gol + Air France + KM Malta Airlines,2,google,5500,6800,Malta,Europa,economica,iv
 2026-12-13 18:15,CNF,YVR,2027-02-08,2027-02-22,5336,Azul + Air Canada,2,google,4450,5500,Vancouver,América do Norte,economica,iv
+2026-12-14 00:54,CNF,YYZ,2027-03-30,2027-04-02,5019,Gol + United,2,google,3450,4800,,,economica,iv
+2026-12-14 00:54,CNF,MEX,2027-03-31,2027-04-04,5223,LATAM,1,google,3400,4250,,,economica,iv
+2026-12-14 00:54,CNF,CUN,2027-04-01,2027-04-06,3414,Gol + Avianca,2,google,3200,4750,,,economica,iv
+2026-12-14 00:54,CNF,PUJ,2027-04-02,2027-04-12,3621,LATAM,1,google,3650,5300,,,economica,iv
+2026-12-14 00:54,CNF,LIS,2027-04-03,2027-04-06,5720,LATAM,1,google,4750,7500,,,economica,iv
+2026-12-14 00:54,CNF,OPO,2027-04-04,2027-04-08,6269,Gol + Air France,2,google,5700,8600,,,economica,iv
+2026-12-14 00:54,CNF,BCN,2027-04-06,2027-04-16,5710,Gol + KLM,2,google,5400,8200,,,economica,iv
+2026-12-14 00:54,CNF,CDG,2027-04-07,2027-04-10,6027,Gol + ITA,2,google,6100,8900,,,economica,iv
+2026-12-14 00:54,CNF,FCO,2027-04-08,2027-04-12,5570,Azul + Air Europa,2,google,5700,8400,,,economica,iv
+2026-12-14 00:54,CNF,LHR,2027-04-09,2027-04-14,6391,Azul + Tap Air Portugal,2,google,6100,8800,,,economica,iv
+2026-12-14 00:54,CNF,AMS,2027-04-10,2027-04-20,6096,Gol + Air France + KLM,2,google,5800,8700,,,economica,iv
+2026-12-14 00:54,CNF,FRA,2027-04-11,2027-04-14,6329,Tap Air Portugal + Lufthansa,1,google,6100,9000,,,economica,iv
+2026-12-14 00:54,CNF,NRT,2027-04-13,2027-04-18,9148,Azul + United,2,google,7800,11000,,,economica,iv
+2026-12-14 00:54,CNF,BKK,2027-04-14,2027-04-24,10019,LATAM + Qatar Airways,2,google,8100,10500,,,economica,iv
+2026-12-14 00:54,CNF,SYD,2027-04-16,2027-04-20,12515,LATAM,2,google,9600,13000,,,economica,iv
+2026-12-14 00:54,GRU,EZE,2027-04-17,2027-04-22,2247,LATAM,1,google,1350,2150,,,economica,iv
+2026-12-14 00:54,GRU,SCL,2027-04-18,2027-04-28,1987,Aerolineas Argentinas,1,google,1400,1950,,,economica,iv
+2026-12-14 00:54,GRU,MVD,2027-04-19,2027-04-22,2607,Aerolineas Argentinas,1,google,1650,2550,,,economica,iv
+2026-12-14 00:54,GRU,LIM,2027-03-21,2027-03-25,2740,LATAM,1,google,1800,2350,,,economica,iv
+2026-12-14 00:54,GRU,BOG,2027-03-22,2027-03-27,3668,LATAM,0,google,2100,3100,,,economica,iv
+2026-12-14 00:54,GRU,CTG,2027-03-23,2027-04-02,2827,COPA,1,google,2050,2550,,,economica,iv
+2026-12-14 00:54,GRU,MIA,2027-03-24,2027-03-27,3555,Avianca,1,google,2350,3150,,,economica,iv
+2026-12-14 00:54,GRU,MCO,2027-03-25,2027-03-29,3826,Avianca,1,google,2250,3050,,,economica,iv
+2026-12-14 00:54,GRU,LAX,2027-03-27,2027-04-06,4507,LATAM + Delta,1,google,2700,3600,,,economica,iv
+2026-12-14 00:54,GRU,MEX,2027-03-29,2027-04-02,3639,Avianca,1,google,2350,3250,,,economica,iv
