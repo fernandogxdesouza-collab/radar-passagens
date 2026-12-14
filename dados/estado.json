@@ -1,5 +1,5 @@
 {
- "cursor": 378,
+ "cursor": 408,
  "ciclo": 5,
  "alertados": {
   "GIG-JFK": [
@@ -41,25 +41,17 @@
   "GRU-JTR": [
    5959,
    "2026-12-14"
+  ],
+  "CNF-BEL": [
+   916,
+   "2026-12-14"
+  ],
+  "GIG-YYZ": [
+   3253,
+   "2026-12-14"
   ]
  },
  "feeds_vistos": [
-  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-the-maldives-e562/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-guangzhou-p393/",
-  "https://passageirodeprimeira.com/salas-vip-bradesco-lounge-conheca-lounges-proprios-parceiros/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-barbados-e437/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-paris-to-bali-e553/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-new-york-los-angeles-e373/",
-  "https://www.melhoresdestinos.com.br/maior-parque-aquatico-minas-gerais-inauguracao-data.html",
-  "https://passageirodeprimeira.com/black-do-pp-esfera-oferece-ate-55-de-desconto-na-compra-de-pontos/",
-  "https://passageirodeprimeira.com/e-black-50-off-o-maior-desconto-da-historia-dos-alertas-do-pp/",
-  "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-120-bonus-transferencias-pontos-inter-loop/",
-  "https://passageirodeprimeira.com/barato-voe-de-recife-para-madri-a-partir-16-mil-avios-iberia-club-taxas/",
-  "https://passageirodeprimeira.com/muito-bom-ganhe-ate-100-000-milhas-bonus-ao-pedir-o-cartao-latam-pass-itau-mastercard-black-ou-platinum/",
-  "https://passageirodeprimeira.com/prepare-se-para-a-black-friday-receba-de-graca-as-melhores-ofertas-e-oportunidades-no-seu-whatsapp/",
-  "https://passageirodeprimeira.com/all-signature-libera-experiencias-especiais-para-assinantes-absolute-na-black-friday/",
-  "https://passageirodeprimeira.com/gol-vai-sortear-viagens-nacionais-internacionais-e-300-mil-milhas-smiles/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-baltics-to-seoul-e531/",
   "https://www.fly4free.com/flight-deals/europe/central-4-star-hotel-london/",
   "https://www.fly4free.com/news/european-alternatives-to-vice-city-7-destinations-with-a-gta-6-atmosphere/",
   "https://www.fly4free.com/flight-deals/europe/3-in-1-trip-bucharest-istanbul-bali-e656/",
@@ -843,9 +835,43 @@
   "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-zanzibar-e477-2/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-oman-sri-lanka-e548/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-thailand-e508/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-the-philippines-p417/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-the-philippines-p417/",
+  "https://passageirodeprimeira.com/bradesco-oferece-ate-8-pontos-por-dolar-no-exterior-e-devolve-iof-no-parcelamento/",
+  "https://passageirodeprimeira.com/receba-ate-17-milhas-real-gasto-diferentes-parceiros-shopping-smiles/",
+  "https://passageirodeprimeira.com/site-todo-mercado-livre-oferece-cupom-de-r-40-de-desconto-em-compras/",
+  "https://passageirodeprimeira.com/receba-ate-90-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2520/",
+  "https://passageirodeprimeira.com/porto-bank-oferece-ate-15-de-desconto-e-cortesias-em-restaurantes/",
+  "https://passageirodeprimeira.com/ate-15h-livelo-oferece-55-de-desconto-na-compra-de-pontos-10-de-bonus-milheiro-a-partir-de-r-2803/",
+  "https://passageirodeprimeira.com/azul-fidelidade-e-picpay-anunciam-parceria-com-ate-100-de-bonus-na-transferencia-de-cashback-em-pontos/",
+  "https://passageirodeprimeira.com/aadvantage-oferece-ate-3-100-milhas-gratis/",
+  "https://passageirodeprimeira.com/ultimo-dia-nomad-oferece-bonus-de-ate-45-mil-milhas-smiles-para-novos-clientes/",
+  "https://passageirodeprimeira.com/all-accor-e-qantas-anunciam-fim-do-acumulo-simultaneo-de-pontos/",
+  "https://www.fly4free.com/flight-deals/europe/5-star-hotel-in-nha-trang-e27-2/",
+  "https://www.fly4free.com/flight-deals/europe/it-planned-100-planes-now-it-wants-36-how-airbaltic-ended-up-fighting-for-survival/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-the-philippines-e493/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-milan-to-cape-verde-e145/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-salzburg-e62/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-taiwan-e419/"
  ],
  "promos": [
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Até 15h! Livelo oferece 55% de desconto na compra de pontos + 10% de bônus – milheiro a partir de R$ 28,06",
+   "link": "https://passageirodeprimeira.com/ate-15h-livelo-oferece-55-de-desconto-na-compra-de-pontos-10-de-bonus-milheiro-a-partir-de-r-2803/",
+   "visto_em": "2026-12-14"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Azul Fidelidade e PicPay anunciam parceria com até 100% de bônus na transferência de cashback em pontos",
+   "link": "https://passageirodeprimeira.com/azul-fidelidade-e-picpay-anunciam-parceria-com-ate-100-de-bonus-na-transferencia-de-cashback-em-pontos/",
+   "visto_em": "2026-12-14"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Último dia! Nomad oferece bônus de até 45 mil milhas Smiles para novos clientes",
+   "link": "https://passageirodeprimeira.com/ultimo-dia-nomad-oferece-bonus-de-ate-45-mil-milhas-smiles-para-novos-clientes/",
+   "visto_em": "2026-12-14"
+  },
   {
    "fonte": "Melhores Destinos",
    "titulo": "20 excelentes promoções de passagens, pacotes, hotéis, ingressos e muito mais para você aproveitar hoje!",
@@ -1067,24 +1093,6 @@
    "titulo": "Smiles oferece até 80% de bônus nas transferências de pontos dos bancos + 77,5% de desconto na compra de milhas",
    "link": "https://passageirodeprimeira.com/smiles-oferece-ate-80-de-bonus-nas-transferencias-de-pontos-dos-bancos-775-de-desconto-na-compra-de-milhas/",
    "visto_em": "2026-12-09"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "De malas prontas? LATAM tem passagens nacionais a partir de 4.152 milhas + taxas",
-   "link": "https://passageirodeprimeira.com/de-malas-prontas-latam-passagens-nacionais-a-partir-4-152-milhas-taxas/",
-   "visto_em": "2026-12-08"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Azul oferece até 120% de bônus nas transferências da Premmia – CPM a partir de R$ 15,32",
-   "link": "https://passageirodeprimeira.com/azul-oferece-ate-120-bonus-transferencias-premmia-cpm-a-partir-r-1532/",
-   "visto_em": "2026-12-08"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Vincule sua conta ALL Accor ao Privilege Club e ganhe 1.000 pontos Reward bônus",
-   "link": "https://passageirodeprimeira.com/vincule-conta-all-accor-privilege-club-ganhe-1-000-pontos-reward-bonus/",
-   "visto_em": "2026-12-08"
   }
  ],
  "falhas_seguidas": 0,
@@ -1322,24 +1330,24 @@
    "2026-12-11 07:00"
   ],
   "CNF-BCN-2": [
-   5161,
-   "2026-12-08 18:05"
+   4845,
+   "2026-12-14 13:02"
   ],
   "CNF-SFO-2": [
    4882,
    "2026-12-12 18:23"
   ],
   "CNF-AMS-2": [
-   5370,
-   "2026-12-08 18:05"
+   5304,
+   "2026-12-14 13:02"
   ],
   "CNF-DXB-2": [
    5332,
    "2026-12-12 18:23"
   ],
   "CNF-VCE-2": [
-   5731,
-   "2026-12-08 18:05"
+   5960,
+   "2026-12-14 13:02"
   ],
   "CNF-ORD-2": [
    4285,
@@ -1358,8 +1366,8 @@
    "2026-12-05 18:01"
   ],
   "CNF-BKK-2": [
-   8491,
-   "2026-12-08 18:05"
+   9972,
+   "2026-12-14 13:02"
   ],
   "CNF-BER-2": [
    6012,
@@ -1394,16 +1402,16 @@
    "2026-12-10 07:18"
   ],
   "CNF-ATH-2": [
-   5843,
-   "2026-12-08 18:05"
+   5910,
+   "2026-12-14 13:02"
   ],
   "CNF-SAW-2": [
    7766,
    "2026-12-12 06:39"
   ],
   "CNF-VIE-2": [
-   5973,
-   "2026-12-08 18:05"
+   6023,
+   "2026-12-14 13:02"
   ],
   "CNF-BUD-2": [
    7484,
@@ -1438,8 +1446,8 @@
    "2026-12-13 18:15"
   ],
   "CNF-YYZ-2": [
-   5719,
-   "2026-12-13 18:15"
+   4972,
+   "2026-12-14 13:02"
   ],
   "CNF-YVR-2": [
    5336,
@@ -1478,8 +1486,8 @@
    "2026-12-13 00:58"
   ],
   "CNF-KIX-2": [
-   12112,
-   "2026-12-08 18:05"
+   12354,
+   "2026-12-14 13:02"
   ],
   "CNF-YQB-2": [
    14424,
@@ -1738,8 +1746,8 @@
    "2026-12-14 07:30"
   ],
   "CNF-PRG-3": [
-   9453,
-   "2026-12-13 12:25"
+   7552,
+   "2026-12-14 13:02"
   ],
   "CNF-MAD-3": [
    4632,
@@ -1758,8 +1766,8 @@
    "2026-12-11 12:50"
   ],
   "CNF-BUD-3": [
-   9240,
-   "2026-12-13 18:15"
+   7367,
+   "2026-12-14 13:02"
   ],
   "CNF-SAN-3": [
    6678,
@@ -2310,8 +2318,8 @@
    "2026-11-17 12:05"
   ],
   "GIG-PRG-2": [
-   6725,
-   "2026-12-08 12:21"
+   6844,
+   "2026-12-14 13:02"
   ],
   "GIG-MAD-2": [
    4510,
@@ -2638,8 +2646,8 @@
    "2026-11-19 12:12"
   ],
   "CNF-DUD-2": [
-   71184,
-   "2026-12-13 12:25"
+   35865,
+   "2026-12-14 13:02"
   ],
   "CNF-SDU-3": [
    577,
@@ -2670,8 +2678,8 @@
    "2026-12-11 07:00"
   ],
   "GRU-LIM-2": [
-   2295,
-   "2026-12-12 12:20"
+   1936,
+   "2026-12-14 13:02"
   ],
   "GRU-ANC-2": [
    7805,
@@ -2998,8 +3006,8 @@
    "2026-12-12 06:39"
   ],
   "GRU-LIM-3": [
-   2292,
-   "2026-12-11 12:50"
+   1936,
+   "2026-12-14 13:02"
   ],
   "GRU-ANC-3": [
    7814,
@@ -3254,8 +3262,8 @@
    "2026-12-12 06:39"
   ],
   "GIG-UBN-1": [
-   46674,
-   "2026-12-14 07:30"
+   29201,
+   "2026-12-14 13:02"
   ],
   "GIG-HRB-1": [
    23727,
@@ -3290,16 +3298,16 @@
    "2026-12-12 06:39"
   ],
   "GIG-ATH-2": [
-   6136,
-   "2026-12-08 12:21"
+   6209,
+   "2026-12-14 13:02"
   ],
   "GIG-IST-2": [
    5853,
    "2026-12-12 12:20"
   ],
   "GIG-VIE-2": [
-   5401,
-   "2026-12-08 12:21"
+   5465,
+   "2026-12-14 13:02"
   ],
   "GIG-BUD-2": [
    7055,
@@ -3330,8 +3338,8 @@
    "2026-12-10 18:34"
   ],
   "GIG-YYZ-2": [
-   3218,
-   "2026-12-08 12:21"
+   3253,
+   "2026-12-14 13:02"
   ],
   "GIG-DUB-2": [
    5098,
@@ -3546,8 +3554,8 @@
    "2026-12-14 07:30"
   ],
   "GIG-KIX-2": [
-   9974,
-   "2026-12-10 18:34"
+   7828,
+   "2026-12-14 13:02"
   ],
   "GIG-VCE-3": [
    5721,
@@ -3610,8 +3618,8 @@
    "2026-12-10 12:58"
   ],
   "GIG-ATH-3": [
-   6136,
-   "2026-12-08 12:21"
+   6209,
+   "2026-12-14 13:02"
   ],
   "GIG-IST-3": [
    5853,
@@ -3714,8 +3722,8 @@
    "2026-12-10 07:18"
   ],
   "GIG-LIM-3": [
-   2842,
-   "2026-12-12 00:44"
+   2448,
+   "2026-12-14 13:02"
   ],
   "GIG-KIX-3": [
    9776,
@@ -3746,8 +3754,8 @@
    "2026-12-12 12:20"
   ],
   "GIG-USH-3": [
-   2057,
-   "2026-12-08 12:21"
+   2185,
+   "2026-12-14 13:02"
   ],
   "GIG-FTE-3": [
    4941,
@@ -3766,8 +3774,8 @@
    "2026-12-09 18:22"
   ],
   "GIG-NQZ-3": [
-   8159,
-   "2026-12-08 12:21"
+   7984,
+   "2026-12-14 13:02"
   ],
   "GIG-FEN-3": [
    2134,
@@ -4075,6 +4083,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 114,
+ "rodadas": 115,
  "vigilia_resumo": "2026-12-14"
 }
