@@ -1,5 +1,5 @@
 {
- "cursor": 498,
+ "cursor": 528,
  "ciclo": 5,
  "alertados": {
   "GRU-NQZ": [
@@ -53,26 +53,17 @@
   "CNF-CPT": [
    5188,
    "2026-12-15"
+  ],
+  "GRU-LGW": [
+   3658,
+   "2026-12-15"
+  ],
+  "CNF-DMK": [
+   10594,
+   "2026-12-15"
   ]
  },
  "feeds_vistos": [
-  "https://www.fly4free.com/flight-deals/europe/holiday-in-bali-from-budapest-2/",
-  "https://passageirodeprimeira.com/latam-tem-passagens-para-destinos-de-carnaval-a-partir-de-r-117-ou-4-mil-milhas-taxas/",
-  "https://passageirodeprimeira.com/shopping-latam-pass-oferece-ate-12-milhas-real-gasto-magalu/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-bali-p583/",
-  "https://www.fly4free.com/flight-deals/europe/3-in-1-trip-from-prague-to-istanbul-and-malaysia-e493/",
-  "https://www.fly4free.com/flight-deals/europe/etihad-airways-flights-from-bucharest-to-bali-indonesia-e585/",
-  "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-25-pontos-real-insider-netshoes/",
-  "https://passageirodeprimeira.com/receba-ate-390-000-pontos-ao-assinar-o-clube-livelo-premium-cpm-a-partir-de-r-2404/",
-  "https://passageirodeprimeira.com/latam-pass-oferece-25-de-bonus-nas-transferencias-de-pontos-dos-cartoes-de-credito-4/",
-  "https://passageirodeprimeira.com/so-hoje-ganhe-22-off-utilizando-cupom-pp-reservas-hoteis-carros-pacotes-azul-viagens/",
-  "https://passageirodeprimeira.com/porto-e-estapar-inauguram-novo-espaco-de-valet-no-aeroporto-de-congonhas-com-descontos-e-beneficios-exclusivos/",
-  "https://passageirodeprimeira.com/assine-o-all-signature-com-ate-r-2-462-de-desconto-e-gere-euros-a-partir-de-r-383-para-gastar-em-hoteis-accor-no-mundo/",
-  "https://passageirodeprimeira.com/aeromexico-anuncia-renovacao-frota-787-dreamliner-novos-assentos-premium/",
-  "https://passageirodeprimeira.com/black-friday-all-accor-oferece-ate-25-de-bonus-nas-transferencias-de-milhas-do-latam-pass/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-resort-in-the-tuscany-e61-3/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-trinidad-and-tobago-e376/",
-  "https://www.fly4free.com/flight-deals/europe/%e2%9a%a1%e2%9a%a1booked-with-norse-atlantic-the-airline-says-its-financial-situation-is-critical/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-poznan-to-bangkok-e495/",
   "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-lombok-indonesia-e37-2/",
   "https://www.fly4free.com/flight-deals/europe/tap-flights-from-europe-to-usa-e355/",
@@ -855,9 +846,44 @@
   "https://passageirodeprimeira.com/5-sugestoes-de-voos-para-emitir-a-passagem-cortesia-da-azul/",
   "https://www.fly4free.com/flight-deals/europe/klm-flights-from-riga-and-vilnius-to-singapore-e536/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-sri-lanka-e535/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-the-philippines-e559/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-the-philippines-e559/",
+  "https://passageirodeprimeira.com/lego-com-ate-53-de-desconto-na-amazon/",
+  "https://passageirodeprimeira.com/safari-e-aguas-cristalinas-voe-para-a-tanzania-a-partir-de-119-mil-milhas-smiles-taxas/",
+  "https://passageirodeprimeira.com/mercado-livre-oferece-cupom-de-ate-20-de-desconto-em-compras-4/",
+  "https://passageirodeprimeira.com/peca-seu-cartao-azul-itau-e-tenha-anuidade-gratis-com-meta-de-gastos-reduzida-e-ate-40-000-pontos-na-adesao/",
+  "https://passageirodeprimeira.com/muito-barato-voe-para-casablanca-por-17-mil-avios-finnair-plus/",
+  "https://passageirodeprimeira.com/azul-viagens-oferece-10-desconto-resgate-ingressos-universal-orlando-resort/",
+  "https://passageirodeprimeira.com/latam-tem-instabilidade-nos-sistemas-e-registra-cancelamentos-de-voos-em-congonhas/",
+  "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-na-transferencia-de-pontos-do-porto-bank/",
+  "https://passageirodeprimeira.com/alertas-de-viagem-no-natal-3-meses-gratis/",
+  "https://passageirodeprimeira.com/livelo-oferece-20-de-desconto-em-passagens-para-recife-e-fortaleza/",
+  "https://passageirodeprimeira.com/azul-recebe-segundo-airbus-a330neo-de-fabrica-e-amplia-frota-propria/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-qubus-hotel-in-krakow/",
+  "https://www.fly4free.com/flight-deals/europe/cheap-costa-cruise-italy/",
+  "https://www.fly4free.com/flight-deals/europe/wizz-air-expands-flights-to-georgia/",
+  "https://www.fly4free.com/flight-deals/europe/trip-from-lisbon-to-cape-verde-and-recife-e567/",
+  "https://www.fly4free.com/flight-deals/europe/austrian-airlines-will-launch-non-stop-flights-to-perth-australia/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-asia-e496-2/"
  ],
  "promos": [
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de pontos do Porto Bank",
+   "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-na-transferencia-de-pontos-do-porto-bank/",
+   "visto_em": "2026-12-15"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Livelo oferece 20% de desconto em passagens para Recife e Fortaleza",
+   "link": "https://passageirodeprimeira.com/livelo-oferece-20-de-desconto-em-passagens-para-recife-e-fortaleza/",
+   "visto_em": "2026-12-15"
+  },
+  {
+   "fonte": "Fly4free",
+   "titulo": "🌴🌎 Cape Verde + Brazil in one trip! Two tropical destinations from Lisbon for €567",
+   "link": "https://www.fly4free.com/flight-deals/europe/trip-from-lisbon-to-cape-verde-and-recife-e567/",
+   "visto_em": "2026-12-15"
+  },
   {
    "fonte": "Passageiro de Primeira",
    "titulo": "Resgate passagens para Madri e Londres com até 20% OFF na Livelo + 20% de pointsback na CVC",
@@ -1079,24 +1105,6 @@
    "titulo": "Flórida! Passagens para Miami a partir de R$ 1.901 com datas na primavera e verão",
    "link": "https://www.melhoresdestinos.com.br/promocao/florida-passagens-baratas-miami-09dez26",
    "visto_em": "2026-12-09"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Turquia muito bom! Voos da Air France para Istambul a partir de R$ 3.655 ida e volta saindo de Salvador",
-   "link": "https://www.melhoresdestinos.com.br/promocao/turquia-muito-bom-voos-air-france-istambul-3-655",
-   "visto_em": "2026-12-09"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Confirmado! Latam terá voos diretos de Brasília para Jericoacoara – passagens já estão à venda a partir de R$ 1.684",
-   "link": "https://www.melhoresdestinos.com.br/voos-brasilia-jericoacoara-latam.html",
-   "visto_em": "2026-12-09"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Verão na Disney! Azul retoma voos diretos entre Recife e Orlando, mas apenas na alta temporada",
-   "link": "https://www.melhoresdestinos.com.br/voos-recife-orlando-azul.html",
-   "visto_em": "2026-12-09"
   }
  ],
  "falhas_seguidas": 0,
@@ -1290,8 +1298,8 @@
    "2026-12-14 18:23"
   ],
   "CNF-YQB-1": [
-   7817,
-   "2026-12-09 18:22"
+   7021,
+   "2026-12-15 12:51"
   ],
   "CNF-ZQN-1": [
    24003,
@@ -1630,8 +1638,8 @@
    "2026-12-10 07:18"
   ],
   "CNF-HRB-2": [
-   65057,
-   "2026-12-13 12:25"
+   57817,
+   "2026-12-15 12:51"
   ],
   "CNF-NQZ-2": [
    18326,
@@ -1906,8 +1914,8 @@
    "2026-12-10 07:18"
   ],
   "CNF-HRB-3": [
-   65735,
-   "2026-12-13 12:25"
+   57828,
+   "2026-12-15 12:51"
   ],
   "CNF-NQZ-3": [
    13054,
@@ -1958,8 +1966,8 @@
    "2026-12-11 12:50"
   ],
   "GRU-LGW-1": [
-   3537,
-   "2026-12-09 12:55"
+   3658,
+   "2026-12-15 12:51"
   ],
   "GRU-MAD-1": [
    4021,
@@ -1970,8 +1978,8 @@
    "2026-12-10 18:34"
   ],
   "GRU-FCO-1": [
-   4372,
-   "2026-12-09 12:55"
+   4503,
+   "2026-12-15 12:51"
   ],
   "GRU-SIN-1": [
    8526,
@@ -2075,7 +2083,7 @@
   ],
   "GRU-MLA-1": [
    5148,
-   "2026-12-09 12:55"
+   "2026-12-15 12:51"
   ],
   "GRU-JTR-1": [
    7385,
@@ -2090,8 +2098,8 @@
    "2026-12-12 06:39"
   ],
   "GRU-YYZ-1": [
-   3246,
-   "2026-12-09 12:55"
+   3283,
+   "2026-12-15 12:51"
   ],
   "GRU-YVR-1": [
    3417,
@@ -2150,8 +2158,8 @@
    "2026-12-14 18:23"
   ],
   "GRU-BOB-1": [
-   14497,
-   "2026-12-09 12:55"
+   34070,
+   "2026-12-15 12:51"
   ],
   "CNF-MSY-1": [
    5715,
@@ -2434,8 +2442,8 @@
    "2026-12-03 01:36"
   ],
   "GRU-EZE-2": [
-   1665,
-   "2026-12-09 12:55"
+   2067,
+   "2026-12-15 12:51"
   ],
   "GRU-LIS-2": [
    4151,
@@ -2486,8 +2494,8 @@
    "2026-12-15 07:12"
   ],
   "GRU-SIN-2": [
-   8092,
-   "2026-12-09 12:55"
+   7863,
+   "2026-12-15 12:51"
   ],
   "GRU-BCN-2": [
    4034,
@@ -2510,8 +2518,8 @@
    "2026-12-14 07:30"
   ],
   "GRU-IAD-2": [
-   3980,
-   "2026-12-09 12:55"
+   3977,
+   "2026-12-15 12:51"
   ],
   "GRU-HKG-2": [
    7221,
@@ -2554,8 +2562,8 @@
    "2026-12-10 07:18"
   ],
   "GRU-PRG-2": [
-   5197,
-   "2026-12-09 12:55"
+   5076,
+   "2026-12-15 12:51"
   ],
   "GRU-ATH-2": [
    5290,
@@ -2750,8 +2758,8 @@
    "2026-12-12 00:44"
   ],
   "CNF-DMK-2": [
-   10670,
-   "2026-11-19 18:03"
+   10594,
+   "2026-12-15 12:51"
   ],
   "CNF-ORY-3": [
    5349,
@@ -2798,8 +2806,8 @@
    "2026-12-11 07:00"
   ],
   "GRU-LGW-3": [
-   3537,
-   "2026-12-09 12:55"
+   3658,
+   "2026-12-15 12:51"
   ],
   "GRU-FCO-3": [
    4486,
@@ -3026,8 +3034,8 @@
    "2026-12-12 06:39"
   ],
   "GRU-PPT-3": [
-   16641,
-   "2026-12-15 07:12"
+   12165,
+   "2026-12-15 12:51"
   ],
   "GRU-IPC-3": [
    11910,
@@ -3254,8 +3262,8 @@
    "2026-12-11 07:00"
   ],
   "GIG-USH-1": [
-   2426,
-   "2026-12-13 18:15"
+   2149,
+   "2026-12-15 12:51"
   ],
   "GIG-FTE-1": [
    2254,
@@ -3730,8 +3738,8 @@
    "2026-12-14 13:02"
   ],
   "GIG-KIX-3": [
-   9776,
-   "2026-12-11 07:00"
+   7862,
+   "2026-12-15 12:51"
   ],
   "GIG-ANC-3": [
    8666,
@@ -3798,8 +3806,8 @@
    "2026-12-13 12:25"
   ],
   "GRU-SDU-1": [
-   513,
-   "2026-12-03 19:03"
+   511,
+   "2026-12-15 12:51"
   ],
   "GRU-SCL-2": [
    1648,
@@ -3918,12 +3926,12 @@
    "2026-12-12 00:44"
   ],
   "GRU-JFK-2": [
-   3645,
-   "2026-11-28 18:00"
+   3980,
+   "2026-12-15 12:51"
   ],
   "GRU-JFK-3": [
-   3844,
-   "2026-12-06 12:00"
+   3980,
+   "2026-12-15 12:51"
   ],
   "GIG-LHR-3": [
    4341,
@@ -3986,8 +3994,8 @@
    "2026-12-01 13:16"
   ],
   "GIG-LGA-3": [
-   3173,
-   "2026-12-01 13:16"
+   2839,
+   "2026-12-15 12:51"
   ],
   "GRU-GMP-2": [
    5835,
@@ -4084,9 +4092,13 @@
   "CNF-YTZ-3": [
    6361,
    "2026-12-12 06:39"
+  ],
+  "GIG-MIA-3": [
+   4604,
+   "2026-12-15 12:51"
   ]
  },
  "promos_fila": [],
- "rodadas": 118,
+ "rodadas": 119,
  "vigilia_resumo": "2026-12-15"
 }
