@@ -1,5 +1,5 @@
 {
- "cursor": 528,
+ "cursor": 558,
  "ciclo": 5,
  "alertados": {
   "GRU-NQZ": [
@@ -64,21 +64,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://www.fly4free.com/flight-deals/europe/flights-from-poznan-to-bangkok-e495/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-lombok-indonesia-e37-2/",
-  "https://www.fly4free.com/flight-deals/europe/tap-flights-from-europe-to-usa-e355/",
-  "https://www.fly4free.com/flight-deals/europe/black-friday-on-cruises/",
-  "https://passageirodeprimeira.com/como-aproveitar-pontos-esfera-durante-blackissima/",
-  "https://passageirodeprimeira.com/voe-para-buenos-aires-a-partir-18-500-pontos-azul-taxas/",
-  "https://passageirodeprimeira.com/smiles-tem-voos-nacionais-a-partir-de-6-mil-milhas-2/",
-  "https://passageirodeprimeira.com/ultimo-dia-ganhe-5-000-pontos-ao-abrir-a-conta-global-revolut/",
-  "https://passageirodeprimeira.com/falta-pouco-nao-perca-a-ultima-semana-de-ofertas-da-pink-friday-da-livelo/",
-  "https://passageirodeprimeira.com/meu-resgate-favorito-mala-de-bordo-vale-outback-soundbar-e-mais-a-partir-de-11-mil-pontos-azul/",
-  "https://passageirodeprimeira.com/ganhe-ate-10-000-pontos-livelo-adquirindo-dolares-digitais-no-arq/",
-  "https://passageirodeprimeira.com/ate-23h59-multipliquepontos-ate-25x-turbo-livelo-milheiro-a-partir-r-29/",
-  "https://passageirodeprimeira.com/otimo-preco-viaje-para-curacao-a-partir-61-mil-pontos-azul-taxas/",
-  "https://passageirodeprimeira.com/latam-pass-oferece-60-de-bonus-na-transferencia-de-pontos-do-premmia-cpm-a-partir-de-r-2406/",
-  "https://passageirodeprimeira.com/5-sugestoes-de-resorts-para-aproveitar-o-cupom-de-22-off-na-azul-viagens/",
   "https://passageirodeprimeira.com/livelo-oferece-ate-30-off-em-passagens-para-o-japao-30-de-pointsback/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-malaysia-p385/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-amsterdam-to-nova-scotia-e423/",
@@ -863,9 +848,36 @@
   "https://www.fly4free.com/flight-deals/europe/wizz-air-expands-flights-to-georgia/",
   "https://www.fly4free.com/flight-deals/europe/trip-from-lisbon-to-cape-verde-and-recife-e567/",
   "https://www.fly4free.com/flight-deals/europe/austrian-airlines-will-launch-non-stop-flights-to-perth-australia/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-asia-e496-2/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-asia-e496-2/",
+  "https://passageirodeprimeira.com/gol-e-anac-alertam-sobre-golpes-no-whatsapp-envolvendo-falsa-cobranca-de-taxa-de-embarque/",
+  "https://passageirodeprimeira.com/hoteis-com-hospedagens-ate-30-desconto-6-off-usando-nosso-cupom/",
+  "https://passageirodeprimeira.com/retrospectiva-2026-as-melhores-promocoes-de-adesao-de-clubes-de-milhas-e-pontos/",
+  "https://passageirodeprimeira.com/assinantes-do-all-signature-ganham-acesso-a-apple-tv-universal-e-deezer/",
+  "https://passageirodeprimeira.com/meu-resgate-favorito-panettones-cartao-presente-cacau-show-air-fryer-mais-a-partir-4-mil-pontos-azul/",
+  "https://passageirodeprimeira.com/cartao-latam-pass-itau-tem-bonus-de-ate-40-mil-milhas-e-anuidade-gratis-com-meta-de-gastos-reduzida/",
+  "https://passageirodeprimeira.com/vai-viajar-nas-ferias-veja-como-usar-pontos-livelo-para-organizar-seu-roteiro/",
+  "https://passageirodeprimeira.com/tim-encerra-wi-fi-gratis-em-voos-da-gol-e-da-latam/",
+  "https://passageirodeprimeira.com/azul-viagens-oferece-cupom-18-off-pacotes-viagem/",
+  "https://passageirodeprimeira.com/ganhe-40-mil-pontos-bonus-assinatura-atualizacao-clube-esfera/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-spa-hotel-in-malta-e36/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-bangkok-e454/",
+  "https://www.fly4free.com/flight-deals/europe/cheap-flights-from-rome-to-french-polynesia-with-san-francisco/",
+  "https://www.fly4free.com/flight-deals/europe/holiday-in-uae-from-dusseldorf/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-athens-to-japan-south-korea-e425/"
  ],
  "promos": [
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Cartão LATAM Pass Itaú tem bônus de até 40 mil milhas e anuidade grátis com meta de gastos reduzida",
+   "link": "https://passageirodeprimeira.com/cartao-latam-pass-itau-tem-bonus-de-ate-40-mil-milhas-e-anuidade-gratis-com-meta-de-gastos-reduzida/",
+   "visto_em": "2026-12-15"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Ganhe 40 mil pontos bônus na assinatura ou atualização do Clube Esfera",
+   "link": "https://passageirodeprimeira.com/ganhe-40-mil-pontos-bonus-assinatura-atualizacao-clube-esfera/",
+   "visto_em": "2026-12-15"
+  },
   {
    "fonte": "Passageiro de Primeira",
    "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de pontos do Porto Bank",
@@ -1092,18 +1104,6 @@
    "fonte": "Passageiro de Primeira",
    "titulo": "Classe Executiva para Joanesburgo a partir de R$ 3.599 ou 220 mil milhas Smiles + taxas",
    "link": "https://passageirodeprimeira.com/classe-executiva-para-joanesburgo-a-partir-de-r-3-599-ou-220-mil-milhas-smiles-taxas/",
-   "visto_em": "2026-12-09"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Pé na areia na Bahia! Voos + diárias no Patachocas Resort, em Morro de São Paulo, a partir de R$ 1.620 por pessoa",
-   "link": "https://www.melhoresdestinos.com.br/promocao/patachocas-pacotes-voos-diarias-1240",
-   "visto_em": "2026-12-09"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Flórida! Passagens para Miami a partir de R$ 1.901 com datas na primavera e verão",
-   "link": "https://www.melhoresdestinos.com.br/promocao/florida-passagens-baratas-miami-09dez26",
    "visto_em": "2026-12-09"
   }
  ],
@@ -1370,8 +1370,8 @@
    "2026-12-12 18:23"
   ],
   "CNF-HKG-2": [
-   9055,
-   "2026-12-09 18:22"
+   9312,
+   "2026-12-15 18:25"
   ],
   "CNF-NRT-2": [
    8262,
@@ -1402,8 +1402,8 @@
    "2026-12-13 12:25"
   ],
   "CNF-MIA-2": [
-   3604,
-   "2026-12-09 18:22"
+   3875,
+   "2026-12-15 18:25"
   ],
   "CNF-PRG-2": [
    6998,
@@ -1438,8 +1438,8 @@
    "2026-12-13 18:15"
   ],
   "CNF-CPT-2": [
-   5190,
-   "2026-12-09 18:22"
+   5188,
+   "2026-12-15 18:25"
   ],
   "CNF-MLA-2": [
    5486,
@@ -1466,8 +1466,8 @@
    "2026-12-13 12:25"
   ],
   "CNF-CPH-2": [
-   7059,
-   "2026-12-09 18:22"
+   7167,
+   "2026-12-15 18:25"
   ],
   "CNF-MSY-2": [
    5760,
@@ -1590,16 +1590,16 @@
    "2026-12-10 07:18"
   ],
   "CNF-JNB-2": [
-   4387,
-   "2026-12-09 18:22"
+   4386,
+   "2026-12-15 18:25"
   ],
   "CNF-LIH-2": [
    13637,
    "2026-12-13 12:25"
   ],
   "CNF-LIM-2": [
-   3205,
-   "2026-12-09 18:22"
+   3203,
+   "2026-12-15 18:25"
   ],
   "CNF-ANC-2": [
    7819,
@@ -1614,8 +1614,8 @@
    "2026-12-11 07:00"
   ],
   "CNF-FAI-2": [
-   10803,
-   "2026-12-09 18:22"
+   43219,
+   "2026-12-15 18:25"
   ],
   "CNF-SSA-2": [
    720,
@@ -1806,8 +1806,8 @@
    "2026-12-10 07:18"
   ],
   "CNF-MEL-3": [
-   17397,
-   "2026-12-12 06:39"
+   15642,
+   "2026-12-15 18:25"
   ],
   "CNF-YYZ-3": [
    5014,
@@ -1994,8 +1994,8 @@
    "2026-12-14 07:30"
   ],
   "GRU-DXB-1": [
-   4895,
-   "2026-12-08 18:05"
+   5041,
+   "2026-12-15 18:25"
   ],
   "GRU-VCE-1": [
    4287,
@@ -2310,8 +2310,8 @@
    "2026-12-15 07:12"
   ],
   "GIG-FLR-2": [
-   5824,
-   "2026-12-09 12:55"
+   5823,
+   "2026-12-15 18:25"
   ],
   "GIG-EDI-2": [
    5864,
@@ -2502,8 +2502,8 @@
    "2026-12-13 18:15"
   ],
   "GRU-SFO-2": [
-   4975,
-   "2026-12-09 18:22"
+   5067,
+   "2026-12-15 18:25"
   ],
   "GRU-DXB-2": [
    4744,
@@ -2526,8 +2526,8 @@
    "2026-12-10 07:18"
   ],
   "GRU-SYD-2": [
-   9514,
-   "2026-12-09 18:22"
+   9224,
+   "2026-12-15 18:25"
   ],
   "GRU-HND-2": [
    7362,
@@ -2634,8 +2634,8 @@
    "2026-12-15 07:12"
   ],
   "GRU-JNB-2": [
-   3433,
-   "2026-12-09 18:22"
+   3860,
+   "2026-12-15 18:25"
   ],
   "GRU-PER-2": [
    11563,
@@ -2682,8 +2682,8 @@
    "2026-12-12 12:20"
   ],
   "GRU-HNL-2": [
-   6018,
-   "2026-12-09 18:22"
+   6014,
+   "2026-12-15 18:25"
   ],
   "GRU-LIH-2": [
    9571,
@@ -2798,8 +2798,8 @@
    "2026-12-13 00:58"
   ],
   "GRU-BOS-3": [
-   3885,
-   "2026-12-09 12:55"
+   3709,
+   "2026-12-15 18:25"
   ],
   "GRU-AMS-3": [
    4899,
@@ -2822,8 +2822,8 @@
    "2026-12-12 00:44"
   ],
   "GRU-SFO-3": [
-   4980,
-   "2026-12-09 12:55"
+   5455,
+   "2026-12-15 18:25"
   ],
   "GRU-DXB-3": [
    5035,
@@ -2850,8 +2850,8 @@
    "2026-12-12 18:23"
   ],
   "GRU-ORD-3": [
-   3731,
-   "2026-12-09 12:55"
+   4321,
+   "2026-12-15 18:25"
   ],
   "GRU-DCA-3": [
    3897,
@@ -2878,20 +2878,20 @@
    "2026-12-12 00:44"
   ],
   "GRU-FLR-3": [
-   5604,
-   "2026-12-09 12:55"
+   5603,
+   "2026-12-15 18:25"
   ],
   "GRU-EDI-3": [
    6236,
    "2026-12-12 00:44"
   ],
   "GRU-PRG-3": [
-   4943,
-   "2026-12-09 12:55"
+   5076,
+   "2026-12-15 18:25"
   ],
   "GRU-ATH-3": [
-   5359,
-   "2026-12-09 12:55"
+   5357,
+   "2026-12-15 18:25"
   ],
   "GRU-IST-3": [
    5708,
@@ -3070,8 +3070,8 @@
    "2026-12-10 12:58"
   ],
   "GRU-HRB-3": [
-   13114,
-   "2026-12-09 12:55"
+   25350,
+   "2026-12-15 18:25"
   ],
   "GRU-NQZ-3": [
    8005,
@@ -3458,8 +3458,8 @@
    "2026-12-11 12:50"
   ],
   "GIG-BOB-2": [
-   32402,
-   "2026-12-09 12:55"
+   33800,
+   "2026-12-15 18:25"
   ],
   "GIG-CGK-2": [
    8590,
@@ -3490,8 +3490,8 @@
    "2026-12-13 18:15"
   ],
   "GIG-FTE-2": [
-   2324,
-   "2026-12-09 12:55"
+   2265,
+   "2026-12-15 18:25"
   ],
   "GIG-SEZ-2": [
    11223,
@@ -3990,8 +3990,8 @@
    "2026-12-01 13:16"
   ],
   "GIG-LGA-2": [
-   3173,
-   "2026-12-01 13:16"
+   2839,
+   "2026-12-15 18:25"
   ],
   "GIG-LGA-3": [
    2839,
@@ -4099,6 +4099,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 119,
+ "rodadas": 120,
  "vigilia_resumo": "2026-12-15"
 }
