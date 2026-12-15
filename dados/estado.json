@@ -1,5 +1,5 @@
 {
- "cursor": 438,
+ "cursor": 468,
  "ciclo": 5,
  "alertados": {
   "GRU-NQZ": [
@@ -44,10 +44,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://passageirodeprimeira.com/azul-oferece-ate-20-de-desconto-em-passagens-no-azul-pelo-mundo/",
-  "https://passageirodeprimeira.com/vem-ai-a-black-friday-marriott-peca-seu-cartao-com-ate-35-mil-pontos-bonus-e-ate-4x-mais-pontos-em-hospedagens/",
-  "https://passageirodeprimeira.com/especial-bradesco-executiva-da-tap-para-milao-por-r-3-468-taxas-o-trecho-pela-livelo-confira-o-passo-a-passo/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-manila/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-helsinki-to-bangkok-e576/",
   "https://www.fly4free.com/flight-deals/europe/amsterdam-curacao-bonaire-e481/",
   "https://www.fly4free.com/news/stay-seated-please-lufthansa-launches-a-t-shirt-for-the-most-impatient-passengers/",
@@ -843,9 +839,19 @@
   "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-puerto-vallarta-e440/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-bali-p459-2/",
   "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-krabi-e62/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-sao-paulo-e565/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-sao-paulo-e565/",
+  "https://passageirodeprimeira.com/curta-reveillon-a-beira-mar-com-ate-25-desconto-hoteis-com/",
+  "https://passageirodeprimeira.com/btg-ultrablue-vai-condicionar-acesso-gratis-as-salas-vip-a-gasto-minimo/",
+  "https://passageirodeprimeira.com/resgate-passagens-madri-londres-ate-20-off-livelo-20-pointsback-cvc/",
+  "https://passageirodeprimeira.com/5-sugestoes-de-voos-para-emitir-a-passagem-cortesia-da-azul/"
  ],
  "promos": [
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Resgate passagens para Madri e Londres com até 20% OFF na Livelo + 20% de pointsback na CVC",
+   "link": "https://passageirodeprimeira.com/resgate-passagens-madri-londres-ate-20-off-livelo-20-pointsback-cvc/",
+   "visto_em": "2026-12-15"
+  },
   {
    "fonte": "Passageiro de Primeira",
    "titulo": "É cliente Nubank Ultravioleta? Ative o Modo LATAM Pass e ganhe 35% de bônus na primeira transferência",
@@ -1078,12 +1084,6 @@
    "fonte": "Melhores Destinos",
    "titulo": "Verão na Disney! Azul retoma voos diretos entre Recife e Orlando, mas apenas na alta temporada",
    "link": "https://www.melhoresdestinos.com.br/voos-recife-orlando-azul.html",
-   "visto_em": "2026-12-09"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Big Apple! Passagens de ida e volta para Nova York a partir de R$ 2.749 saindo do Rio e mais cidades",
-   "link": "https://www.melhoresdestinos.com.br/promocao/passagens-de-ida-e-volta-para-nova-york-08dez26",
    "visto_em": "2026-12-09"
   }
  ],
@@ -1354,8 +1354,8 @@
    "2026-12-09 18:22"
   ],
   "CNF-NRT-2": [
-   9277,
-   "2026-12-14 18:23"
+   8262,
+   "2026-12-15 00:53"
   ],
   "CNF-BKK-2": [
    9972,
@@ -1502,8 +1502,8 @@
    "2026-12-14 18:23"
   ],
   "CNF-LIH-1": [
-   15371,
-   "2026-12-13 18:15"
+   12285,
+   "2026-12-15 00:53"
   ],
   "CNF-ANC-1": [
    7610,
@@ -1522,8 +1522,8 @@
    "2026-12-14 18:23"
   ],
   "CNF-FAI-1": [
-   17045,
-   "2026-12-09 18:22"
+   12421,
+   "2026-12-15 00:53"
   ],
   "CNF-DUD-1": [
    26767,
@@ -1602,8 +1602,8 @@
    "2026-12-12 06:39"
   ],
   "CNF-USH-2": [
-   4276,
-   "2026-12-11 12:50"
+   3828,
+   "2026-12-15 00:53"
   ],
   "CNF-FTE-2": [
    3188,
@@ -1982,8 +1982,8 @@
    "2026-12-11 07:00"
   ],
   "CNF-HRB-1": [
-   65729,
-   "2026-12-14 18:23"
+   25651,
+   "2026-12-15 00:53"
   ],
   "GRU-JFK-1": [
    3687,
@@ -2038,8 +2038,8 @@
    "2026-12-14 18:23"
   ],
   "GRU-SAW-1": [
-   6372,
-   "2026-11-17 06:17"
+   6258,
+   "2026-12-15 00:53"
   ],
   "GRU-VIE-1": [
    5778,
@@ -2158,8 +2158,8 @@
    "2026-12-14 18:23"
   ],
   "GRU-PPT-1": [
-   22586,
-   "2026-12-13 18:15"
+   13105,
+   "2026-12-15 00:53"
   ],
   "GRU-IPC-1": [
    5280,
@@ -2170,8 +2170,8 @@
    "2026-12-14 18:23"
   ],
   "GRU-DUD-1": [
-   26860,
-   "2026-12-14 18:23"
+   23230,
+   "2026-12-15 00:53"
   ],
   "GRU-SSA-1": [
    598,
@@ -2186,24 +2186,24 @@
    "2026-12-10 07:18"
   ],
   "GRU-SEZ-1": [
-   8445,
-   "2026-12-08 18:05"
+   8589,
+   "2026-12-15 00:53"
   ],
   "GRU-UBN-1": [
-   15476,
-   "2026-12-08 18:05"
+   16274,
+   "2026-12-15 00:53"
   ],
   "GRU-HRB-1": [
-   13322,
-   "2026-12-08 18:05"
+   20643,
+   "2026-12-15 00:53"
   ],
   "GRU-NQZ-1": [
-   10973,
-   "2026-12-08 18:05"
+   11161,
+   "2026-12-15 00:53"
   ],
   "GRU-KZN-1": [
-   11597,
-   "2026-12-08 18:05"
+   11795,
+   "2026-12-15 00:53"
   ],
   "GRU-GPS-1": [
    14741,
@@ -2442,16 +2442,16 @@
    "2026-12-09 12:55"
   ],
   "GRU-MAD-2": [
-   3651,
-   "2026-12-08 18:05"
+   3636,
+   "2026-12-15 00:53"
   ],
   "GRU-LAX-2": [
    3983,
    "2026-12-09 00:34"
   ],
   "GRU-MIA-2": [
-   2780,
-   "2026-12-09 18:22"
+   2456,
+   "2026-12-15 00:53"
   ],
   "GRU-BOS-2": [
    3656,
@@ -2526,8 +2526,8 @@
    "2026-12-08 12:21"
   ],
   "GRU-BER-2": [
-   5121,
-   "2026-12-08 18:05"
+   5318,
+   "2026-12-15 00:53"
   ],
   "GRU-LAS-2": [
    4680,
@@ -2686,8 +2686,8 @@
    "2026-12-11 07:00"
   ],
   "GRU-PPT-2": [
-   12232,
-   "2026-12-13 18:15"
+   10649,
+   "2026-12-15 00:53"
   ],
   "GRU-IPC-2": [
    4758,
@@ -3330,8 +3330,8 @@
    "2026-12-10 18:34"
   ],
   "GIG-YYZ-2": [
-   3253,
-   "2026-12-14 13:02"
+   2730,
+   "2026-12-15 00:53"
   ],
   "GIG-DUB-2": [
    5098,
@@ -3482,8 +3482,8 @@
    "2026-12-10 07:18"
   ],
   "GIG-HRB-2": [
-   23727,
-   "2026-12-14 07:30"
+   20822,
+   "2026-12-15 00:53"
   ],
   "GIG-NQZ-2": [
    8046,
@@ -4010,8 +4010,8 @@
    "2026-12-10 18:34"
   ],
   "CNF-SHJ-2": [
-   6382,
-   "2026-12-11 00:54"
+   5347,
+   "2026-12-15 00:53"
   ],
   "GRU-SHJ-1": [
    5117,
@@ -4075,6 +4075,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 116,
+ "rodadas": 117,
  "vigilia_resumo": "2026-12-14"
 }
