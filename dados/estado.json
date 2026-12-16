@@ -1,5 +1,5 @@
 {
- "cursor": 30,
+ "cursor": 60,
  "ciclo": 6,
  "alertados": {
   "CNF-BSB": [
@@ -60,40 +60,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-south-korea-e468/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-berlin-e68-3/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-tokyo-e579/",
-  "https://passageirodeprimeira.com/celebre-natal-campos-do-jordao-ate-35-desconto-10-off-usando-nosso-cupom-hoteis-com/",
-  "https://passageirodeprimeira.com/portoplus-oferece-ate-r-450-em-credito-extra-no-resgate-de-seguros-durante-a-portoweek/",
-  "https://passageirodeprimeira.com/especial-bradesco-voe-para-japao-por-r-3-468-taxas-o-trecho-pela-livelo-confira-o-passo-a-passo/",
-  "https://passageirodeprimeira.com/assine-o-all-signature-com-ate-r-2-462-de-desconto-e-gere-euros-a-partir-de-r-408-para-gastar-em-hoteis-accor-no-mundo/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seattle-e445/",
-  "https://www.fly4free.com/flight-deals/europe/norse-atlantic-airways-cancels-all-flights-on-26-november/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-south-korea-e563/",
-  "https://www.fly4free.com/flight-deals/europe/direct-flights-from-paris-to-calgary-e342-2/",
-  "https://passageirodeprimeira.com/mercado-livre-oferece-cupom-ate-35-desconto-compras/",
-  "https://passageirodeprimeira.com/muito-bom-ganhe-ate-r-300-de-cashback-ao-abrir-sua-conta-global-na-revolut/",
-  "https://passageirodeprimeira.com/prorrogado-ganhe-22-off-utilizando-cupom-pp-reservas-hoteis-carros-pacotes-azul-viagens/",
-  "https://passageirodeprimeira.com/yellow-friday-compre-dolar-r-040-mais-barato-na-primeira-conversao-com-acesso-ao-nomad-lounge/",
-  "https://passageirodeprimeira.com/oferta-relampago-assine-clube-azul-plano-anual-50-desconto-12-cartao-azul-itau/",
-  "https://passageirodeprimeira.com/onde-ficar-em-berlim/",
-  "https://passageirodeprimeira.com/latam-friday-ganhe-ate-100-000-milhas-bonus-ao-pedir-o-cartao-latam-pass-itau/",
-  "https://passageirodeprimeira.com/gere-euro-a-partir-de-r-385-ao-transferir-milhas-latam-pass-para-o-all-accor/",
-  "https://passageirodeprimeira.com/gol-apresenta-nova-estrutura-cabines-servico-premium-mais-espaco-boeings/",
-  "https://www.fly4free.com/hotel/4-star-hotel-in-florence-e57/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-to-singapore-e473/",
-  "https://www.fly4free.com/flight-deals/europe/ryanair-cyber-week-2026/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-cebu-p444/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-phuket-e53-3/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-to-central-south-america-e390/",
-  "https://www.fly4free.com/flight-deals/europe/volotea-sale/",
-  "https://www.melhoresdestinos.com.br/black-friday-2026-hoteis-ferias-criancas.html",
-  "https://www.melhoresdestinos.com.br/promocao/black-friday-chile-latam-voos-santiao-1597",
-  "https://www.melhoresdestinos.com.br/promocao/black-friday-decolar-2026",
-  "https://www.melhoresdestinos.com.br/promocao/black-friday-latam-passagens-nacionais-267",
-  "https://www.melhoresdestinos.com.br/promocao/black-friday-latam-europa-voos-lisboa-roma-3895",
-  "https://www.melhoresdestinos.com.br/promocao/mega-mega-promo-latam-black-friday-2026",
-  "https://www.melhoresdestinos.com.br/promocao/black-friday-latam-eua-passagens-nova-york-orlando-miami-2868",
   "https://www.melhoresdestinos.com.br/promocao/black-friday-airalo-chip-internet-cupom-desconto-26-11-26",
   "https://www.melhoresdestinos.com.br/promocao/arq-conta-global-promo-black-friday-livelo",
   "https://www.melhoresdestinos.com.br/black-friday-produtos-viagem.html",
@@ -859,9 +825,73 @@
   "https://passageirodeprimeira.com/novidade-as-melhores-oportunidades-da-amazon-e-do-mercado-livre-de-graca-no-seu-whatsapp/",
   "https://passageirodeprimeira.com/aproveite-para-abastecer-livelo-e-postos-ale-oferecem-50-de-pontos-bonus-2/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-new-york-e399/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-malaysia-e624/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-malaysia-e624/",
+  "https://passageirodeprimeira.com/cartao-latam-pass-itau-oferece-anuidade-gratis-com-gastos-a-partir-de-r-1-000-e-ate-40-mil-pontos-bonus-na-adesao/",
+  "https://passageirodeprimeira.com/azul-firma-acordo-com-air-france-e-klm-para-ampliar-conexoes-no-brasil/",
+  "https://passageirodeprimeira.com/voe-para-st-martin-a-partir-de-76-mil-pontos-azul-ou-r-1-011-taxas/",
+  "https://passageirodeprimeira.com/aeroporto-florianopolis-tera-quadra-tenis-gratuita-passageiros-turistas/",
+  "https://passageirodeprimeira.com/trecho-para-miami-a-partir-89-mil-pontos-azul-ou-r-1-184-taxas/",
+  "https://passageirodeprimeira.com/comemore-natal-finlandia-ate-26-desconto-6-off-nosso-cupom-hoteis-com/",
+  "https://passageirodeprimeira.com/5-sugestoes-de-voos-em-diferentes-datas-para-os-estados-unidos-com-milhas-smiles/",
+  "https://passageirodeprimeira.com/cartao-azul-itau-oferece-anuidade-gratis-com-gastos-a-partir-de-r-1-000-e-ate-40-mil-pontos-bonus-na-adesao/",
+  "https://passageirodeprimeira.com/azul-passagens-nacionais-a-partir-r-63-ou-4-750-pontos-taxas/",
+  "https://passageirodeprimeira.com/transfira-pontos-esfera-para-a-smiles-usando-pontos-dinheiro-milheiro-smiles-a-partir-de-r-1504/",
+  "https://passageirodeprimeira.com/cancelamentos-e-atrasos-de-voos-afetam-passageiros-no-aeroporto-de-porto-alegre/",
+  "https://passageirodeprimeira.com/american-airlines-cria-novo-status-no-aadvantage/",
+  "https://passageirodeprimeira.com/assine-o-clube-smiles-para-ganhar-80-de-bonus-nas-transferencias-de-pontos-da-esfera/",
+  "https://passageirodeprimeira.com/site-todo-mercado-livre-oferece-cupom-de-ate-r-100-de-desconto-em-compras/",
+  "https://passageirodeprimeira.com/agora-voce-aproveita-todos-os-beneficios-da-esfera-sem-sair-do-app-santander/",
+  "https://passageirodeprimeira.com/oferta-natal-expomilhas/",
+  "https://passageirodeprimeira.com/transfira-pontos-livelo-dinheiro-para-a-azul-milheiro-a-partir-de-r-1331/",
+  "https://passageirodeprimeira.com/conta-global-revolut-abra-a-sua-garanta-5-000-pontos/",
+  "https://passageirodeprimeira.com/ultimo-dia-para-receber-ate-90-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2520/",
+  "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-bonus-transferencias-pontos-cartoes-credito/",
+  "https://passageirodeprimeira.com/abra-sua-conta-nomad-e-receba-ate-18-mil-pontos-azul-fidelidade-na-primeira-conversao/",
+  "https://passageirodeprimeira.com/btg-pactual-permite-resgatar-acesso-ao-terminal-com-pontos/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-milan-e87/",
+  "https://www.fly4free.com/flight-deals/europe/belize-to-get-its-first-ever-scheduled-flights-to-europe/",
+  "https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-the-maldives-e513/",
+  "https://www.fly4free.com/flight-deals/europe/budapest-to-kenya-and-hurghada/",
+  "https://www.fly4free.com/flight-deals/europe/8-night-holiday-in-doha/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-kyrgyzstan-from-e110/",
+  "https://www.fly4free.com/flight-deals/europe/mediterranian-cunard-cruise-from-barcelona/",
+  "https://www.fly4free.com/flight-deals/europe/wizz-air-launches-two-new-routes-to-one-of-europes-most-picturesque-lakes-ohrid/",
+  "https://www.fly4free.com/flight-deals/europe/business-class-flights-from-dusseldorf-to-curacao/",
+  "https://www.fly4free.com/flight-deals/europe/cheap-boutique-hotel-edinburgh/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-chongqing-p417/",
+  "https://www.fly4free.com/flight-deals/europe/holiday-in-fuerteventura-from-warsaw-e362/"
  ],
  "promos": [
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Cartão LATAM Pass Itaú oferece anuidade grátis com gastos a partir de R$ 1.000 e até 40 mil pontos bônus na adesão",
+   "link": "https://passageirodeprimeira.com/cartao-latam-pass-itau-oferece-anuidade-gratis-com-gastos-a-partir-de-r-1-000-e-ate-40-mil-pontos-bonus-na-adesao/",
+   "visto_em": "2026-12-16"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Cartão Azul Itaú oferece anuidade grátis com gastos a partir de R$ 1.000 e até 40 mil pontos bônus na adesão",
+   "link": "https://passageirodeprimeira.com/cartao-azul-itau-oferece-anuidade-gratis-com-gastos-a-partir-de-r-1-000-e-ate-40-mil-pontos-bonus-na-adesao/",
+   "visto_em": "2026-12-16"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Azul tem passagens nacionais a partir de R$ 63 ou 4.750 pontos + taxas",
+   "link": "https://passageirodeprimeira.com/azul-passagens-nacionais-a-partir-r-63-ou-4-750-pontos-taxas/",
+   "visto_em": "2026-12-16"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Assine o Clube Smiles para ganhar 80% de bônus nas transferências de pontos da Esfera",
+   "link": "https://passageirodeprimeira.com/assine-o-clube-smiles-para-ganhar-80-de-bonus-nas-transferencias-de-pontos-da-esfera/",
+   "visto_em": "2026-12-16"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências de pontos dos cartões de crédito",
+   "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-bonus-transferencias-pontos-cartoes-credito/",
+   "visto_em": "2026-12-16"
+  },
   {
    "fonte": "Passageiro de Primeira",
    "titulo": "Aproveite para abastecer: Livelo e Postos ALE oferecem 50% de pontos bônus",
@@ -1071,36 +1101,6 @@
    "titulo": "Conheça Machu Picchu! Pacotes com voos e hotel em Cusco a partir de R$ 2.579 por pessoa + cupom de desconto",
    "link": "https://www.melhoresdestinos.com.br/promocao/conheca-machu-picchu-pacotes-voos-hotel-2579",
    "visto_em": "2026-12-10"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Classe Executiva para Orlando a partir de 159 mil pontos Azul + taxas",
-   "link": "https://passageirodeprimeira.com/classe-executiva-para-orlando-a-partir-de-159-mil-pontos-azul-taxas/",
-   "visto_em": "2026-12-10"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Azul oferece até 10% de desconto em passagens em Executiva no Azul Pelo Mundo",
-   "link": "https://passageirodeprimeira.com/azul-oferece-ate-10-de-desconto-em-passagens-em-executiva-no-azul-pelo-mundo/",
-   "visto_em": "2026-12-10"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "LATAM Pass oferece 25% de bônus na transferência de pontos do Porto Bank",
-   "link": "https://passageirodeprimeira.com/latam-pass-oferece-25-bonus-transferencia-pontos-porto-bank/",
-   "visto_em": "2026-12-10"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Ganhe até 100% de bônus na transferência do Banrisul para o Azul Fidelidade",
-   "link": "https://passageirodeprimeira.com/ganhe-ate-100-bonus-transferencia-banrisul-para-azul-fidelidade/",
-   "visto_em": "2026-12-10"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Como receber alertas grátis de passagens com milhas no WhatsApp",
-   "link": "https://passageirodeprimeira.com/como-receber-alertas-gratis-de-passagens-com-milhas/",
-   "visto_em": "2026-12-09"
   }
  ],
  "falhas_seguidas": 0,
@@ -2338,8 +2338,8 @@
    "2026-12-11 12:50"
   ],
   "GIG-JFK-1": [
-   2940,
-   "2026-12-11 07:00"
+   2816,
+   "2026-12-16 19:13"
   ],
   "GIG-LIS-1": [
    4928,
@@ -2350,8 +2350,8 @@
    "2026-12-11 12:50"
   ],
   "GIG-LHR-1": [
-   4319,
-   "2026-12-10 18:34"
+   4567,
+   "2026-12-16 19:13"
   ],
   "GIG-SIN-1": [
    8250,
@@ -2382,8 +2382,8 @@
    "2026-12-12 06:39"
   ],
   "GIG-VCE-1": [
-   5680,
-   "2026-12-10 18:34"
+   5771,
+   "2026-12-16 19:13"
   ],
   "GIG-ORD-1": [
    2807,
@@ -2402,8 +2402,8 @@
    "2026-11-26 06:26"
   ],
   "GIG-BKK-1": [
-   8402,
-   "2026-12-10 18:34"
+   10119,
+   "2026-12-16 19:13"
   ],
   "GIG-BER-1": [
    6243,
@@ -3182,8 +3182,8 @@
    "2026-12-12 06:39"
   ],
   "GIG-AEP-1": [
-   1414,
-   "2026-12-10 12:58"
+   1438,
+   "2026-12-16 19:13"
   ],
   "GIG-PER-1": [
    12343,
@@ -3230,12 +3230,12 @@
    "2026-12-15 23:54"
   ],
   "GIG-PPT-1": [
-   19027,
-   "2026-12-16 06:09"
+   11406,
+   "2026-12-16 19:13"
   ],
   "GIG-IPC-1": [
-   9871,
-   "2026-12-10 12:58"
+   10045,
+   "2026-12-16 19:13"
   ],
   "GRU-LHR-2": [
    4403,
@@ -3254,8 +3254,8 @@
    "2026-12-14 07:30"
   ],
   "GIG-SSA-1": [
-   692,
-   "2026-12-11 07:00"
+   781,
+   "2026-12-16 19:13"
   ],
   "GIG-USH-1": [
    2149,
@@ -3910,8 +3910,8 @@
    "2026-11-28 00:07"
   ],
   "GIG-HND-1": [
-   7976,
-   "2026-12-11 07:00"
+   7965,
+   "2026-12-16 19:13"
   ],
   "GIG-GPS-1": [
    4939,
@@ -4050,8 +4050,8 @@
    "2026-12-10 18:34"
   ],
   "GIG-SHJ-1": [
-   6398,
-   "2026-12-11 07:00"
+   5617,
+   "2026-12-16 19:13"
   ],
   "CNF-IPC-1": [
    15083,
@@ -4103,6 +4103,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 122,
+ "rodadas": 123,
  "vigilia_resumo": "2026-12-16"
 }
