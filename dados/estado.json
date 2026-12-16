@@ -1,15 +1,7 @@
 {
- "cursor": 558,
+ "cursor": 588,
  "ciclo": 5,
  "alertados": {
-  "GRU-NQZ": [
-   8005,
-   "2026-12-12"
-  ],
-  "GIG-SSA": [
-   690,
-   "2026-12-12"
-  ],
   "CNF-BSB": [
    385,
    "2026-12-13"
@@ -64,8 +56,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://passageirodeprimeira.com/livelo-oferece-ate-30-off-em-passagens-para-o-japao-30-de-pointsback/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-malaysia-p385/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-amsterdam-to-nova-scotia-e423/",
   "https://www.fly4free.com/flight-deals/europe/direct-flights-from-frankfurt-to-the-maldives-e658/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-south-korea-e468/",
@@ -863,9 +853,17 @@
   "https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-bangkok-e454/",
   "https://www.fly4free.com/flight-deals/europe/cheap-flights-from-rome-to-french-polynesia-with-san-francisco/",
   "https://www.fly4free.com/flight-deals/europe/holiday-in-uae-from-dusseldorf/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-athens-to-japan-south-korea-e425/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-athens-to-japan-south-korea-e425/",
+  "https://passageirodeprimeira.com/novidade-as-melhores-oportunidades-da-amazon-e-do-mercado-livre-de-graca-no-seu-whatsapp/",
+  "https://passageirodeprimeira.com/aproveite-para-abastecer-livelo-e-postos-ale-oferecem-50-de-pontos-bonus-2/"
  ],
  "promos": [
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Aproveite para abastecer: Livelo e Postos ALE oferecem 50% de pontos bônus",
+   "link": "https://passageirodeprimeira.com/aproveite-para-abastecer-livelo-e-postos-ale-oferecem-50-de-pontos-bonus-2/",
+   "visto_em": "2026-12-16"
+  },
   {
    "fonte": "Passageiro de Primeira",
    "titulo": "Cartão LATAM Pass Itaú tem bônus de até 40 mil milhas e anuidade grátis com meta de gastos reduzida",
@@ -1099,12 +1097,6 @@
    "titulo": "Como receber alertas grátis de passagens com milhas no WhatsApp",
    "link": "https://passageirodeprimeira.com/como-receber-alertas-gratis-de-passagens-com-milhas/",
    "visto_em": "2026-12-09"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Classe Executiva para Joanesburgo a partir de R$ 3.599 ou 220 mil milhas Smiles + taxas",
-   "link": "https://passageirodeprimeira.com/classe-executiva-para-joanesburgo-a-partir-de-r-3-599-ou-220-mil-milhas-smiles-taxas/",
-   "visto_em": "2026-12-09"
   }
  ],
  "falhas_seguidas": 0,
@@ -1207,11 +1199,11 @@
   ],
   "CNF-SYD-1": [
    11795,
-   "2026-12-09 18:22"
+   "2026-12-15 23:54"
   ],
   "CNF-MIA-1": [
-   3604,
-   "2026-12-09 18:22"
+   4914,
+   "2026-12-15 23:54"
   ],
   "CNF-PRG-1": [
    7932,
@@ -1250,8 +1242,8 @@
    "2026-12-10 12:58"
   ],
   "CNF-MLA-1": [
-   5511,
-   "2026-12-09 18:22"
+   5982,
+   "2026-12-15 23:54"
   ],
   "CNF-DUB-1": [
    6764,
@@ -1286,8 +1278,8 @@
    "2026-12-14 18:23"
   ],
   "CNF-AEP-1": [
-   2665,
-   "2026-12-09 18:22"
+   2663,
+   "2026-12-15 23:54"
   ],
   "CNF-PER-1": [
    13388,
@@ -1514,8 +1506,8 @@
    "2026-11-16 13:15"
   ],
   "CNF-CPH-1": [
-   7989,
-   "2026-12-09 18:22"
+   8083,
+   "2026-12-15 23:54"
   ],
   "CNF-JNB-1": [
    6105,
@@ -1762,8 +1754,8 @@
    "2026-12-14 13:02"
   ],
   "CNF-MAD-3": [
-   4632,
-   "2026-12-10 07:18"
+   4685,
+   "2026-12-15 23:54"
   ],
   "CNF-ATH-3": [
    5863,
@@ -1886,8 +1878,8 @@
    "2026-12-11 00:54"
   ],
   "CNF-IPC-3": [
-   15108,
-   "2026-12-10 07:18"
+   20031,
+   "2026-12-15 23:54"
   ],
   "CNF-FAI-3": [
    12282,
@@ -1970,8 +1962,8 @@
    "2026-12-15 12:51"
   ],
   "GRU-MAD-1": [
-   4021,
-   "2026-12-10 07:18"
+   4074,
+   "2026-12-15 23:54"
   ],
   "GRU-CPT-1": [
    4267,
@@ -2002,8 +1994,8 @@
    "2026-12-11 07:00"
   ],
   "CNF-HRB-1": [
-   25651,
-   "2026-12-15 00:53"
+   22869,
+   "2026-12-15 23:54"
   ],
   "GRU-JFK-1": [
    3687,
@@ -2198,12 +2190,12 @@
    "2026-12-10 18:34"
   ],
   "GRU-USH-1": [
-   2807,
-   "2026-12-10 07:18"
+   2847,
+   "2026-12-15 23:54"
   ],
   "GRU-FTE-1": [
-   2807,
-   "2026-12-10 07:18"
+   2847,
+   "2026-12-15 23:54"
   ],
   "GRU-SEZ-1": [
    8589,
@@ -2370,8 +2362,8 @@
    "2026-12-15 07:12"
   ],
   "GIG-SFO-1": [
-   5191,
-   "2026-12-09 18:22"
+   5187,
+   "2026-12-15 23:54"
   ],
   "GIG-LAX-1": [
    2807,
@@ -2390,16 +2382,16 @@
    "2026-12-10 18:34"
   ],
   "GIG-ORD-1": [
-   2809,
-   "2026-12-09 18:22"
+   2807,
+   "2026-12-15 23:54"
   ],
   "GIG-DCA-1": [
-   4279,
-   "2026-12-09 18:22"
+   4276,
+   "2026-12-15 23:54"
   ],
   "GIG-HKG-1": [
-   7442,
-   "2026-12-09 18:22"
+   8009,
+   "2026-12-15 23:54"
   ],
   "GIG-NRT-1": [
    7642,
@@ -2414,8 +2406,8 @@
    "2026-12-14 07:30"
   ],
   "GIG-LAS-1": [
-   4827,
-   "2026-12-09 18:22"
+   4806,
+   "2026-12-15 23:54"
   ],
   "GIG-FLR-1": [
    6465,
@@ -2458,8 +2450,8 @@
    "2026-12-13 12:25"
   ],
   "GRU-CUN-2": [
-   2346,
-   "2026-12-09 12:55"
+   2379,
+   "2026-12-15 23:54"
   ],
   "GRU-MAD-2": [
    3636,
@@ -2478,16 +2470,16 @@
    "2026-12-10 12:58"
   ],
   "GRU-AMS-2": [
-   4879,
-   "2026-12-10 07:18"
+   4780,
+   "2026-12-15 23:54"
   ],
   "GRU-LGW-2": [
    3506,
    "2026-12-10 18:34"
   ],
   "GRU-CPT-2": [
-   4267,
-   "2026-12-10 07:18"
+   4323,
+   "2026-12-15 23:54"
   ],
   "GRU-FCO-2": [
    4503,
@@ -2510,8 +2502,8 @@
    "2026-12-12 00:44"
   ],
   "GRU-VCE-2": [
-   4258,
-   "2026-12-10 07:18"
+   4888,
+   "2026-12-15 23:54"
   ],
   "GRU-ORD-2": [
    3847,
@@ -2522,8 +2514,8 @@
    "2026-12-15 12:51"
   ],
   "GRU-HKG-2": [
-   7221,
-   "2026-12-10 07:18"
+   7458,
+   "2026-12-15 23:54"
   ],
   "GRU-SYD-2": [
    9224,
@@ -2906,8 +2898,8 @@
    "2026-12-01 13:16"
   ],
   "GRU-SDU-2": [
-   420,
-   "2026-12-04 12:23"
+   360,
+   "2026-12-15 23:54"
   ],
   "GRU-BUD-3": [
    6488,
@@ -2938,8 +2930,8 @@
    "2026-12-10 07:18"
   ],
   "GRU-ORY-2": [
-   3933,
-   "2026-12-10 07:18"
+   4060,
+   "2026-12-15 23:54"
   ],
   "GRU-MLA-3": [
    5127,
@@ -3114,8 +3106,8 @@
    "2026-12-10 07:18"
   ],
   "GIG-ATH-1": [
-   6235,
-   "2026-12-09 18:22"
+   6234,
+   "2026-12-15 23:54"
   ],
   "GIG-IST-1": [
    7525,
@@ -3214,8 +3206,8 @@
    "2026-12-12 06:39"
   ],
   "GIG-LIH-1": [
-   9027,
-   "2026-12-09 18:22"
+   10010,
+   "2026-12-15 23:54"
   ],
   "GIG-LIM-1": [
    2459,
@@ -3230,8 +3222,8 @@
    "2026-12-12 06:39"
   ],
   "GIG-CGK-1": [
-   8810,
-   "2026-12-09 18:22"
+   8918,
+   "2026-12-15 23:54"
   ],
   "GIG-PPT-1": [
    10472,
@@ -3282,8 +3274,8 @@
    "2026-12-15 07:12"
   ],
   "GIG-NQZ-1": [
-   13545,
-   "2026-12-09 18:22"
+   15237,
+   "2026-12-15 23:54"
   ],
   "GIG-FEN-1": [
    2114,
@@ -3614,8 +3606,8 @@
    "2026-12-10 07:18"
   ],
   "GIG-BOS-3": [
-   2809,
-   "2026-12-09 18:22"
+   2807,
+   "2026-12-15 23:54"
   ],
   "GIG-FLL-3": [
    4975,
@@ -3782,8 +3774,8 @@
    "2026-12-10 07:18"
   ],
   "GIG-HRB-3": [
-   14292,
-   "2026-12-09 18:22"
+   20997,
+   "2026-12-15 23:54"
   ],
   "GIG-NQZ-3": [
    7984,
@@ -4099,6 +4091,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 120,
+ "rodadas": 121,
  "vigilia_resumo": "2026-12-15"
 }
