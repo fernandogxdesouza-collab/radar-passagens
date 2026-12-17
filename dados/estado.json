@@ -1,5 +1,5 @@
 {
- "cursor": 60,
+ "cursor": 90,
  "ciclo": 6,
  "alertados": {
   "CNF-BSB": [
@@ -60,8 +60,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://www.melhoresdestinos.com.br/promocao/black-friday-airalo-chip-internet-cupom-desconto-26-11-26",
-  "https://www.melhoresdestinos.com.br/promocao/arq-conta-global-promo-black-friday-livelo",
   "https://www.melhoresdestinos.com.br/black-friday-produtos-viagem.html",
   "https://passageirodeprimeira.com/voe-para-barbados-no-caribe-a-partir-de-76-mil-pontos-azul-taxas/",
   "https://passageirodeprimeira.com/segue-valendo-oferta-livelo-ate-10-pontos-real-gasto-compra-combo-mcdonalds/",
@@ -859,7 +857,9 @@
   "https://www.fly4free.com/flight-deals/europe/business-class-flights-from-dusseldorf-to-curacao/",
   "https://www.fly4free.com/flight-deals/europe/cheap-boutique-hotel-edinburgh/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-chongqing-p417/",
-  "https://www.fly4free.com/flight-deals/europe/holiday-in-fuerteventura-from-warsaw-e362/"
+  "https://www.fly4free.com/flight-deals/europe/holiday-in-fuerteventura-from-warsaw-e362/",
+  "https://www.fly4free.com/flight-deals/europe/holiday-in-bali-from-vienna-e693/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-phuket-e548/"
  ],
  "promos": [
   {
@@ -1270,16 +1270,16 @@
    "2026-12-12 18:23"
   ],
   "CNF-MRU-1": [
-   16650,
-   "2026-12-12 18:23"
+   14758,
+   "2026-12-17 05:29"
   ],
   "CNF-YUL-1": [
    4989,
    "2026-12-12 18:23"
   ],
   "CNF-BOM-1": [
-   16376,
-   "2026-12-14 18:23"
+   13198,
+   "2026-12-17 05:29"
   ],
   "CNF-AEP-1": [
    2663,
@@ -1470,16 +1470,16 @@
    "2026-12-15 07:12"
   ],
   "CNF-MRU-2": [
-   16501,
-   "2026-12-10 18:34"
+   14758,
+   "2026-12-17 05:29"
   ],
   "CNF-YUL-2": [
    4989,
    "2026-12-13 12:25"
   ],
   "CNF-BOM-2": [
-   19369,
-   "2026-12-11 07:00"
+   12151,
+   "2026-12-17 05:29"
   ],
   "CNF-GIG-2": [
    659,
@@ -1498,8 +1498,8 @@
    "2026-12-16 06:09"
   ],
   "CNF-YQB-2": [
-   14424,
-   "2026-12-13 00:58"
+   11838,
+   "2026-12-17 05:29"
   ],
   "CNF-ZQN-2": [
    23172,
@@ -1638,8 +1638,8 @@
    "2026-12-15 12:51"
   ],
   "CNF-NQZ-2": [
-   18326,
-   "2026-12-13 18:15"
+   15306,
+   "2026-12-17 05:29"
   ],
   "CNF-KZN-2": [
    14468,
@@ -1874,8 +1874,8 @@
    "2026-12-15 07:12"
   ],
   "CNF-ANC-3": [
-   11890,
-   "2026-12-11 00:54"
+   10369,
+   "2026-12-17 05:29"
   ],
   "CNF-CGK-3": [
    15888,
@@ -1922,8 +1922,8 @@
    "2026-12-11 00:54"
   ],
   "CNF-GPS-3": [
-   7401,
-   "2026-12-10 18:34"
+   6562,
+   "2026-12-17 05:29"
   ],
   "CNF-WKJ-3": [
    72721,
@@ -2654,8 +2654,8 @@
    "2026-11-19 12:12"
   ],
   "CNF-DUD-2": [
-   35865,
-   "2026-12-14 13:02"
+   27676,
+   "2026-12-17 05:29"
   ],
   "CNF-SDU-3": [
    577,
@@ -3286,8 +3286,8 @@
    "2026-12-11 12:50"
   ],
   "GIG-KZN-1": [
-   21020,
-   "2026-12-11 12:50"
+   15877,
+   "2026-12-17 05:29"
   ],
   "GIG-WKJ-1": [
    16448,
@@ -3974,8 +3974,8 @@
    "2026-12-16 06:09"
   ],
   "CNF-AEP-2": [
-   2651,
-   "2026-12-14 18:23"
+   2335,
+   "2026-12-17 05:29"
   ],
   "CNF-AEP-3": [
    2651,
@@ -4103,6 +4103,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 123,
+ "rodadas": 124,
  "vigilia_resumo": "2026-12-16"
 }
