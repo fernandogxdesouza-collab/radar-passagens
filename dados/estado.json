@@ -1,5 +1,5 @@
 {
- "cursor": 120,
+ "cursor": 150,
  "ciclo": 6,
  "alertados": {
   "CNF-BSB": [
@@ -60,15 +60,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://passageirodeprimeira.com/ja-e-cliente-nomad-aproveite-ate-35-de-cashback-na-proxima-conversao-somente-hoje/",
-  "https://passageirodeprimeira.com/ultimas-horas-para-assinar-assinar-o-clube-livelo-premium-e-receber-ate-390-000-pontos-cpm-a-partir-de-r-2404/",
-  "https://www.melhoresdestinos.com.br/promocao/ultimo-dia-aluguel-de-carro-black-27nov26",
-  "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-mega-promo-latam-executiva-europa-26-11-26",
-  "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-mega-promo-latam-caribe-mexico-26-11-26",
-  "https://www.melhoresdestinos.com.br/promocao/cupom-decolar-500-off-black-friday",
-  "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-mega-promo-latam-america-do-sul-26-11-26",
-  "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-mega-promo-latam-oceania-26-11-26",
-  "https://www.melhoresdestinos.com.br/live-mega-promo-latam-black-friday-2026-yt.html",
   "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-mega-promo-latam-africa-do-sul-26-11-26",
   "https://www.melhoresdestinos.com.br/black-friday-2026-cruzeiros-caribe.html",
   "https://passageirodeprimeira.com/pink-hour-livelo-acumule-ate-21-pontos-por-real-gasto-na-insider-olympikus-e-mais-parceiros/",
@@ -859,9 +850,36 @@
   "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-vienna-e63-3/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-mombasa-e379/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-warsaw-to-macau-e514/",
-  "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-europe-to-bangkok-e518/"
+  "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-europe-to-bangkok-e518/",
+  "https://passageirodeprimeira.com/ate-amanha-cartao-azul-itau-reduz-meta-de-gastos-para-zerar-anuidade-e-oferece-ate-40-mil-pontos-em-novas-adesoes/",
+  "https://passageirodeprimeira.com/so-ate-23h59-receba-25-000-pontos-ao-assinar-o-clube-livelo-essencial-milheiro-a-partir-de-r-2155/",
+  "https://passageirodeprimeira.com/caixa-vai-encerrar-e-bloquear-cartoes-mastercard-a-partir-de-janeiro-de-2027/",
+  "https://passageirodeprimeira.com/muito-bom-qatar-airways-tem-passagens-em-classe-executiva-para-turquia-a-partir-de-r-6-773/",
+  "https://passageirodeprimeira.com/termina-amanha-cartao-latam-pass-itau-oferece-anuidade-gratis-por-1-ano-com-meta-de-gastos-reduzida-e-ate-40-mil-pontos-bonus-na-adesao/",
+  "https://passageirodeprimeira.com/hilton-honors-da-10-000-pontos-bonus-a-cada-cinco-estadias/",
+  "https://passageirodeprimeira.com/reveillon-copacabana-hoteis-para-quem-ainda-nao-decidiu-onde-passar-virada/",
+  "https://www.fly4free.com/flight-deals/europe/cheap-flights-from-paris-to-reunion-e499/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-korea-e523/"
  ],
  "promos": [
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Muito bom! Qatar Airways tem passagens em Classe Executiva para Turquia a partir de R$ 6.773 o trecho",
+   "link": "https://passageirodeprimeira.com/muito-bom-qatar-airways-tem-passagens-em-classe-executiva-para-turquia-a-partir-de-r-6-773/",
+   "visto_em": "2026-12-17"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Termina amanhã: Cartão LATAM Pass Itaú oferece anuidade grátis com meta de gastos reduzida e até 40 mil pontos bônus",
+   "link": "https://passageirodeprimeira.com/termina-amanha-cartao-latam-pass-itau-oferece-anuidade-gratis-por-1-ano-com-meta-de-gastos-reduzida-e-ate-40-mil-pontos-bonus-na-adesao/",
+   "visto_em": "2026-12-17"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Hilton Honors dá 10.000 pontos bônus a cada cinco estadias",
+   "link": "https://passageirodeprimeira.com/hilton-honors-da-10-000-pontos-bonus-a-cada-cinco-estadias/",
+   "visto_em": "2026-12-17"
+  },
   {
    "fonte": "Passageiro de Primeira",
    "titulo": "Decolar oferece cupom de 15% de desconto em passagens para Portugal + 4 pontos Livelo por dólar gasto",
@@ -1083,24 +1101,6 @@
    "titulo": "Baixou! Passagens para Aruba ou Cancún a partir de R$ 2.253 saindo de São Paulo ida e volta",
    "link": "https://www.melhoresdestinos.com.br/promocao/baixou-passagens-para-aruba-cancun-11dez26",
    "visto_em": "2026-12-11"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "AO VIVO! O que esperar do mundo das milhas aéreas em 2027?",
-   "link": "https://www.melhoresdestinos.com.br/o-que-esperar-das-milhas-em-2027-live.html",
-   "visto_em": "2026-12-10"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Beto Carrero e BC! Voos diretos para Navegantes a partir de R$ 320 ida e volta, com datas no verão!",
-   "link": "https://www.melhoresdestinos.com.br/promocao/beto-carrero-balneario-voos-navegantes-320",
-   "visto_em": "2026-12-10"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Poucas datas! Uruguai: voos diretos para Punta del Este desde R$ 1.142 ida e volta saindo de São Paulo e Porto Alegre",
-   "link": "https://www.melhoresdestinos.com.br/promocao/poucas-datas-voos-diretos-punta-del-este-1142",
-   "visto_em": "2026-12-10"
   }
  ],
  "falhas_seguidas": 0,
@@ -2262,8 +2262,8 @@
    "2026-12-15 07:12"
   ],
   "GIG-LAX-2": [
-   3634,
-   "2026-12-10 18:34"
+   3705,
+   "2026-12-17 20:39"
   ],
   "GIG-AMS-2": [
    4938,
@@ -2718,8 +2718,8 @@
    "2026-12-17 16:02"
   ],
   "GRU-SSA-2": [
-   1157,
-   "2026-12-17 16:02"
+   819,
+   "2026-12-17 20:39"
   ],
   "GRU-USH-2": [
    2830,
@@ -2918,8 +2918,8 @@
    "2026-12-12 00:44"
   ],
   "GRU-SFB-3": [
-   2965,
-   "2026-12-14 07:30"
+   2600,
+   "2026-12-17 20:39"
   ],
   "CNF-IST-3": [
    7377,
@@ -2950,8 +2950,8 @@
    "2026-12-11 07:00"
   ],
   "GRU-MEL-3": [
-   9133,
-   "2026-12-10 12:58"
+   9229,
+   "2026-12-17 20:39"
   ],
   "GRU-YYZ-3": [
    3271,
@@ -2998,12 +2998,12 @@
    "2026-12-12 06:39"
   ],
   "GRU-ZQN-3": [
-   23627,
-   "2026-12-12 12:20"
+   20144,
+   "2026-12-17 20:39"
   ],
   "GRU-JNB-3": [
-   3400,
-   "2026-12-10 12:58"
+   4073,
+   "2026-12-17 20:39"
   ],
   "GRU-HNL-3": [
    5985,
@@ -3042,12 +3042,12 @@
    "2026-12-11 00:54"
   ],
   "GRU-DUD-3": [
-   23044,
-   "2026-12-12 06:39"
+   20162,
+   "2026-12-17 20:39"
   ],
   "GRU-SSA-3": [
-   603,
-   "2026-12-10 12:58"
+   819,
+   "2026-12-17 20:39"
   ],
   "GRU-USH-3": [
    2833,
@@ -3062,12 +3062,12 @@
    "2026-12-12 06:39"
   ],
   "GRU-UBN-3": [
-   23016,
-   "2026-12-10 12:58"
+   66491,
+   "2026-12-17 20:39"
   ],
   "GRU-HRB-3": [
-   25350,
-   "2026-12-15 18:25"
+   21697,
+   "2026-12-17 20:39"
   ],
   "GRU-NQZ-3": [
    8005,
@@ -3402,8 +3402,8 @@
    "2026-11-22 11:59"
   ],
   "GIG-MRU-2": [
-   11842,
-   "2026-12-10 18:34"
+   9819,
+   "2026-12-17 20:39"
   ],
   "GIG-YUL-2": [
    3560,
@@ -3414,8 +3414,8 @@
    "2026-12-13 12:25"
   ],
   "GIG-AEP-2": [
-   1414,
-   "2026-12-10 18:34"
+   1434,
+   "2026-12-17 20:39"
   ],
   "GIG-PER-2": [
    11259,
@@ -3470,12 +3470,12 @@
    "2026-12-11 07:00"
   ],
   "GIG-FAI-2": [
-   12229,
-   "2026-12-12 12:20"
+   10928,
+   "2026-12-17 20:39"
   ],
   "GIG-DUD-2": [
-   28829,
-   "2026-12-14 07:30"
+   24280,
+   "2026-12-17 20:39"
   ],
   "GIG-SSA-2": [
    692,
@@ -3494,12 +3494,12 @@
    "2026-12-13 12:25"
   ],
   "GIG-UBN-2": [
-   22754,
-   "2026-12-10 07:18"
+   17467,
+   "2026-12-17 20:39"
   ],
   "GIG-HRB-2": [
-   20822,
-   "2026-12-15 00:53"
+   15166,
+   "2026-12-17 20:39"
   ],
   "GIG-NQZ-2": [
    8046,
@@ -3554,8 +3554,8 @@
    "2026-12-12 18:23"
   ],
   "GIG-AMS-3": [
-   4888,
-   "2026-12-10 12:58"
+   5166,
+   "2026-12-17 20:39"
   ],
   "GIG-DXB-3": [
    6580,
@@ -3622,8 +3622,8 @@
    "2026-12-12 18:23"
   ],
   "GIG-MAD-3": [
-   4510,
-   "2026-12-10 12:58"
+   4710,
+   "2026-12-17 20:39"
   ],
   "GIG-ATH-3": [
    6209,
@@ -3646,12 +3646,12 @@
    "2026-12-12 18:23"
   ],
   "GIG-SEA-3": [
-   5242,
-   "2026-12-10 12:58"
+   5532,
+   "2026-12-17 20:39"
   ],
   "GIG-CPT-3": [
-   4642,
-   "2026-12-10 12:58"
+   5189,
+   "2026-12-17 20:39"
   ],
   "GIG-MLA-3": [
    5657,
@@ -3698,12 +3698,12 @@
    "2026-12-13 12:25"
   ],
   "GIG-AEP-3": [
-   1414,
-   "2026-12-10 12:58"
+   1434,
+   "2026-12-17 20:39"
   ],
   "GIG-PER-3": [
-   19936,
-   "2026-12-12 06:39"
+   17644,
+   "2026-12-17 20:39"
   ],
   "GIG-ITM-3": [
    7933,
@@ -3714,16 +3714,16 @@
    "2026-12-11 00:54"
   ],
   "GIG-ZQN-3": [
-   26728,
-   "2026-12-13 12:25"
+   20103,
+   "2026-12-17 20:39"
   ],
   "GIG-HNL-3": [
    5693,
    "2026-12-13 12:25"
   ],
   "GIG-JNB-3": [
-   3608,
-   "2026-12-10 12:58"
+   4722,
+   "2026-12-17 20:39"
   ],
   "GIG-LIH-3": [
    8600,
@@ -3754,8 +3754,8 @@
    "2026-12-11 00:54"
   ],
   "GIG-DUD-3": [
-   26071,
-   "2026-12-10 18:34"
+   20354,
+   "2026-12-17 20:39"
   ],
   "GIG-SSA-3": [
    690,
@@ -3770,12 +3770,12 @@
    "2026-12-11 00:54"
   ],
   "GIG-SEZ-3": [
-   12370,
-   "2026-12-10 12:58"
+   16848,
+   "2026-12-17 20:39"
   ],
   "GIG-UBN-3": [
-   22277,
-   "2026-12-10 07:18"
+   17868,
+   "2026-12-17 20:39"
   ],
   "GIG-HRB-3": [
    20997,
@@ -3790,8 +3790,8 @@
    "2026-12-12 06:39"
   ],
   "GIG-KZN-3": [
-   27346,
-   "2026-12-13 12:25"
+   21865,
+   "2026-12-17 20:39"
   ],
   "GIG-GPS-3": [
    4887,
@@ -3810,8 +3810,8 @@
    "2026-12-14 18:23"
   ],
   "GRU-ORY-3": [
-   3933,
-   "2026-12-10 12:58"
+   4063,
+   "2026-12-17 20:39"
   ],
   "GIG-EWR-1": [
    2839,
@@ -3898,8 +3898,8 @@
    "2026-11-28 00:07"
   ],
   "GIG-IAD-3": [
-   4197,
-   "2026-12-10 12:58"
+   4345,
+   "2026-12-17 20:39"
   ],
   "GIG-LHR-2": [
    4508,
@@ -3950,8 +3950,8 @@
    "2026-11-30 12:22"
   ],
   "GIG-BWI-2": [
-   4240,
-   "2026-12-09 00:34"
+   3901,
+   "2026-12-17 20:39"
   ],
   "CNF-GRU-2": [
    583,
@@ -4074,8 +4074,8 @@
    "2026-12-09 18:22"
   ],
   "GIG-BWI-1": [
-   4197,
-   "2026-12-10 07:18"
+   3901,
+   "2026-12-17 20:39"
   ],
   "GRU-AEP-2": [
    1986,
@@ -4107,6 +4107,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 125,
+ "rodadas": 126,
  "vigilia_resumo": "2026-12-16"
 }
