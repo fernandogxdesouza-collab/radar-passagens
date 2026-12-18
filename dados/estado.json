@@ -1,5 +1,5 @@
 {
- "cursor": 150,
+ "cursor": 180,
  "ciclo": 6,
  "alertados": {
   "CNF-BSB": [
@@ -60,7 +60,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-mega-promo-latam-africa-do-sul-26-11-26",
   "https://www.melhoresdestinos.com.br/black-friday-2026-cruzeiros-caribe.html",
   "https://passageirodeprimeira.com/pink-hour-livelo-acumule-ate-21-pontos-por-real-gasto-na-insider-olympikus-e-mais-parceiros/",
   "https://passageirodeprimeira.com/receba-10-000-pontos-livelo-ao-assinar-o-clube-mini-por-apenas-r-2490-por-mes/",
@@ -859,7 +858,8 @@
   "https://passageirodeprimeira.com/hilton-honors-da-10-000-pontos-bonus-a-cada-cinco-estadias/",
   "https://passageirodeprimeira.com/reveillon-copacabana-hoteis-para-quem-ainda-nao-decidiu-onde-passar-virada/",
   "https://www.fly4free.com/flight-deals/europe/cheap-flights-from-paris-to-reunion-e499/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-korea-e523/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-korea-e523/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bali-e576/"
  ],
  "promos": [
   {
@@ -2530,8 +2530,8 @@
    "2026-12-11 12:50"
   ],
   "GRU-BKK-2": [
-   8099,
-   "2026-12-17 16:02"
+   7205,
+   "2026-12-18 05:20"
   ],
   "GRU-FLL-1": [
    3460,
@@ -2546,8 +2546,8 @@
    "2026-12-15 00:53"
   ],
   "GRU-LAS-2": [
-   4680,
-   "2026-12-11 12:50"
+   4724,
+   "2026-12-18 05:20"
   ],
   "GRU-FLR-2": [
    5967,
@@ -2598,28 +2598,28 @@
    "2026-12-17 16:02"
   ],
   "GRU-DUB-2": [
-   4785,
-   "2026-12-11 12:50"
+   4951,
+   "2026-12-18 05:20"
   ],
   "GRU-MEL-2": [
    8255,
    "2026-12-12 00:44"
   ],
   "GRU-YYZ-2": [
-   3290,
-   "2026-12-11 07:00"
+   3240,
+   "2026-12-18 05:20"
   ],
   "GRU-YVR-2": [
    3417,
    "2026-12-15 07:12"
   ],
   "GRU-MRU-2": [
-   9675,
-   "2026-12-11 12:50"
+   9405,
+   "2026-12-18 05:20"
   ],
   "GRU-YUL-2": [
-   3145,
-   "2026-12-11 00:54"
+   3080,
+   "2026-12-18 05:20"
   ],
   "GRU-BOM-2": [
    6318,
@@ -2634,8 +2634,8 @@
    "2026-12-15 18:25"
   ],
   "GRU-PER-2": [
-   11563,
-   "2026-12-11 00:54"
+   11578,
+   "2026-12-18 05:20"
   ],
   "GRU-KIX-2": [
    7315,
@@ -2670,8 +2670,8 @@
    "2026-12-13 12:25"
   ],
   "GRU-YQB-2": [
-   3961,
-   "2026-12-11 00:54"
+   3956,
+   "2026-12-18 05:20"
   ],
   "GRU-ZQN-2": [
    8850,
@@ -2682,36 +2682,36 @@
    "2026-12-15 18:25"
   ],
   "GRU-LIH-2": [
-   9571,
-   "2026-12-11 07:00"
+   9328,
+   "2026-12-18 05:20"
   ],
   "GRU-LIM-2": [
    1936,
    "2026-12-14 13:02"
   ],
   "GRU-ANC-2": [
-   7805,
-   "2026-12-11 07:00"
+   7793,
+   "2026-12-18 05:20"
   ],
   "GRU-BOB-2": [
    34070,
    "2026-12-15 07:12"
   ],
   "GRU-CGK-2": [
-   8324,
-   "2026-12-11 07:00"
+   8314,
+   "2026-12-18 05:20"
   ],
   "GRU-PPT-2": [
    10649,
    "2026-12-15 00:53"
   ],
   "GRU-IPC-2": [
-   4758,
-   "2026-12-11 07:00"
+   4753,
+   "2026-12-18 05:20"
   ],
   "GRU-FAI-2": [
-   10328,
-   "2026-12-11 07:00"
+   10313,
+   "2026-12-18 05:20"
   ],
   "GRU-DUD-2": [
    21426,
@@ -2722,16 +2722,16 @@
    "2026-12-17 20:39"
   ],
   "GRU-USH-2": [
-   2830,
-   "2026-12-11 07:00"
+   3055,
+   "2026-12-18 05:20"
   ],
   "GRU-FTE-2": [
    2696,
    "2026-12-11 12:50"
   ],
   "GRU-SEZ-2": [
-   8539,
-   "2026-12-11 07:00"
+   8526,
+   "2026-12-18 05:20"
   ],
   "GRU-UBN-2": [
    14772,
@@ -4078,8 +4078,8 @@
    "2026-12-17 20:39"
   ],
   "GRU-AEP-2": [
-   1986,
-   "2026-12-11 12:50"
+   2070,
+   "2026-12-18 05:20"
   ],
   "GRU-AEP-3": [
    1901,
@@ -4104,9 +4104,13 @@
   "CNF-EWR-1": [
    5003,
    "2026-12-17 16:02"
+  ],
+  "GRU-SAW-2": [
+   5650,
+   "2026-12-18 05:20"
   ]
  },
  "promos_fila": [],
- "rodadas": 126,
+ "rodadas": 127,
  "vigilia_resumo": "2026-12-16"
 }
