@@ -1,5 +1,5 @@
 {
- "cursor": 210,
+ "cursor": 240,
  "ciclo": 6,
  "alertados": {
   "CNF-BSB": [
@@ -60,18 +60,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://passageirodeprimeira.com/dolar-em-queda-compre-dolar-r-040-mais-barato-na-primeira-conversao-com-acesso-ao-nomad-lounge/",
-  "https://passageirodeprimeira.com/livelo-oferece-ida-e-volta-para-lisboa-em-executiva-por-r-6-273-taxas/",
-  "https://passageirodeprimeira.com/resgate-produtos-shopping-azul-com-ate-80-desconto/",
-  "https://passageirodeprimeira.com/livelo-oferece-30-de-desconto-no-resgate-de-passagens-em-classe-executiva-4/",
-  "https://passageirodeprimeira.com/transfira-pontos-esfera-dinheiro-para-azul-milheiro-a-partir-de-r-1167/",
-  "https://passageirodeprimeira.com/voe-para-amsterdam-a-partir-de-52-393-milhas-latam-pass-taxas-o-trecho/",
-  "https://passageirodeprimeira.com/ultimos-dias-entre-no-grupo-paranaues-do-pp-pagando-apenas-r-1393-mes/",
-  "https://passageirodeprimeira.com/festival-pontos-livelo-ganhe-ate-16-pontos-por-real-gasto-centauro-mais-parceiros/",
-  "https://passageirodeprimeira.com/azul-oferece-ate-12-de-desconto-em-ingressos-disney-a-partir-de-4-dias/",
-  "https://passageirodeprimeira.com/dolar-em-queda-abra-sua-conta-revolut-e-ganhe-ate-r-300-de-cashback/",
-  "https://www.fly4free.com/flight-deals/europe/cheap-flights-from-greece-to-egypt-10-2/",
-  "https://www.fly4free.com/flight-deals/europe/bahamas-toronto-florida-trip/",
   "https://www.fly4free.com/flight-deals/europe/eurowings-launches-four-new-routes-from-germany-to-damascus-syria/",
   "https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-the-maldives-e508/",
   "https://www.fly4free.com/news/klm-launches-flights-from-amsterdam-to-sofia-and-shannon-and-adds-milan-malpensa/",
@@ -859,9 +847,27 @@
   "https://www.fly4free.com/flight-deals/europe/4-star-stylish-hotel-in-lisbon-e81/",
   "https://www.fly4free.com/flight-deals/europe/holiday-in-hurghada-from-prague-e381/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-boa-vista-e283-2/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-sri-lanka-e541/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-sri-lanka-e541/",
+  "https://passageirodeprimeira.com/ultimas-horas-cartao-latam-pass-itau-oferece-anuidade-gratis-com-meta-de-gastos-reduzida-e-ate-40-mil-pontos-bonus/",
+  "https://passageirodeprimeira.com/vai-viajar-no-natal-ou-ano-novo-garanta-10-off-no-estacionamento-da-estapar-no-aeroporto/",
+  "https://passageirodeprimeira.com/qatar-oferece-ate-40-avios-por-dolar-em-aluguel-de-carros-na-turo/",
+  "https://passageirodeprimeira.com/5-sugestoes-hoteis-gramado-para-curtir-natal-luz-com-ate-26-desconto/",
+  "https://passageirodeprimeira.com/termina-hoje-cartao-azul-itau-reduz-meta-de-gastos-para-zerar-anuidade-e-oferece-ate-40-mil-pontos-em-novas-adesoes/",
+  "https://passageirodeprimeira.com/hoteis-em-destinos-turisticos-a-partir-de-r-597-por-noite-para-duas-pessoas-na-azul-viagens/",
+  "https://passageirodeprimeira.com/veja-5-opcoes-resgate-com-5-000-pontos-campanha-adesao-revolut/",
+  "https://passageirodeprimeira.com/azul-oferece-ate-15-de-desconto-no-azul-pelo-mundo-com-pontos-dinheiro-cpm-a-partir-de-r-1356/",
+  "https://passageirodeprimeira.com/retrospectiva-2026-as-melhores-ofertas-de-transferencia-de-pontos-do-cartao/",
+  "https://passageirodeprimeira.com/hotel-da-universal-em-orlando-com-diarias-a-partir-de-r-711-ou-53-mil-pontos-azul/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-dhiffushi-e101-2/",
+  "https://www.fly4free.com/flight-deals/europe/emirates-flights-to-bangkok/"
  ],
  "promos": [
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Últimas horas! Cartão LATAM Pass Itaú oferece anuidade grátis com meta de gastos reduzida e até 40 mil pontos bônus",
+   "link": "https://passageirodeprimeira.com/ultimas-horas-cartao-latam-pass-itau-oferece-anuidade-gratis-com-meta-de-gastos-reduzida-e-ate-40-mil-pontos-bonus/",
+   "visto_em": "2026-12-18"
+  },
   {
    "fonte": "Melhores Destinos",
    "titulo": "Viaje no Carnaval 2027! Voos para a semana de folia a partir de R$ 366 ida e volta",
@@ -1095,15 +1101,9 @@
    "titulo": "Voe em dezembro! Cupom exclusivo de 10% OFF em voos na Gol – inclusive para semana de Natal e Ano Novo",
    "link": "https://www.melhoresdestinos.com.br/promocao/desconto-voos-dezembro-gol-10-off-cupom",
    "visto_em": "2026-12-11"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Jeri bom demais! Voos diretos para Jericoacoara a partir de R$ 707 ida e volta saindo de várias cidades",
-   "link": "https://www.melhoresdestinos.com.br/promocao/jeri-bom-demais-voos-diretos-jericoacoara-707",
-   "visto_em": "2026-12-11"
   }
  ],
- "falhas_seguidas": 0,
+ "falhas_seguidas": 1,
  "explorar": {
   "CNF-GIG-1": [
    635,
@@ -4111,6 +4111,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 128,
+ "rodadas": 129,
  "vigilia_resumo": "2026-12-16"
 }
