@@ -1,5 +1,5 @@
 {
- "cursor": 330,
+ "cursor": 360,
  "ciclo": 6,
  "alertados": {
   "GIG-CPT": [
@@ -12,12 +12,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-boa-vista-e283/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-south-east-asia-e438/",
-  "https://www.fly4free.com/flight-deals/europe/cheap-msc-cruise-e270/",
-  "https://passageirodeprimeira.com/smiles-tem-trecho-para-miami-a-partir-de-75-mil-milhas-taxas/",
-  "https://passageirodeprimeira.com/black-friday-all-signature-xp-planos-oferecem-ate-90-mil-pontos-reward-e-ate-27-off/",
-  "https://passageirodeprimeira.com/otimo-preco-voe-para-madri-a-partir-53-mil-pontos-azul-taxas/",
   "https://passageirodeprimeira.com/voe-para-barcelona-em-executiva-por-r-3-874-taxas-com-a-livelo/",
   "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-new-york-e90-3/",
   "https://www.fly4free.com/news/air-algerie-to-launch-warsaw-algiers-flights/",
@@ -811,7 +805,13 @@
   "https://www.fly4free.com/news/should-ryanair-be-worried%f0%9f%98%81-ikea-has-designed-a-jacket-that-could-replace-your-suitcase/",
   "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-porto-e53/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-seoul-p440-3/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-venice-e69/"
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-venice-e69/",
+  "https://passageirodeprimeira.com/american-airlines-faz-parceria-com-doordash-e-permite-acumular-milhas-aadvantage-em-pedidos-de-delivery/",
+  "https://passageirodeprimeira.com/asiana-airlines-realiza-ultimos-voos-e-encerra-38-anos-de-historia-antes-de-integracao-a-korean-air/",
+  "https://passageirodeprimeira.com/middle-east-airlines-celebra-chegada-primeiro-a330-900neo/",
+  "https://passageirodeprimeira.com/star-alliance-inaugura-sala-vip-em-seul/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-mumbai-e385/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-toronto-e489/"
  ],
  "promos": [
   {
@@ -1055,7 +1055,7 @@
    "visto_em": "2026-12-12"
   }
  ],
- "falhas_seguidas": 0,
+ "falhas_seguidas": 1,
  "explorar": {
   "CNF-GIG-1": [
    635,
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 132,
+ "rodadas": 133,
  "vigilia_resumo": "2026-12-19"
 }
