@@ -1,5 +1,5 @@
 {
- "cursor": 390,
+ "cursor": 420,
  "ciclo": 6,
  "alertados": {
   "GIG-CPT": [
@@ -12,15 +12,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-new-york-e90-3/",
-  "https://www.fly4free.com/news/air-algerie-to-launch-warsaw-algiers-flights/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-dusseldorf-to-san-francisco-e375/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-penang-e497/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-zanzibar-e531-3/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-bangkok-p478-2/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-zanzibar-e40-3/",
-  "https://www.fly4free.com/flight-deals/europe/volotea-sale-across-spain/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-cancun-e533/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-cape-verde-e315/",
   "https://passageirodeprimeira.com/ultimo-dia-para-garantir-seu-ingresso-para-a-expomilhas-2027-com-25-off/",
   "https://passageirodeprimeira.com/ihg-rewards-oferece-ate-100-de-bonus-na-compra-de-pontos-18/",
@@ -811,9 +802,24 @@
   "https://passageirodeprimeira.com/star-alliance-inaugura-sala-vip-em-seul/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-mumbai-e385/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-toronto-e489/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bangkok-e570/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bangkok-e570/",
+  "https://passageirodeprimeira.com/smiles-tem-passagens-aereas-a-partir-de-5-900-milhas-taxas/",
+  "https://passageirodeprimeira.com/ultimo-dia-receba-ate-382-000-pontos-assinar-clube-livelo-premium-milheiro-a-partir-r-2455/",
+  "https://passageirodeprimeira.com/como-calcular-o-valor-de-uma-transferencia-bonificada/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-prague-tirana-to-new-york-e510/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seychelles-e515/",
+  "https://www.fly4free.com/flight-deals/europe/5-star-hilton-hotel-in-prague-e70/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-cambodia-e528/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-mumbai-e491/",
+  "https://www.fly4free.com/flight-deals/europe/flights-europe-to-sri-lanka-e529/"
  ],
  "promos": [
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Smiles tem passagens aéreas a partir de 5.900 milhas + taxas",
+   "link": "https://passageirodeprimeira.com/smiles-tem-passagens-aereas-a-partir-de-5-900-milhas-taxas/",
+   "visto_em": "2026-12-20"
+  },
   {
    "fonte": "Fly4free",
    "titulo": "Exotic combination of flights 😎 🌴 2-in-1 flights from many European cities to Cape Verde & Recife, Brazil from €575",
@@ -1047,15 +1053,9 @@
    "titulo": "12/12 na LATAM! Passagens em Classe Executiva para África do Sul a partir de R$ 6.383 o trecho",
    "link": "https://passageirodeprimeira.com/12-12-na-latam-passagens-em-classe-executiva-para-africa-do-sul-a-partir-de-r-6-383/",
    "visto_em": "2026-12-12"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Último dia para ganhar até 80.000 pontos bônus ao pedir o seu cartão Azul Itaú",
-   "link": "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-ate-80-000-pontos-bonus-ao-pedir-o-seu-cartao-azul-itau/",
-   "visto_em": "2026-12-12"
   }
  ],
- "falhas_seguidas": 2,
+ "falhas_seguidas": 3,
  "explorar": {
   "CNF-GIG-1": [
    635,
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 134,
+ "rodadas": 135,
  "vigilia_resumo": "2026-12-19"
 }
