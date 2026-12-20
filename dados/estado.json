@@ -1,5 +1,5 @@
 {
- "cursor": 420,
+ "cursor": 450,
  "ciclo": 6,
  "alertados": {
   "GIG-CPT": [
@@ -12,20 +12,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-cape-verde-e315/",
-  "https://passageirodeprimeira.com/ultimo-dia-para-garantir-seu-ingresso-para-a-expomilhas-2027-com-25-off/",
-  "https://passageirodeprimeira.com/ihg-rewards-oferece-ate-100-de-bonus-na-compra-de-pontos-18/",
-  "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-25-de-bonus-nas-transferencias-de-pontos-dos-cartoes-para-o-latam-pass/",
-  "https://passageirodeprimeira.com/bradesco-apresenta-nova-ambientacao-do-fast-pass-no-aeroporto-de-congonhas/",
-  "https://www.fly4free.com/news/chargeback-insurance-or-insolvency-claim-how-to-recover-your-money-after-an-airline-bankruptcy/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-budapest-e43/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-korea-e510/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-cancun-p435-2/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-male-e57/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-to-abu-dhabi-and-sri-lanka-e536/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-kuala-lumpur-e469/",
-  "https://passageirodeprimeira.com/compre-milhas-aadvantage-com-ate-50-desconto/",
-  "https://passageirodeprimeira.com/diarias-com-cafe-da-manha-no-the-westin-porto-de-galinhas-com-desconto-na-black-friday-marriott/",
   "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-ate-100-000-milhas-bonus-ao-pedir-o-cartao-latam-pass-itau/",
   "https://passageirodeprimeira.com/ate-amanha-compre-dolar-r-040-mais-barato-primeira-conversao-acesso-nomad-lounge/",
   "https://passageirodeprimeira.com/aeroporto-de-zurique-cadeiras-de-rodas-autonomas/",
@@ -811,7 +797,21 @@
   "https://www.fly4free.com/flight-deals/europe/5-star-hilton-hotel-in-prague-e70/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-cambodia-e528/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-mumbai-e491/",
-  "https://www.fly4free.com/flight-deals/europe/flights-europe-to-sri-lanka-e529/"
+  "https://www.fly4free.com/flight-deals/europe/flights-europe-to-sri-lanka-e529/",
+  "https://passageirodeprimeira.com/iberia-revela-menu-de-natal-com-ate-100-mil-avios-em-fatias-de-roscon/",
+  "https://passageirodeprimeira.com/united-airlines-estreara-airbus-a321-coastliner-voos-transcontinentais-janeiro/",
+  "https://passageirodeprimeira.com/turkish-airlines-inaugura-nova-sala-vip-no-aeroporto-de-hong-kong/",
+  "https://passageirodeprimeira.com/united-apresenta-jato-regional-com-primeira-classe-e-armario-exclusivo-para-malas/",
+  "https://passageirodeprimeira.com/hoteis-para-colocar-sua-lista-de-desejos-2027/",
+  "https://passageirodeprimeira.com/planejando-a-proxima-viagem-veja-sugestoes-de-resgate-para-aruba-toquio-e-muito-mais/",
+  "https://passageirodeprimeira.com/emita-um-trecho-para-salvador-com-ate-18-mil-pontos-azul-na-primeira-conversao-ao-abrir-uma-conta-na-nomad/",
+  "https://www.fly4free.com/flight-deals/europe/british-airways-flights-from-london-to-saint-lucia-p527/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-vancouver-e459/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-astana-e374/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-cancun-p413/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-lisbon-e64-2/",
+  "https://www.fly4free.com/flight-deals/europe/holiday-in-gran-canaria-from-germany-austria/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-phuket-e63/"
  ],
  "promos": [
   {
@@ -1055,7 +1055,7 @@
    "visto_em": "2026-12-12"
   }
  ],
- "falhas_seguidas": 3,
+ "falhas_seguidas": 4,
  "explorar": {
   "CNF-GIG-1": [
    635,
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 135,
+ "rodadas": 136,
  "vigilia_resumo": "2026-12-19"
 }
