@@ -70758,3 +70758,6 @@ coletado_em,origem,destino,ida,volta,preco,cia,paradas,fonte,faixa_baixa,faixa_a
 2026-12-19 15:31,GIG,KZN,2026-12-24,2026-12-27,16487,Emirates e flydubai,1,explorar,,,Cazã,Ásia,economica,iv
 2026-12-19 15:31,GIG,WKJ,2026-12-24,2026-12-27,30289,Lufthansa e ANA,2,explorar,,,Wakkanai,Ásia,economica,iv
 2026-12-19 15:31,GIG,SEA,2027-01-28,2027-02-01,3723,American,2,google,6600,11500,Seattle,América do Norte,economica,iv
+2026-12-21 05:58,GIG,CTG,2027-04-30,2027-05-04,2680,Avianca,1,google,2550,4550,,,economica,iv
+2026-12-21 05:58,GIG,MCO,2027-05-02,2027-05-12,3649,American,2,google,2550,3300,,,economica,iv
+2026-12-21 05:58,GIG,JFK,2027-05-03,2027-05-06,3281,Gol + Avianca,2,google,4100,5400,,,economica,iv

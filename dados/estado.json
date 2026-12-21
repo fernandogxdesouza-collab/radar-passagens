@@ -1,20 +1,17 @@
 {
- "cursor": 450,
+ "cursor": 480,
  "ciclo": 6,
  "alertados": {
-  "GIG-CPT": [
-   5204,
-   "2026-12-16"
-  ],
   "GIG-SEA": [
    3723,
    "2026-12-19"
+  ],
+  "GIG-JFK": [
+   3281,
+   "2026-12-21"
   ]
  },
  "feeds_vistos": [
-  "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-ate-100-000-milhas-bonus-ao-pedir-o-cartao-latam-pass-itau/",
-  "https://passageirodeprimeira.com/ate-amanha-compre-dolar-r-040-mais-barato-primeira-conversao-acesso-nomad-lounge/",
-  "https://passageirodeprimeira.com/aeroporto-de-zurique-cadeiras-de-rodas-autonomas/",
   "https://www.fly4free.com/flight-deals/europe/holiday-in-hurghada-from-warsaw-e415/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-the-philippines-e509/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-zanzibar-e559/",
@@ -811,7 +808,10 @@
   "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-cancun-p413/",
   "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-lisbon-e64-2/",
   "https://www.fly4free.com/flight-deals/europe/holiday-in-gran-canaria-from-germany-austria/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-phuket-e63/"
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-phuket-e63/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-asia-e468/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-seattle-p398/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-prague-bucharest-to-abu-dhabi-and-sri-lanka-e572/"
  ],
  "promos": [
   {
@@ -1055,7 +1055,7 @@
    "visto_em": "2026-12-12"
   }
  ],
- "falhas_seguidas": 4,
+ "falhas_seguidas": 0,
  "explorar": {
   "CNF-GIG-1": [
    635,
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 136,
+ "rodadas": 137,
  "vigilia_resumo": "2026-12-19"
 }
