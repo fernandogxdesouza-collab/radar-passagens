@@ -1,5 +1,5 @@
 {
- "cursor": 540,
+ "cursor": 570,
  "ciclo": 6,
  "alertados": {
   "GIG-SEA": [
@@ -12,31 +12,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://www.melhoresdestinos.com.br/promocao/cyber-monday-rentcars-10-off-carro",
-  "https://www.melhoresdestinos.com.br/promocao/foz-do-iguacu-black-friday-passagens-aereas-469",
-  "https://www.melhoresdestinos.com.br/cyber-monday-2026-ofertas-tempo-de-aproveitar.html",
-  "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-nacionais-cyber-monday-30-11-26",
-  "https://www.melhoresdestinos.com.br/promocao/cyber-monday-atracoes-oceanic-balneario-camboriu-30-11-26",
-  "https://www.melhoresdestinos.com.br/promocao/termina-hoje-ingressos-para-o-zoo-sp-e-simba-safari-30nov26",
-  "https://www.melhoresdestinos.com.br/promocao/termina-hoje-latam-friday-voos-argentina-chile-1368",
-  "https://www.melhoresdestinos.com.br/cyber-monday-2026-resorts-caribe.html",
-  "https://www.melhoresdestinos.com.br/promocao/vai-acabar-black-friday-da-tap-30nov26",
-  "https://passageirodeprimeira.com/abra-sua-conta-global-revolut-ganhe-ate-r-300-cashback/",
-  "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-25-de-desconto-nos-resgates-de-passagens-com-pontos-dinheiro-2/",
-  "https://passageirodeprimeira.com/ultimo-dia-para-comprar-pontos-livelo-com-566-de-desconto-milheiro-a-partir-de-r-2947/",
-  "https://passageirodeprimeira.com/ganhe-15-pontos-mastercard-surpreenda-gratuitamente/",
-  "https://passageirodeprimeira.com/ultimo-dia-ganhe-60-mil-pontos-bonus-na-assinatura-ou-atualizacao-do-clube-esfera/",
-  "https://passageirodeprimeira.com/somente-hoje-shopping-smiles-oferece-ate-26-milhas-por-real-gasto-em-diferentes-parceiros/",
-  "https://passageirodeprimeira.com/fortaleza-para-lisboa-na-classe-executiva-a-partir-de-143-mil-milhas-latam-pass-taxas/",
-  "https://passageirodeprimeira.com/ultimo-dia-aproveitar-cupons-ate-30-off-reservas-pacotes-hoteis-carros-azul-viagens/",
-  "https://passageirodeprimeira.com/ainda-da-tempo-de-resgatar-passagens-na-smiles-a-partir-de-apenas-3-500-milhas/",
-  "https://passageirodeprimeira.com/cyber-monday-ganhe-ate-80-000-pontos-bonus-ao-pedir-o-seu-cartao-azul-itau/",
-  "https://passageirodeprimeira.com/latam-embraer-e195-e2-por-dentro/",
-  "https://passageirodeprimeira.com/azul-oferece-passagens-nacionais-a-partir-de-3-250-pontos-taxas/",
-  "https://passageirodeprimeira.com/prorrogado-reserve-sua-estadia-hoteis-com-usando-cupom-pp-10-off/",
-  "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-ate-55-mil-milhas-bonus-solicitando-o-cartao-gol-smiles/",
-  "https://www.fly4free.com/flight-deals/europe/from-vienna-to-cape-town-e455/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-porto-editory/",
   "https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-beijing-p327/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-athens-to-kuala-lumpur-2/",
   "https://passageirodeprimeira.com/termina-hoje-compre-dolar-r-040-mais-barato-na-primeira-conversao-com-acesso-ao-nomad-lounge/",
@@ -811,9 +786,52 @@
   "https://passageirodeprimeira.com/aproveite-ferias-verao-porto-de-galinhas-com-ate-41-desconto-hoteis-com/",
   "https://www.fly4free.com/flight-deals/europe/direct-flights-from-berlin-to-kuuasamo-e105/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-vilnius-to-bali-e679/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-kuala-lumpur-e515/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-kuala-lumpur-e515/",
+  "https://passageirodeprimeira.com/banco-do-brasil-nova-sala-vip-aeroporto-de-brasilia-2027/",
+  "https://passageirodeprimeira.com/american-airlines-libera-resgate-de-voos-da-porter-airlines-com-milhas-aadvantage/",
+  "https://passageirodeprimeira.com/organize-a-casa-e-acumule-pontos-portoplus/",
+  "https://passageirodeprimeira.com/cartao-latam-pass-itau-oferece-o-dobro-de-milhas-para-compras-internacionais/",
+  "https://passageirodeprimeira.com/receba-ate-us-100-de-cashback-nas-primeiras-conversoes-ao-abrir-sua-conta-nomad/",
+  "https://passageirodeprimeira.com/malas-de-bordo-a-partir-de-r-170-na-amazon/",
+  "https://passageirodeprimeira.com/prorrogado-cliente-nubank-ultravioleta-ativar-modo-latam-pass-ganhar-35-bonus-1a-transferencia/",
+  "https://passageirodeprimeira.com/como-acumular-pontos-esfera-nas-suas-compras-do-fim-de-ano/",
+  "https://passageirodeprimeira.com/retrospectiva-2026-as-melhores-promocoes-de-compra-de-pontos-e-milhas/",
+  "https://passageirodeprimeira.com/site-todo-mercado-livre-oferece-cupom-de-ate-r-40-de-desconto-em-compras/",
+  "https://passageirodeprimeira.com/gere-dolar-a-r-290-com-os-pontos-livelo-da-campanha-do-arq/",
+  "https://passageirodeprimeira.com/lufthansa-oferece-60-de-bonus-na-compra-de-milhas-emita-a-executiva-latam-pelo-milesmore/",
+  "https://passageirodeprimeira.com/dica-para-economizar-nos-eua-gift-cards-com-cashback-em-dolar/",
+  "https://passageirodeprimeira.com/ultimo-dia-turbinar-seu-acumulo-pontos-festival-de-pontos-assinar-clube-livelo/",
+  "https://passageirodeprimeira.com/grupo-lufthansa-renova-parceria-terminal-btg-pactual-clientes-primeira-classe/",
+  "https://passageirodeprimeira.com/como-aproveitar-promocoes-de-compra-de-milhas-para-emitir-passagens/",
+  "https://www.fly4free.com/flight-deals/europe/italy-to-kenya-e449/",
+  "https://www.fly4free.com/flight-deals/europe/round-the-world-trip-from-berlin-for-e1218/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-dubai-e271/",
+  "https://www.fly4free.com/flight-deals/europe/cruise-msc-euribia-e218/",
+  "https://www.fly4free.com/flight-deals/europe/wizz-air-adds-six-routes-from-chisinau/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-dusseldorf-to-san-francisco/",
+  "https://www.fly4free.com/flight-deals/europe/business-class-london-bangkok/",
+  "https://www.fly4free.com/flight-deals/europe/cheap-5-star-hotel-in-paris/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-australia-e665/"
  ],
  "promos": [
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Prorrogado! Cliente Nubank Ultravioleta pode ativar o Modo LATAM Pass e ganhar 35% de bônus na 1ª transferência",
+   "link": "https://passageirodeprimeira.com/prorrogado-cliente-nubank-ultravioleta-ativar-modo-latam-pass-ganhar-35-bonus-1a-transferencia/",
+   "visto_em": "2026-12-22"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Lufthansa oferece 60% de bônus na compra de milhas: emita a Executiva LATAM pelo Miles&More",
+   "link": "https://passageirodeprimeira.com/lufthansa-oferece-60-de-bonus-na-compra-de-milhas-emita-a-executiva-latam-pelo-milesmore/",
+   "visto_em": "2026-12-22"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Como aproveitar promoções de compra de milhas para emitir passagens?",
+   "link": "https://passageirodeprimeira.com/como-aproveitar-promocoes-de-compra-de-milhas-para-emitir-passagens/",
+   "visto_em": "2026-12-22"
+  },
   {
    "fonte": "Passageiro de Primeira",
    "titulo": "Retrospectiva 2026! As melhores passagens dos Grupos de Alerta do PP publicadas no site",
@@ -1035,24 +1053,6 @@
    "titulo": "Azul Fidelidade e PicPay anunciam parceria com até 100% de bônus na transferência de cashback em pontos",
    "link": "https://passageirodeprimeira.com/azul-fidelidade-e-picpay-anunciam-parceria-com-ate-100-de-bonus-na-transferencia-de-cashback-em-pontos/",
    "visto_em": "2026-12-14"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Último dia! Nomad oferece bônus de até 45 mil milhas Smiles para novos clientes",
-   "link": "https://passageirodeprimeira.com/ultimo-dia-nomad-oferece-bonus-de-ate-45-mil-milhas-smiles-para-novos-clientes/",
-   "visto_em": "2026-12-14"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "20 excelentes promoções de passagens, pacotes, hotéis, ingressos e muito mais para você aproveitar hoje!",
-   "link": "https://www.melhoresdestinos.com.br/promocao/20-excelentes-promocoes-de-passagens-pacotes-hoteis-ingressos-e-muito-mais-para-voce-aproveitar-hoje",
-   "visto_em": "2026-12-14"
-  },
-  {
-   "fonte": "Fly4free",
-   "titulo": "Collection of cheap flights from many European cities to Fortaleza, Brazil 😎 🍹 from €486",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-fortaleza-e486-2/",
-   "visto_em": "2026-12-13"
   }
  ],
  "falhas_seguidas": 0,
@@ -2186,12 +2186,12 @@
    "2026-12-18 15:57"
   ],
   "GIG-LIS-2": [
-   5107,
-   "2026-12-18 15:57"
+   4594,
+   "2026-12-22 17:26"
   ],
   "GIG-CDG-2": [
-   5535,
-   "2026-12-11 12:50"
+   5473,
+   "2026-12-22 17:26"
   ],
   "GIG-LGW-2": [
    4817,
@@ -2242,8 +2242,8 @@
    "2026-12-15 07:12"
   ],
   "GIG-HND-2": [
-   7357,
-   "2026-12-11 07:00"
+   7400,
+   "2026-12-22 17:26"
   ],
   "GIG-BKK-2": [
    7981,
@@ -2270,8 +2270,8 @@
    "2026-12-18 15:57"
   ],
   "GIG-BOS-2": [
-   2791,
-   "2026-12-11 12:50"
+   2795,
+   "2026-12-22 17:26"
   ],
   "GIG-MIA-2": [
    4852,
@@ -3278,8 +3278,8 @@
    "2026-12-12 12:20"
   ],
   "GIG-SEA-2": [
-   5615,
-   "2026-12-12 12:20"
+   3720,
+   "2026-12-22 17:26"
   ],
   "GIG-CPT-2": [
    5204,
@@ -3406,8 +3406,8 @@
    "2026-12-11 12:50"
   ],
   "GIG-BOB-2": [
-   33800,
-   "2026-12-15 18:25"
+   13626,
+   "2026-12-22 17:26"
   ],
   "GIG-CGK-2": [
    8590,
@@ -3594,12 +3594,12 @@
    "2026-12-12 18:23"
   ],
   "GIG-SAN-3": [
-   5268,
-   "2026-12-12 18:23"
+   4714,
+   "2026-12-22 17:26"
   ],
   "GIG-SEA-3": [
-   5532,
-   "2026-12-17 20:39"
+   3720,
+   "2026-12-22 17:26"
   ],
   "GIG-CPT-3": [
    5189,
@@ -3818,16 +3818,16 @@
    "2026-12-09 18:22"
   ],
   "GIG-GPS-2": [
-   6297,
-   "2026-12-10 07:18"
+   25792,
+   "2026-12-22 17:26"
   ],
   "GIG-ORY-3": [
    5732,
    "2026-12-02 13:32"
   ],
   "GIG-IAD-2": [
-   4197,
-   "2026-12-10 18:34"
+   2947,
+   "2026-12-22 17:26"
   ],
   "CNF-HND-1": [
    10133,
@@ -3850,8 +3850,8 @@
    "2026-11-28 00:07"
   ],
   "GIG-IAD-3": [
-   3842,
-   "2026-12-19 04:57"
+   2965,
+   "2026-12-22 17:26"
   ],
   "GIG-LHR-2": [
    4522,
@@ -3870,8 +3870,8 @@
    "2026-12-14 07:30"
   ],
   "GIG-IPC-3": [
-   18506,
-   "2026-12-19 04:57"
+   13818,
+   "2026-12-22 17:26"
   ],
   "GRU-JFK-2": [
    3980,
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 139,
+ "rodadas": 140,
  "vigilia_resumo": "2026-12-22"
 }
