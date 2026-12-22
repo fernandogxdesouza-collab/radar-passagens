@@ -1,5 +1,5 @@
 {
- "cursor": 510,
+ "cursor": 540,
  "ciclo": 6,
  "alertados": {
   "GIG-SEA": [
@@ -12,10 +12,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://www.fly4free.com/flight-deals/europe/trip-mumbai-maldives-from-vienna/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-prague-e54-5/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-the-maldives-e518/",
-  "https://www.melhoresdestinos.com.br/cyber-monday-2026-resorts-all-inclusive.html",
   "https://www.melhoresdestinos.com.br/promocao/cyber-monday-rentcars-10-off-carro",
   "https://www.melhoresdestinos.com.br/promocao/foz-do-iguacu-black-friday-passagens-aereas-469",
   "https://www.melhoresdestinos.com.br/cyber-monday-2026-ofertas-tempo-de-aproveitar.html",
@@ -811,7 +807,11 @@
   "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-barcelona-e73/",
   "https://www.fly4free.com/flight-deals/europe/wizz-air-adds-six-routes-from-bulgaria/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-thailand-p394/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-e444/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-e444/",
+  "https://passageirodeprimeira.com/aproveite-ferias-verao-porto-de-galinhas-com-ate-41-desconto-hoteis-com/",
+  "https://www.fly4free.com/flight-deals/europe/direct-flights-from-berlin-to-kuuasamo-e105/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-vilnius-to-bali-e679/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-kuala-lumpur-e515/"
  ],
  "promos": [
   {
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 138,
+ "rodadas": 139,
  "vigilia_resumo": "2026-12-21"
 }

@@ -70831,3 +70831,4 @@ coletado_em,origem,destino,ida,volta,preco,cia,paradas,fonte,faixa_baixa,faixa_a
 2026-12-21 19:05,CNF,KZN,2026-12-24,2027-01-06,22631,"Azul, Emirates e flydubai",2,explorar,,,Cazã,Ásia,economica,iv
 2026-12-21 19:05,CNF,GPS,2026-12-24,2027-01-06,6560,LATAM,3,explorar,,,Ilha de Baltra,América do Sul,economica,iv
 2026-12-21 19:05,CNF,WKJ,2026-12-24,2027-01-06,40856,"Air Canada, Gol, LATAM, Lufthansa e ANA",3,explorar,,,Wakkanai,Ásia,economica,iv
+2026-12-22 05:57,GRU,BOG,2027-06-01,2027-06-05,3774,Aerolineas Argentinas,1,google,2550,3250,,,economica,iv
