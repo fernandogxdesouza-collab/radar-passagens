@@ -1,5 +1,5 @@
 {
- "cursor": 12,
+ "cursor": 42,
  "ciclo": 7,
  "alertados": {
   "GIG-SEA": [
@@ -12,32 +12,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-the-bahamas-e550/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-laos-cambodia-e527/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-cape-town-e427/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-australia-e662/",
-  "https://passageirodeprimeira.com/latam-pass-oferece-25-bonus-transferencias-pontos-sicredi/",
-  "https://passageirodeprimeira.com/disney-wish-economize-mais-r-2-mil-reservando-azul-viagens/",
-  "https://passageirodeprimeira.com/travel-tuesday-iberia-ainda-tem-passagens-a-partir-de-e-18-por-trecho/",
-  "https://passageirodeprimeira.com/livelo-lanca-espaco-exclusivo-para-clientes-the-platinum-card-do-bradesco/",
-  "https://passageirodeprimeira.com/gere-euro-a-partir-de-r-389-ao-assinar-o-all-signature-xp/",
-  "https://passageirodeprimeira.com/data-unica-sao-paulo-para-punta-del-este-a-partir-7-mil-pontos-azul-taxas/",
-  "https://passageirodeprimeira.com/aproveite-50-off-no-universo-aadvantage/",
-  "https://passageirodeprimeira.com/flying-blue-oferece-descontos-de-ate-50-para-resgates-em-destinos-selecionados-incluindo-sao-paulo/",
-  "https://passageirodeprimeira.com/ultimo-dia-reservar-estadias-hoteis-com-usando-cupom-pp-10-off/",
-  "https://passageirodeprimeira.com/premio-2026-programas-de-fidelidade/",
-  "https://passageirodeprimeira.com/latam-tera-series-da-apple-tv-a-bordo-de-todas-as-aeronaves-a-partir-de-dezembro/",
-  "https://www.fly4free.com/flight-deals/europe/trip-from-prague-vienna-to-south-east-asia-e659/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-amsterdam-e60/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-sri-lanka-e496/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-mombasa-zanzibar-e335/",
-  "https://www.fly4free.com/news/airline-bankruptcies-in-2026-which-carriers-have-stopped-flying-and-how-passengers-can-protect-their-money/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-barcelona-e71/",
-  "https://passageirodeprimeira.com/tap-lanca-funcao-para-pedir-refeicoes-pelo-aplicativo-durante-o-voo/",
-  "https://passageirodeprimeira.com/hilton-e-latam-pass-anunciam-parceria-e-liberam-conversao-de-pontos-em-milhas/",
-  "https://passageirodeprimeira.com/flying-blue-oferece-ate-45-desconto-na-compra-de-milhas/",
-  "https://passageirodeprimeira.com/entre-no-nosso-canal-gratuito-no-whatsapp-e-saiba-tudo-que-acontece-no-mundo-das-milhas/",
-  "https://passageirodeprimeira.com/ganhe-ate-1-000-pontos-esfera-google-pay-confira-como-participar/",
   "https://passageirodeprimeira.com/bradesco-divulga-a-anuidade-da-versao-em-metal-do-amex-the-platinum-card/",
   "https://passageirodeprimeira.com/virgin-atlantic-oferece-ate-80-bonus-na-compra-de-pontos/",
   "https://passageirodeprimeira.com/classe-executiva-para-destinos-na-franca-a-partir-de-63-mil-milhas-flying-blue/",
@@ -811,9 +785,47 @@
   "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-kenya-e427/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-london-amsterdam-to-bali-e583/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-spain-to-usa-e325/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-seville-e80/"
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-seville-e80/",
+  "https://passageirodeprimeira.com/visa-infinite-garante-3-meses-extras-no-plano-anual-da-bodytech/",
+  "https://passageirodeprimeira.com/peca-seu-cartao-azul-itau-com-ate-40-000-pontos-na-adesao-e-ate-525-milhas-por-dolar-gasto-4/",
+  "https://passageirodeprimeira.com/all-accor-comeca-a-creditar-o-bonus-de-5-000-pontos-da-campanha-de-hospedagem-sem-estadia-minima/",
+  "https://passageirodeprimeira.com/amae-lounge-inaugura-nova-sala-vip-no-embarque-domestico-do-aeroporto-de-florianopolis/",
+  "https://passageirodeprimeira.com/executiva-a-american-airlines-para-miami-a-partir-de-166-mil-milhas-smiles-taxas/",
+  "https://passageirodeprimeira.com/shopping-latam-pass-oferece-ate-10-milhas-por-real-gasto-na-magalu/",
+  "https://passageirodeprimeira.com/clube-livelo-essencial-tem-milheiro-a-partir-de-r-2155-ganhe-25-mil-pontos-em-1-ano/",
+  "https://passageirodeprimeira.com/novo-teto-de-pontos-qualificaveis-para-servicos-terrestres-do-latam-pass-comeca-em-janeiro/",
+  "https://passageirodeprimeira.com/mercado-livre-oferece-cupom-de-ate-10-de-desconto-em-compras/",
+  "https://passageirodeprimeira.com/mastercard-platinum-deixa-de-oferecer-tres-beneficios-em-2027/",
+  "https://passageirodeprimeira.com/termina-18h-receba-ate-375-000-pontos-ao-assinar-o-clube-livelo-cpm-a-partir-de-r-2245/",
+  "https://passageirodeprimeira.com/voo-do-papai-noel-pode-ser-visto-ao-vivo-no-flightradar24/",
+  "https://passageirodeprimeira.com/muito-barato-voe-para-a-cidade-do-cabo-a-partir-de-73-mil-milhas-smiles-taxas/",
+  "https://passageirodeprimeira.com/cartoes-de-credito-4-pontos-ou-mais-por-dolar-gasto/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-new-york-toronto-e335/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-e385/",
+  "https://www.fly4free.com/flight-deals/europe/british-airways-direct-flights-from-london-to-saint-lucia-antigua-and-barbuda-p449/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-vienna-e54-5/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-hurghada-dubai-e178/",
+  "https://www.fly4free.com/flight-deals/europe/ryanair-launches-direct-flights-from-krakow-to-karpathos/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-costa-brava-e50-2/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-new-zealand-e651/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-atlanta-p426/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-venice-e69-2/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-kazakhstan-e376/",
+  "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-germany-austria-to-south-east-asia-e556/"
  ],
  "promos": [
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "ALL Accor começa a creditar o bônus de 5.000 pontos da campanha de hospedagem sem estadia mínima",
+   "link": "https://passageirodeprimeira.com/all-accor-comeca-a-creditar-o-bonus-de-5-000-pontos-da-campanha-de-hospedagem-sem-estadia-minima/",
+   "visto_em": "2026-12-23"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Executiva da American Airlines para Miami a partir de 166 mil milhas Smiles + taxas",
+   "link": "https://passageirodeprimeira.com/executiva-a-american-airlines-para-miami-a-partir-de-166-mil-milhas-smiles-taxas/",
+   "visto_em": "2026-12-23"
+  },
   {
    "fonte": "Passageiro de Primeira",
    "titulo": "Prorrogado! Cliente Nubank Ultravioleta pode ativar o Modo LATAM Pass e ganhar 35% de bônus na 1ª transferência",
@@ -1041,21 +1053,9 @@
    "titulo": "Brazilian Summer 😎 🍹 Flights from many European cities to Sao Paulo from €565",
    "link": "https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-sao-paulo-e565/",
    "visto_em": "2026-12-14"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Até 15h! Livelo oferece 55% de desconto na compra de pontos + 10% de bônus – milheiro a partir de R$ 28,06",
-   "link": "https://passageirodeprimeira.com/ate-15h-livelo-oferece-55-de-desconto-na-compra-de-pontos-10-de-bonus-milheiro-a-partir-de-r-2803/",
-   "visto_em": "2026-12-14"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Azul Fidelidade e PicPay anunciam parceria com até 100% de bônus na transferência de cashback em pontos",
-   "link": "https://passageirodeprimeira.com/azul-fidelidade-e-picpay-anunciam-parceria-com-ate-100-de-bonus-na-transferencia-de-cashback-em-pontos/",
-   "visto_em": "2026-12-14"
   }
  ],
- "falhas_seguidas": 1,
+ "falhas_seguidas": 2,
  "explorar": {
   "CNF-GIG-1": [
    635,
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 141,
+ "rodadas": 142,
  "vigilia_resumo": "2026-12-22"
 }
