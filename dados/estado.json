@@ -1,5 +1,5 @@
 {
- "cursor": 72,
+ "cursor": 102,
  "ciclo": 7,
  "alertados": {
   "GIG-SEA": [
@@ -12,8 +12,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-dubai-e47/",
-  "https://passageirodeprimeira.com/grupos-promo-gratuitos-whatsapp/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-osaka-e518/",
   "https://www.fly4free.com/flight-deals/europe/trip-from-europe-to-malaysia-e653/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-korea-taiwan-china-e530/",
@@ -811,7 +809,9 @@
   "https://passageirodeprimeira.com/emita-passagens-nacionais-na-latam-a-partir-de-3-613-milhas-taxas/",
   "https://passageirodeprimeira.com/muito-bom-abra-conta-global-revolut-ganhe-5-000-pontos-podem-virar-avios/",
   "https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-buenos-aires-p696/",
-  "https://www.fly4free.com/news/emirates-and-turkish-airlines-could-launch-flights-to-peru-in-2027/"
+  "https://www.fly4free.com/news/emirates-and-turkish-airlines-could-launch-flights-to-peru-in-2027/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-vietnam-p574-2/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-thailand-e571/"
  ],
  "promos": [
   {
@@ -1055,7 +1055,7 @@
    "visto_em": "2026-12-15"
   }
  ],
- "falhas_seguidas": 0,
+ "falhas_seguidas": 1,
  "explorar": {
   "CNF-GIG-1": [
    635,
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 143,
+ "rodadas": 144,
  "vigilia_resumo": "2026-12-22"
 }
