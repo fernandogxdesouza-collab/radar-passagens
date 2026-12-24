@@ -1,5 +1,5 @@
 {
- "cursor": 42,
+ "cursor": 72,
  "ciclo": 7,
  "alertados": {
   "GIG-SEA": [
@@ -12,20 +12,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://passageirodeprimeira.com/bradesco-divulga-a-anuidade-da-versao-em-metal-do-amex-the-platinum-card/",
-  "https://passageirodeprimeira.com/virgin-atlantic-oferece-ate-80-bonus-na-compra-de-pontos/",
-  "https://passageirodeprimeira.com/classe-executiva-para-destinos-na-franca-a-partir-de-63-mil-milhas-flying-blue/",
-  "https://passageirodeprimeira.com/assine-o-clube-azul-com-50-de-desconto-e-ate-100-de-bonus-na-1a-e-12a-mensalidade/",
-  "https://passageirodeprimeira.com/visa-vai-encerrar-o-concierge-nos-cartoes-platinum-signature-e-infinite/",
-  "https://passageirodeprimeira.com/5-sugestoes-de-voos-em-classe-executiva-a-partir-de-70-mil-milhas-smiles-saindo-do-sudeste/",
-  "https://passageirodeprimeira.com/novo-restaurante-no-antigo-espaco-do-paris-6-em-guarulhos-aceita-loungekey-e-priority-pass/",
-  "https://www.fly4free.com/flight-deals/europe/cyprus-moves-closer-to-joining-the-schengen-area/",
-  "https://www.fly4free.com/flight-deals/europe/trip-from-prague-vienna-to-india-andaman-islands-e581/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-to-new-york-e477/",
-  "https://www.fly4free.com/flight-deals/europe/china-extends-visa-free-entry-for-citizens-of-49-countries-until-the-end-of-2028/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-and-milan-to-malaysia-thailand-e422/",
-  "https://www.fly4free.com/flight-deals/europe/direct-flights-from-bucharest-to-the-maldives-e571/",
-  "https://www.fly4free.com/news/enter-air-to-open-new-bases-in-poland-and-spain-and-expand-its-fleet/",
   "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-dubai-e47/",
   "https://passageirodeprimeira.com/grupos-promo-gratuitos-whatsapp/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-osaka-e518/",
@@ -811,9 +797,59 @@
   "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-atlanta-p426/",
   "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-venice-e69-2/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-kazakhstan-e376/",
-  "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-germany-austria-to-south-east-asia-e556/"
+  "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-germany-austria-to-south-east-asia-e556/",
+  "https://www.melhoresdestinos.com.br/latam-panetone-a-bordo.html",
+  "https://www.melhoresdestinos.com.br/mis-rio-shows-terraco.html",
+  "https://www.melhoresdestinos.com.br/hotel-aeroporto-fortaleza.html",
+  "https://www.melhoresdestinos.com.br/taxa-turismo-rio-de-janeiro.html",
+  "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-orlando-23-12-26",
+  "https://www.melhoresdestinos.com.br/promocao/pacote-viagem-costa-sauipe-all-inclusive-23-12-26",
+  "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-chile-santiago-23-12-26",
+  "https://www.melhoresdestinos.com.br/regras-comida-bebida-aviao.html",
+  "https://www.melhoresdestinos.com.br/voo-papai-noel-flightradar.html",
+  "https://www.melhoresdestinos.com.br/promocao/super-oferta-dois-dias-no-beto-carrero-world-23dez26",
+  "https://passageirodeprimeira.com/emita-passagens-nacionais-na-latam-a-partir-de-3-613-milhas-taxas/",
+  "https://passageirodeprimeira.com/muito-bom-abra-conta-global-revolut-ganhe-5-000-pontos-podem-virar-avios/",
+  "https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-buenos-aires-p696/",
+  "https://www.fly4free.com/news/emirates-and-turkish-airlines-could-launch-flights-to-peru-in-2027/"
  ],
  "promos": [
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Delícia de Natal! Latam repete ação e dará 50 mil fatias de panetone aos passageiros amanhã e sexta",
+   "link": "https://www.melhoresdestinos.com.br/latam-panetone-a-bordo.html",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Férias na Disney 🎢 Passagens aéreas para Orlando ou Tampa a partir de R$ 2.756 ida e volta",
+   "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-orlando-23-12-26",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Costa do Sauipe All Inclusive! Pacotes com voos + resorts à beira-mar a partir de R$ 3.885 por pessoa com cupom",
+   "link": "https://www.melhoresdestinos.com.br/promocao/pacote-viagem-costa-sauipe-all-inclusive-23-12-26",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Chile 🇨🇱 Passagens aéreas para Santiago a partir de R$ 1.271 ida e volta",
+   "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-chile-santiago-23-12-26",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Feliz Natal! Veja como acompanhar o voo do Papai Noel no Flightradar24 a partir de hoje",
+   "link": "https://www.melhoresdestinos.com.br/voo-papai-noel-flightradar.html",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Emita passagens nacionais na LATAM a partir de 3.613 milhas + taxas",
+   "link": "https://passageirodeprimeira.com/emita-passagens-nacionais-na-latam-a-partir-de-3-613-milhas-taxas/",
+   "visto_em": "2026-12-24"
+  },
   {
    "fonte": "Passageiro de Primeira",
    "titulo": "ALL Accor começa a creditar o bônus de 5.000 pontos da campanha de hospedagem sem estadia mínima",
@@ -1017,45 +1053,9 @@
    "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de pontos do Porto Bank",
    "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-na-transferencia-de-pontos-do-porto-bank/",
    "visto_em": "2026-12-15"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Livelo oferece 20% de desconto em passagens para Recife e Fortaleza",
-   "link": "https://passageirodeprimeira.com/livelo-oferece-20-de-desconto-em-passagens-para-recife-e-fortaleza/",
-   "visto_em": "2026-12-15"
-  },
-  {
-   "fonte": "Fly4free",
-   "titulo": "🌴🌎 Cape Verde + Brazil in one trip! Two tropical destinations from Lisbon for €567",
-   "link": "https://www.fly4free.com/flight-deals/europe/trip-from-lisbon-to-cape-verde-and-recife-e567/",
-   "visto_em": "2026-12-15"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Resgate passagens para Madri e Londres com até 20% OFF na Livelo + 20% de pointsback na CVC",
-   "link": "https://passageirodeprimeira.com/resgate-passagens-madri-londres-ate-20-off-livelo-20-pointsback-cvc/",
-   "visto_em": "2026-12-15"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "É cliente Nubank Ultravioleta? Ative o Modo LATAM Pass e ganhe 35% de bônus na primeira transferência",
-   "link": "https://passageirodeprimeira.com/e-cliente-nubank-ultravioleta-ative-modo-latam-pass-ganhe-35-bonus-primeira-transferencia/",
-   "visto_em": "2026-12-14"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Ganhe até 100% de bônus ao fazer upgrade do Clube Azul – Milheiro a partir de R$ 15,48",
-   "link": "https://passageirodeprimeira.com/ganhe-ate-100-de-bonus-ao-fazer-upgrade-do-clube-azul-milheiro-a-partir-de-r-1548/",
-   "visto_em": "2026-12-14"
-  },
-  {
-   "fonte": "Fly4free",
-   "titulo": "Brazilian Summer 😎 🍹 Flights from many European cities to Sao Paulo from €565",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-sao-paulo-e565/",
-   "visto_em": "2026-12-14"
   }
  ],
- "falhas_seguidas": 2,
+ "falhas_seguidas": 0,
  "explorar": {
   "CNF-GIG-1": [
    635,
@@ -1258,8 +1258,8 @@
    "2026-12-16 06:09"
   ],
   "CNF-LIS-2": [
-   4606,
-   "2026-12-16 06:09"
+   3794,
+   "2026-12-23 21:24"
   ],
   "CNF-BOS-2": [
    4285,
@@ -1270,12 +1270,12 @@
    "2026-12-16 06:09"
   ],
   "CNF-CDG-2": [
-   5490,
-   "2026-12-11 07:00"
+   4628,
+   "2026-12-23 21:24"
   ],
   "CNF-LHR-2": [
-   5336,
-   "2026-12-11 07:00"
+   5417,
+   "2026-12-23 21:24"
   ],
   "CNF-JFK-2": [
    3942,
@@ -1286,8 +1286,8 @@
    "2026-12-12 18:23"
   ],
   "CNF-FCO-2": [
-   5393,
-   "2026-12-11 07:00"
+   4849,
+   "2026-12-23 21:24"
   ],
   "CNF-BCN-2": [
    4845,
@@ -1354,8 +1354,8 @@
    "2026-12-15 18:25"
   ],
   "CNF-PRG-2": [
-   6998,
-   "2026-12-11 07:00"
+   6910,
+   "2026-12-23 21:24"
   ],
   "CNF-MAD-2": [
    4700,
@@ -1374,16 +1374,16 @@
    "2026-12-14 13:02"
   ],
   "CNF-BUD-2": [
-   7484,
-   "2026-12-10 18:34"
+   7315,
+   "2026-12-23 21:24"
   ],
   "CNF-SAN-2": [
    5372,
    "2026-12-13 12:25"
   ],
   "CNF-SEA-2": [
-   6341,
-   "2026-12-13 18:15"
+   5617,
+   "2026-12-23 21:24"
   ],
   "CNF-CPT-2": [
    5188,
@@ -1394,8 +1394,8 @@
    "2026-12-13 12:25"
   ],
   "CNF-DUB-2": [
-   5876,
-   "2026-12-10 18:34"
+   5833,
+   "2026-12-23 21:24"
   ],
   "CNF-JTR-2": [
    8671,
@@ -1434,12 +1434,12 @@
    "2026-12-17 05:29"
   ],
   "CNF-GIG-2": [
-   659,
-   "2026-12-11 12:50"
+   535,
+   "2026-12-23 21:24"
   ],
   "CNF-EZE-2": [
-   2444,
-   "2026-12-12 06:39"
+   2016,
+   "2026-12-23 21:24"
   ],
   "CNF-PER-2": [
    11738,
@@ -1450,8 +1450,8 @@
    "2026-12-16 06:09"
   ],
   "CNF-YQB-2": [
-   11838,
-   "2026-12-17 05:29"
+   9744,
+   "2026-12-23 21:24"
   ],
   "CNF-ZQN-2": [
    23172,
@@ -1542,8 +1542,8 @@
    "2026-12-15 18:25"
   ],
   "CNF-LIH-2": [
-   13637,
-   "2026-12-13 12:25"
+   12198,
+   "2026-12-23 21:24"
   ],
   "CNF-LIM-2": [
    3203,
@@ -1582,12 +1582,12 @@
    "2026-12-16 06:09"
   ],
   "CNF-UBN-2": [
-   71645,
-   "2026-12-10 07:18"
+   66313,
+   "2026-12-23 21:24"
   ],
   "CNF-HRB-2": [
-   57817,
-   "2026-12-15 12:51"
+   51016,
+   "2026-12-23 21:24"
   ],
   "CNF-NQZ-2": [
    15306,
@@ -1598,16 +1598,16 @@
    "2026-12-16 06:09"
   ],
   "CNF-GPS-2": [
-   7604,
-   "2026-12-16 06:09"
+   6640,
+   "2026-12-23 21:24"
   ],
   "CNF-WKJ-2": [
-   72721,
-   "2026-12-14 18:23"
+   40730,
+   "2026-12-23 21:24"
   ],
   "CNF-LIS-3": [
-   4670,
-   "2026-12-13 12:25"
+   3794,
+   "2026-12-23 21:24"
   ],
   "CNF-BOS-3": [
    4285,
@@ -1618,8 +1618,8 @@
    "2026-12-15 07:12"
   ],
   "CNF-CDG-3": [
-   5788,
-   "2026-12-17 16:02"
+   4628,
+   "2026-12-23 21:24"
   ],
   "CNF-LHR-3": [
    5345,
@@ -1786,12 +1786,12 @@
    "2026-12-21 19:05"
   ],
   "CNF-GIG-3": [
-   713,
-   "2026-12-21 19:05"
+   535,
+   "2026-12-23 21:24"
   ],
   "CNF-EZE-3": [
-   2710,
-   "2026-12-17 16:02"
+   2016,
+   "2026-12-23 21:24"
   ],
   "CNF-PER-3": [
    23558,
@@ -1810,8 +1810,8 @@
    "2026-12-12 00:44"
   ],
   "CNF-HNL-3": [
-   9692,
-   "2026-12-21 19:05"
+   8677,
+   "2026-12-23 21:24"
   ],
   "CNF-JNB-3": [
    4386,
@@ -1830,12 +1830,12 @@
    "2026-12-17 05:29"
   ],
   "CNF-CGK-3": [
-   21845,
-   "2026-12-21 19:05"
+   17598,
+   "2026-12-23 21:24"
   ],
   "CNF-IPC-3": [
-   20031,
-   "2026-12-15 23:54"
+   13896,
+   "2026-12-23 21:24"
   ],
   "CNF-FAI-3": [
    12282,
@@ -1850,8 +1850,8 @@
    "2026-12-12 12:20"
   ],
   "CNF-USH-3": [
-   9573,
-   "2026-12-21 19:05"
+   8213,
+   "2026-12-23 21:24"
   ],
   "CNF-SEZ-3": [
    10536,
@@ -1882,8 +1882,8 @@
    "2026-12-21 19:05"
   ],
   "GRU-GIG-1": [
-   576,
-   "2026-12-14 18:23"
+   478,
+   "2026-12-23 21:24"
   ],
   "GRU-LIS-1": [
    4141,
@@ -1902,8 +1902,8 @@
    "2026-11-18 12:10"
   ],
   "GRU-CDG-1": [
-   4072,
-   "2026-12-11 00:54"
+   4987,
+   "2026-12-23 21:24"
   ],
   "GRU-BOS-1": [
    3714,
@@ -1922,8 +1922,8 @@
    "2026-12-15 23:54"
   ],
   "GRU-CPT-1": [
-   4267,
-   "2026-12-10 18:34"
+   4197,
+   "2026-12-23 21:24"
   ],
   "GRU-FCO-1": [
    4503,
@@ -1934,8 +1934,8 @@
    "2026-12-14 07:30"
   ],
   "GRU-BCN-1": [
-   4019,
-   "2026-12-10 18:34"
+   4280,
+   "2026-12-23 21:24"
   ],
   "GRU-SFO-1": [
    5065,
@@ -1958,8 +1958,8 @@
    "2026-11-17 06:17"
   ],
   "GRU-ORD-1": [
-   3677,
-   "2026-12-14 18:23"
+   3149,
+   "2026-12-23 21:24"
   ],
   "GRU-IAD-1": [
    3990,
@@ -2006,16 +2006,16 @@
    "2026-12-14 18:23"
   ],
   "GRU-SAW-1": [
-   6258,
-   "2026-12-15 00:53"
+   5597,
+   "2026-12-23 21:24"
   ],
   "GRU-VIE-1": [
    5778,
    "2026-12-14 18:23"
   ],
   "GRU-BUD-1": [
-   7107,
-   "2026-12-13 18:15"
+   6312,
+   "2026-12-23 21:24"
   ],
   "GRU-SAN-1": [
    4949,
@@ -2026,8 +2026,8 @@
    "2026-12-11 07:00"
   ],
   "GRU-SFB-1": [
-   3051,
-   "2026-12-13 18:15"
+   2700,
+   "2026-12-23 21:24"
   ],
   "GRU-MLA-1": [
    5148,
@@ -2042,8 +2042,8 @@
    "2026-12-14 18:23"
   ],
   "GRU-MEL-1": [
-   10179,
-   "2026-12-12 06:39"
+   9087,
+   "2026-12-23 21:24"
   ],
   "GRU-YYZ-1": [
    3283,
@@ -2062,8 +2062,8 @@
    "2026-12-14 18:23"
   ],
   "GRU-AEP-1": [
-   1922,
-   "2026-12-11 07:00"
+   1708,
+   "2026-12-23 21:24"
   ],
   "GRU-BOM-1": [
    7495,
@@ -2118,16 +2118,16 @@
    "2026-12-16 06:09"
   ],
   "GRU-LHR-1": [
-   4469,
-   "2026-12-08 00:15"
+   5250,
+   "2026-12-23 21:24"
   ],
   "GRU-CGK-1": [
    8343,
    "2026-12-14 18:23"
   ],
   "GRU-PPT-1": [
-   13105,
-   "2026-12-15 00:53"
+   9937,
+   "2026-12-23 21:24"
   ],
   "GRU-IPC-1": [
    5280,
@@ -2142,8 +2142,8 @@
    "2026-12-15 00:53"
   ],
   "GRU-SSA-1": [
-   598,
-   "2026-12-10 18:34"
+   654,
+   "2026-12-23 21:24"
   ],
   "GRU-USH-1": [
    2847,
@@ -2398,8 +2398,8 @@
    "2026-12-15 07:12"
   ],
   "GRU-EWR-2": [
-   3089,
-   "2026-12-12 00:44"
+   2742,
+   "2026-12-23 21:24"
   ],
   "GRU-CDG-2": [
    4079,
@@ -2462,8 +2462,8 @@
    "2026-12-15 23:54"
   ],
   "GRU-ORD-2": [
-   3847,
-   "2026-12-14 07:30"
+   3149,
+   "2026-12-23 21:24"
   ],
   "GRU-IAD-2": [
    3977,
@@ -2522,8 +2522,8 @@
    "2026-12-16 06:09"
   ],
   "GRU-VIE-2": [
-   5520,
-   "2026-12-16 06:09"
+   4906,
+   "2026-12-23 21:24"
   ],
   "GRU-BUD-2": [
    6434,
@@ -2578,8 +2578,8 @@
    "2026-12-12 00:44"
   ],
   "GRU-GIG-2": [
-   623,
-   "2026-12-15 07:12"
+   478,
+   "2026-12-23 21:24"
   ],
   "GRU-JNB-2": [
    3860,
@@ -2670,12 +2670,12 @@
    "2026-12-17 16:02"
   ],
   "GRU-SSA-2": [
-   819,
-   "2026-12-17 20:39"
+   654,
+   "2026-12-23 21:24"
   ],
   "GRU-USH-2": [
-   3055,
-   "2026-12-18 05:20"
+   2683,
+   "2026-12-23 21:24"
   ],
   "GRU-FTE-2": [
    2696,
@@ -3190,8 +3190,8 @@
    "2026-12-16 19:13"
   ],
   "GRU-LHR-2": [
-   4403,
-   "2026-12-03 07:53"
+   4793,
+   "2026-12-23 21:24"
   ],
   "GRU-GPS-2": [
    4987,
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 142,
+ "rodadas": 143,
  "vigilia_resumo": "2026-12-22"
 }
