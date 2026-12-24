@@ -1,51 +1,17 @@
 {
- "cursor": 102,
+ "cursor": 132,
  "ciclo": 7,
  "alertados": {
-  "GIG-SEA": [
-   3723,
-   "2026-12-19"
-  ],
   "GIG-JFK": [
    3281,
    "2026-12-21"
+  ],
+  "CNF-CWB": [
+   503,
+   "2026-12-24"
   ]
  },
  "feeds_vistos": [
-  "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-osaka-e518/",
-  "https://www.fly4free.com/flight-deals/europe/trip-from-europe-to-malaysia-e653/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-korea-taiwan-china-e530/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-poznan-to-madeira-e109/",
-  "https://passageirodeprimeira.com/oma-na-classe-executiva-a-partir-de-198-mil-milhas-latam-pass-taxas/",
-  "https://passageirodeprimeira.com/como-garantir-um-natal-ainda-melhor-acumulando-pontos-livelo/",
-  "https://passageirodeprimeira.com/ultimo-dia-ganhar-ate-50-desconto-hoteis-all-accor-americas/",
-  "https://passageirodeprimeira.com/premio-2026-cartoes-de-credito-e-bancos/",
-  "https://passageirodeprimeira.com/classe-executiva-da-air-france-para-londres-por-r-5-529-ou-63-mil-milhas-flying-blue/",
-  "https://passageirodeprimeira.com/voltou-ganhe-10-mil-milhas-bonus-assinando-o-clube-smiles-1-000/",
-  "https://passageirodeprimeira.com/transfira-pontos-livelo-dinheiro-para-a-azul-milheiro-a-partir-de-r-1398/",
-  "https://passageirodeprimeira.com/visa-cria-nova-categoria-infinite-ii-e-amplia-beneficios-para-clientes-de-alta-renda/",
-  "https://passageirodeprimeira.com/novo-app-da-caixa-revela-saldo-em-contas-esquecidas-veja-como-consultar/",
-  "https://passageirodeprimeira.com/ultimo-dia-para-assinar-o-all-signature-com-ate-40-de-desconto-incluindo-ex-assinantes-melhor-oferta-do-ano/",
-  "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-da-livelo-2/",
-  "https://passageirodeprimeira.com/receba-ate-25-000-pontos-ao-assinar-o-clube-livelo-essencial-milheiro-a-partir-de-r-2155/",
-  "https://passageirodeprimeira.com/ganhe-3-meses-awardwallet/",
-  "https://passageirodeprimeira.com/clube-livelo-days-acumule-ate-10-pontos-por-real-gasto-em-diversos-parceiros/",
-  "https://www.fly4free.com/news/renting-apartments-in-spain-the-price-may-have-just-gone-up-by-10/",
-  "https://www.fly4free.com/flight-deals/europe/direct-flights-from-madrid-to-bangkok-e529/",
-  "https://www.fly4free.com/flight-deals/europe/7-day-spring-cruise/",
-  "https://www.fly4free.com/flight-deals/europe/holiday-in-tenerife-from-bucharest-e458/",
-  "https://www.fly4free.com/flight-deals/europe/stylish-and-cheap-stay-in-dublin/",
-  "https://passageirodeprimeira.com/classe-executiva-para-madri-a-partir-de-74-mil-avios-iberia-club-taxas/",
-  "https://passageirodeprimeira.com/brasil-e-irlanda-assinam-acordo-para-ampliar-os-servicos-aereos-entre-os-paises/",
-  "https://passageirodeprimeira.com/livelo-oferece-ate-20-off-voos-paris/",
-  "https://passageirodeprimeira.com/banco-do-brasil-lanca-conta-bb-global-em-parceria-com-a-wise/",
-  "https://passageirodeprimeira.com/natal-nova-york-5-sugestoes-hoteis-ate-41-desconto/",
-  "https://passageirodeprimeira.com/premio-2026-cias-aereas-salas-vip-seguro/",
-  "https://passageirodeprimeira.com/ganhe-25-bonus-latam-pass-transferir-pontos-picpay/",
-  "https://passageirodeprimeira.com/smiles-oferece-ate-375-bonus-compra-milhas/",
-  "https://passageirodeprimeira.com/multiplique-pontos-ate-15x-turbo-livelo-milheiro-a-partir-r-2988/",
-  "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-16-pontos-por-real-gasto-na-camicado-e-netshoes/",
-  "https://www.fly4free.com/flight-deals/europe/direct-flights-from-lisbon-to-brazil-from-e491/",
   "https://www.fly4free.com/flight-deals/europe/business-class-flights-from-italy-to-singapore/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-helsinki-to-bangkok-e602/",
   "https://www.fly4free.com/flight-deals/europe/stylish-4-star-hotel-in-venice-e74/",
@@ -811,9 +777,61 @@
   "https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-buenos-aires-p696/",
   "https://www.fly4free.com/news/emirates-and-turkish-airlines-could-launch-flights-to-peru-in-2027/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-vietnam-p574-2/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-thailand-e571/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-thailand-e571/",
+  "https://www.melhoresdestinos.com.br/voos-bh-punta-del-este-azul.html",
+  "https://www.melhoresdestinos.com.br/novo-complexo-turistico-miami-seaquarium.html",
+  "https://www.melhorescartoes.com.br/mala-bordo-swiss-move-cupom-mercado-livre-24dez26.html",
+  "https://www.melhoresdestinos.com.br/iberia-acoes-natal.html",
+  "https://www.melhoresdestinos.com.br/fasano-punta-del-este.html",
+  "https://www.melhoresdestinos.com.br/voos-cuiaba-buenos-aires.html",
+  "https://www.melhoresdestinos.com.br/promocao/passagens-nacionais-23-12-26",
+  "https://passageirodeprimeira.com/voe-de-sao-paulo-para-santiago-a-partir-de-42-mil-pontos-azul-taxas/",
+  "https://passageirodeprimeira.com/receba-ate-40-mil-milhas-na-adesao-do-cartao-latam-pass-itau/",
+  "https://passageirodeprimeira.com/segue-valendo-receba-ate-us-100-de-cashback-nas-primeiras-conversoes-ao-abrir-sua-conta-nomad/",
+  "https://passageirodeprimeira.com/latam-distribui-mais-de-50-mil-fatias-de-panetone-em-voos-no-natal/",
+  "https://passageirodeprimeira.com/viaje-familia-economize-ate-53-resorts-hoteis-com/",
+  "https://passageirodeprimeira.com/5-sugestoes-de-voos-a-europa-em-2027-com-milhas-smiles/",
+  "https://passageirodeprimeira.com/e-natal-liberamos-apenas-5-cupons-com-30-off-nos-alertas-do-pp/",
+  "https://passageirodeprimeira.com/site-todo-mercado-livre-oferece-cupom-de-ate-r-40-de-desconto-em-compras-2/",
+  "https://passageirodeprimeira.com/voe-para-lima-a-partir-de-13-mil-avios-taxas-o-trecho/",
+  "https://passageirodeprimeira.com/porto-bank-eleva-pontuacao-do-gold-e-do-platinum-e-reajusta-anuidades/",
+  "https://passageirodeprimeira.com/oportunidade-para-emitir-a-primeira-classe-da-lufthansa-comprando-milhas-no-milesmore-2/",
+  "https://passageirodeprimeira.com/esquentou-ar-condicionado-e-ventilacao-com-ate-42-de-desconto-cupom-de-10-off-na-amazon/",
+  "https://passageirodeprimeira.com/quando-vale-a-pena-transferir-pontos-livelo-para-o-latam-pass/",
+  "https://passageirodeprimeira.com/grupos-promo-gratuitos-whatsapp/",
+  "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-budapest-brussels-berlin-to-south-korea-e586/",
+  "https://www.fly4free.com/news/you-couldnt-make-it-up-10-incredible-christmas-air-travel-stories-%f0%9f%8e%84%f0%9f%8e%81/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-bali-e587/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-munich-to-toronto-e404/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-amsterdam-e69/",
+  "https://www.fly4free.com/flight-deals/europe/holiday-in-marsa-alam-from-katowice/",
+  "https://www.fly4free.com/flight-deals/europe/ryanair-leaves-oslos-main-airport-and-returns-to-where-its-norway-story-began/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-the-dominican-republic-p404/",
+  "https://www.fly4free.com/flight-deals/europe/5-star-hotel-in-bangkok-e56-5/",
+  "https://www.fly4free.com/flight-deals/europe/ryanair-to-launch-four-routes-to-zaragoza-spain/",
+  "https://www.fly4free.com/flight-deals/europe/etihad-airways-flights-from-prague-to-india-e442/",
+  "https://www.fly4free.com/flight-deals/europe/aer-lingus-flights-from-spain-italy-to-usa-e306/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-dominican-republic-e545/"
  ],
  "promos": [
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Azul estreia amanhã voos inéditos e de curta duração entre Belo Horizonte para Punta del Este",
+   "link": "https://www.melhoresdestinos.com.br/voos-bh-punta-del-este-azul.html",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Prometido para janeiro pelo governo, primeiro voo internacional de Cuiabá ainda não tem data de estreia",
+   "link": "https://www.melhoresdestinos.com.br/voos-cuiaba-buenos-aires.html",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "fonte": "Melhores Destinos",
+   "titulo": "Última chamada! Mais de 300 mil voos nacionais da Azul, Gol e Latam a partir de R$ 304 ida e volta!",
+   "link": "https://www.melhoresdestinos.com.br/promocao/passagens-nacionais-23-12-26",
+   "visto_em": "2026-12-24"
+  },
   {
    "fonte": "Melhores Destinos",
    "titulo": "Delícia de Natal! Latam repete ação e dará 50 mil fatias de panetone aos passageiros amanhã e sexta",
@@ -1035,27 +1053,9 @@
    "titulo": "Aproveite para abastecer: Livelo e Postos ALE oferecem 50% de pontos bônus",
    "link": "https://passageirodeprimeira.com/aproveite-para-abastecer-livelo-e-postos-ale-oferecem-50-de-pontos-bonus-2/",
    "visto_em": "2026-12-16"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Cartão LATAM Pass Itaú tem bônus de até 40 mil milhas e anuidade grátis com meta de gastos reduzida",
-   "link": "https://passageirodeprimeira.com/cartao-latam-pass-itau-tem-bonus-de-ate-40-mil-milhas-e-anuidade-gratis-com-meta-de-gastos-reduzida/",
-   "visto_em": "2026-12-15"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Ganhe 40 mil pontos bônus na assinatura ou atualização do Clube Esfera",
-   "link": "https://passageirodeprimeira.com/ganhe-40-mil-pontos-bonus-assinatura-atualizacao-clube-esfera/",
-   "visto_em": "2026-12-15"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de pontos do Porto Bank",
-   "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-na-transferencia-de-pontos-do-porto-bank/",
-   "visto_em": "2026-12-15"
   }
  ],
- "falhas_seguidas": 1,
+ "falhas_seguidas": 0,
  "explorar": {
   "CNF-GIG-1": [
    635,
@@ -2190,8 +2190,8 @@
    "2026-12-22 17:26"
   ],
   "GIG-CDG-2": [
-   5473,
-   "2026-12-22 17:26"
+   4642,
+   "2026-12-24 16:59"
   ],
   "GIG-LGW-2": [
    4817,
@@ -2218,8 +2218,8 @@
    "2026-12-17 20:39"
   ],
   "GIG-AMS-2": [
-   4938,
-   "2026-12-15 07:12"
+   4401,
+   "2026-12-24 16:59"
   ],
   "GIG-DXB-2": [
    6580,
@@ -2254,8 +2254,8 @@
    "2026-12-15 07:12"
   ],
   "GIG-LAS-2": [
-   4806,
-   "2026-12-15 07:12"
+   4295,
+   "2026-12-24 16:59"
   ],
   "GIG-FLR-2": [
    5823,
@@ -3254,28 +3254,28 @@
    "2026-12-18 15:57"
   ],
   "GIG-FLL-2": [
-   4975,
-   "2026-12-12 06:39"
+   4903,
+   "2026-12-24 16:59"
   ],
   "GIG-ATH-2": [
    6209,
    "2026-12-14 13:02"
   ],
   "GIG-IST-2": [
-   5853,
-   "2026-12-12 12:20"
+   5760,
+   "2026-12-24 16:59"
   ],
   "GIG-VIE-2": [
-   5465,
-   "2026-12-14 13:02"
+   4912,
+   "2026-12-24 16:59"
   ],
   "GIG-BUD-2": [
-   7055,
-   "2026-12-12 12:20"
+   6988,
+   "2026-12-24 16:59"
   ],
   "GIG-SAN-2": [
-   5334,
-   "2026-12-12 12:20"
+   4937,
+   "2026-12-24 16:59"
   ],
   "GIG-SEA-2": [
    3720,
@@ -3286,12 +3286,12 @@
    "2026-12-16 06:09"
   ],
   "GIG-MLA-2": [
-   6205,
-   "2026-12-13 18:15"
+   5572,
+   "2026-12-24 16:59"
   ],
   "GIG-JTR-2": [
-   6695,
-   "2026-12-12 12:20"
+   6592,
+   "2026-12-24 16:59"
   ],
   "GIG-MEL-2": [
    10003,
@@ -3302,12 +3302,12 @@
    "2026-12-15 00:53"
   ],
   "GIG-DUB-2": [
-   5098,
-   "2026-12-12 12:20"
+   4909,
+   "2026-12-24 16:59"
   ],
   "GIG-YVR-2": [
-   4388,
-   "2026-12-12 12:20"
+   4331,
+   "2026-12-24 16:59"
   ],
   "CNF-ITM-2": [
    12300,
@@ -3382,8 +3382,8 @@
    "2026-12-13 18:15"
   ],
   "GIG-ZQN-2": [
-   11029,
-   "2026-12-12 00:44"
+   11628,
+   "2026-12-24 16:59"
   ],
   "GIG-HNL-2": [
    5693,
@@ -3402,20 +3402,20 @@
    "2026-12-14 18:23"
   ],
   "GIG-ANC-2": [
-   7359,
-   "2026-12-11 12:50"
+   7984,
+   "2026-12-24 16:59"
   ],
   "GIG-BOB-2": [
    13626,
    "2026-12-22 17:26"
   ],
   "GIG-CGK-2": [
-   8590,
-   "2026-12-12 00:44"
+   8342,
+   "2026-12-24 16:59"
   ],
   "GIG-PPT-2": [
-   10394,
-   "2026-12-11 12:50"
+   13579,
+   "2026-12-24 16:59"
   ],
   "GIG-IPC-2": [
    9941,
@@ -3426,8 +3426,8 @@
    "2026-12-17 20:39"
   ],
   "GIG-DUD-2": [
-   24280,
-   "2026-12-17 20:39"
+   19647,
+   "2026-12-24 16:59"
   ],
   "GIG-SSA-2": [
    777,
@@ -3442,8 +3442,8 @@
    "2026-12-15 18:25"
   ],
   "GIG-SEZ-2": [
-   11223,
-   "2026-12-13 12:25"
+   9647,
+   "2026-12-24 16:59"
   ],
   "GIG-UBN-2": [
    17467,
@@ -3458,8 +3458,8 @@
    "2026-12-13 12:25"
   ],
   "GIG-FEN-2": [
-   2132,
-   "2026-12-12 06:39"
+   2215,
+   "2026-12-24 16:59"
   ],
   "GIG-KZN-2": [
    20062,
@@ -3818,8 +3818,8 @@
    "2026-12-09 18:22"
   ],
   "GIG-GPS-2": [
-   25792,
-   "2026-12-22 17:26"
+   5322,
+   "2026-12-24 16:59"
   ],
   "GIG-ORY-3": [
    5732,
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 144,
+ "rodadas": 145,
  "vigilia_resumo": "2026-12-22"
 }
