@@ -1,5 +1,5 @@
 {
- "cursor": 192,
+ "cursor": 222,
  "ciclo": 7,
  "alertados": {
   "GIG-JFK": [
@@ -12,20 +12,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-to-mauritius-e565-2/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-barbados-p439/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-sri-lanka-e464/",
-  "https://passageirodeprimeira.com/conheca-o-estacionamento-da-estapar-no-aeroporto-internacional-de-brasilia/",
-  "https://passageirodeprimeira.com/ultimo-dia-turbinar-seus-pontos-assinando-clube-livelo/",
-  "https://passageirodeprimeira.com/aeroporto-jfk-inaugura-novo-terminal-6-com-lounges-exclusivos/",
-  "https://passageirodeprimeira.com/premio-2026-juri-de-especialistas/",
-  "https://passageirodeprimeira.com/decolar-oferece-cupom-de-15-de-desconto-em-passagens-para-portugal-4-pontos-livelo-por-dolar-gasto/",
-  "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-20-pontos-real-gasto-natura-magalu/",
-  "https://passageirodeprimeira.com/latam-trecho-para-genebra-a-partir-72-mil-milhas-latam-pass-taxas/",
-  "https://passageirodeprimeira.com/premio-2026-influenciadores-de-milhas/",
-  "https://passageirodeprimeira.com/sisprime-oferece-100-mil-pontos-livelo-com-cartao-world-legend-mastercard/",
-  "https://passageirodeprimeira.com/marriott-bonvoy-oferece-ate-45-desconto-compra-pontos/",
-  "https://www.fly4free.com/flight-deals/europe/holiday-in-zanzibar-from-prague-vienna-e779/",
   "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-sri-lanka-e32/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-vietnam-e542/",
   "https://www.fly4free.com/flight-deals/europe/ryanair-could-cut-more-than-40-routes-from-sofia/",
@@ -811,9 +797,35 @@
   "https://passageirodeprimeira.com/retrospectiva-2026-os-melhores-paranaues-do-pp/",
   "https://www.fly4free.com/flight-deals/europe/holiday-in-gran-canaria-from-bucharest-e427/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-buenos-aires-p598/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-bali-e502/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-bali-e502/",
+  "https://passageirodeprimeira.com/singapore-airlines-oferece-30-desconto-trechos-selecionados-krisflyer/",
+  "https://passageirodeprimeira.com/5-programas-para-enviar-5-000-pontos-bonus-revolut-sem-desagio/",
+  "https://passageirodeprimeira.com/10-formas-ganhar-mais-pontos-esfera-sem-mudar-rotina/",
+  "https://passageirodeprimeira.com/5-voos-nacionais-a-partir-de-7-mil-milhas-smiles/",
+  "https://passageirodeprimeira.com/onde-tomar-banho-no-aeroporto-de-guarulhos-confira-17-salas-vip-com-chuveiro/",
+  "https://www.fly4free.com/flight-deals/europe/seychelles-and-africa-in-one-trip/",
+  "https://www.fly4free.com/flight-deals/europe/finnair-flights-from-riga-and-vilnius-to-singapore-e575/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seychelles-e486/",
+  "https://www.fly4free.com/flight-deals/europe/ryanair-adds-six-routes-to-four-greek-destinations/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-munich-e80/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-barbados-p410/",
+  "https://www.fly4free.com/flight-deals/europe/egypt-maldives-from-warsaw/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-to-sao-paulo-e593/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-toronto-e487/"
  ],
  "promos": [
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "5 programas para enviar os 5.000 pontos bônus da Revolut sem deságio",
+   "link": "https://passageirodeprimeira.com/5-programas-para-enviar-5-000-pontos-bonus-revolut-sem-desagio/",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "fonte": "Fly4free",
+   "titulo": "☀️🍹 Escape to the Brazilian summer! Non-stop flights from Madrid to São Paulo for €593 return",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-to-sao-paulo-e593/",
+   "visto_em": "2026-12-25"
+  },
   {
    "fonte": "Passageiro de Primeira",
    "titulo": "Smiles tem passagens para Miami a partir de 71 mil milhas + taxas",
@@ -1041,21 +1053,9 @@
    "titulo": "Azul tem passagens nacionais a partir de R$ 63 ou 4.750 pontos + taxas",
    "link": "https://passageirodeprimeira.com/azul-passagens-nacionais-a-partir-r-63-ou-4-750-pontos-taxas/",
    "visto_em": "2026-12-16"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Assine o Clube Smiles para ganhar 80% de bônus nas transferências de pontos da Esfera",
-   "link": "https://passageirodeprimeira.com/assine-o-clube-smiles-para-ganhar-80-de-bonus-nas-transferencias-de-pontos-da-esfera/",
-   "visto_em": "2026-12-16"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências de pontos dos cartões de crédito",
-   "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-bonus-transferencias-pontos-cartoes-credito/",
-   "visto_em": "2026-12-16"
   }
  ],
- "falhas_seguidas": 2,
+ "falhas_seguidas": 0,
  "explorar": {
   "CNF-GIG-1": [
    635,
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 147,
+ "rodadas": 148,
  "vigilia_resumo": "2026-12-22"
 }
