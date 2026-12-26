@@ -1,5 +1,5 @@
 {
- "cursor": 282,
+ "cursor": 312,
  "ciclo": 7,
  "alertados": {
   "GIG-JFK": [
@@ -12,23 +12,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://www.fly4free.com/flight-deals/europe/flights-from-italy-spain-to-indonesia-e487/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-rome-italy-e69/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-cancun-e577/",
-  "https://www.melhoresdestinos.com.br/msc-inaugura-virtuosa-brasil.html",
-  "https://www.melhoresdestinos.com.br/voos-sp-cabo-frio-latam.html",
-  "https://www.melhoresdestinos.com.br/itaparica-bahia-taxa-turistas-2027.html",
-  "https://www.melhoresdestinos.com.br/promocao/aguas-termais-voos-diretos-caldas-novas-480",
-  "https://www.melhoresdestinos.com.br/promocao/bom-demais-passagens-baratas-para-cancun-punta-cana-03dez26",
-  "https://www.melhoresdestinos.com.br/promocao/italia-selecao-passagens-roma-veneza-milao-3787",
-  "https://www.melhoresdestinos.com.br/voos-sao-paulo-munique-lufthansa.html",
-  "https://www.melhoresdestinos.com.br/promocao/partiu-disney-e-universal-passagens-orlando-03dez26",
-  "https://www.melhoresdestinos.com.br/promocao/seguro-viagem-ultimo-dia-2",
-  "https://www.melhoresdestinos.com.br/promocao/cupom-pacotes-de-viagem-buenos-aires-03dez26",
-  "https://passageirodeprimeira.com/voe-para-bogota-a-partir-38-mil-milhas-latam-pass-taxas/",
-  "https://passageirodeprimeira.com/azul-oferece-trecho-para-porto-a-partir-de-r-1-230-ou-87-mil-pontos-taxas/",
-  "https://passageirodeprimeira.com/aeromexico-disponibiliza-stopover-ate-sete-dias-cidade-do-mexico/",
-  "https://passageirodeprimeira.com/marriott-bonvoy-oferece-experiencias-exclusivas-para-o-carnaval-de-sao-paulo-com-resgate-de-pontos/",
   "https://passageirodeprimeira.com/ganhe-3-000-pontos-na-revolut-com-apenas-r-150-em-compras/",
   "https://passageirodeprimeira.com/azul-tem-passagens-nacionais-a-partir-de-3-120-pontos-ou-r-43-taxas/",
   "https://passageirodeprimeira.com/air-france-klm-muda-de-nome-e-passa-a-se-chamar-aravel-group/",
@@ -811,7 +794,24 @@
   "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-toronto-e487/",
   "https://passageirodeprimeira.com/emirates-inaugura-lounge-proprio-no-aeroporto-de-casablanca-no-marrocos/",
   "https://www.fly4free.com/flight-deals/europe/5-star-movenpick-dubai/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-bangkok-e478/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-bangkok-e478/",
+  "https://passageirodeprimeira.com/planejando-a-proxima-viagem-veja-sugestoes-de-resgate-para-cairo-miami-e-muito-mais/",
+  "https://passageirodeprimeira.com/comemore-reveillon-las-vegas-com-ate-49-desconto-hoteis-com/",
+  "https://passageirodeprimeira.com/ultimos-dias-solicite-transfer-aeroporto-cartoes-credito-elo/",
+  "https://passageirodeprimeira.com/os-melhores-cartoes-de-credito-para-quem-gasta-ate-r-5-mil-por-mes/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-new-zealand-p521/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-east-asia-e586/",
+  "https://www.fly4free.com/news/90-days-instead-of-30-saudi-arabia-triples-stay-on-single-entry-tourist-visas/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-berlin-e54-3/",
+  "https://www.fly4free.com/flight-deals/europe/holiday-in-fuerteventura-from-katowice-e335/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-ubud-bali-e30/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-south-east-asia-e496/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-to-south-africa-e528/",
+  "https://www.fly4free.com/flight-deals/europe/cheap-hotel-in-paris-e69/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-bangkok-e538/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-amsterdam-to-nova-scotia-e423-2/",
+  "https://www.fly4free.com/flight-deals/europe/ryanair-mega-sale-2027/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-hanoi-e559/"
  ],
  "promos": [
   {
@@ -1055,7 +1055,7 @@
    "visto_em": "2026-12-16"
   }
  ],
- "falhas_seguidas": 0,
+ "falhas_seguidas": 1,
  "explorar": {
   "CNF-GIG-1": [
    635,
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 150,
+ "rodadas": 151,
  "vigilia_resumo": "2026-12-22"
 }
