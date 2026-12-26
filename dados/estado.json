@@ -1,5 +1,5 @@
 {
- "cursor": 222,
+ "cursor": 252,
  "ciclo": 7,
  "alertados": {
   "GIG-JFK": [
@@ -12,8 +12,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-sri-lanka-e32/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-vietnam-e542/",
   "https://www.fly4free.com/flight-deals/europe/ryanair-could-cut-more-than-40-routes-from-sofia/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-italy-spain-to-indonesia-e487/",
   "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-rome-italy-e69/",
@@ -811,7 +809,9 @@
   "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-barbados-p410/",
   "https://www.fly4free.com/flight-deals/europe/egypt-maldives-from-warsaw/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-to-sao-paulo-e593/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-toronto-e487/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-toronto-e487/",
+  "https://passageirodeprimeira.com/emirates-inaugura-lounge-proprio-no-aeroporto-de-casablanca-no-marrocos/",
+  "https://www.fly4free.com/flight-deals/europe/5-star-movenpick-dubai/"
  ],
  "promos": [
   {
@@ -1055,7 +1055,7 @@
    "visto_em": "2026-12-16"
   }
  ],
- "falhas_seguidas": 0,
+ "falhas_seguidas": 1,
  "explorar": {
   "CNF-GIG-1": [
    635,
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 148,
+ "rodadas": 149,
  "vigilia_resumo": "2026-12-22"
 }
