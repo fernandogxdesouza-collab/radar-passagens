@@ -1,5 +1,5 @@
 {
- "cursor": 402,
+ "cursor": 432,
  "ciclo": 7,
  "alertados": {
   "GIG-JFK": [
@@ -12,10 +12,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://passageirodeprimeira.com/hora-de-viajar-trecho-para-buenos-aires-a-partir-de-23-mil-milhas-smiles-taxas/",
-  "https://passageirodeprimeira.com/muito-bom-porto-bank-oferece-cupom-de-15-de-desconto-na-amazon/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-krakow-e56-5/",
-  "https://www.fly4free.com/flight-deals/europe/oman-air-flights-from-europe-to-malaysia-e459/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-perth-p577/",
   "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-riga-e51/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-thailand-vietnam-e490/",
@@ -811,7 +807,11 @@
   "https://www.fly4free.com/flight-deals/europe/etihad-airways-flights-from-warsaw-to-the-philippines-e577/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-to-istanbul-and-beijing-e506/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-czechia-spain-to-new-york-e363/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-berlin-e54-3-2/"
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-berlin-e54-3-2/",
+  "https://passageirodeprimeira.com/delta-restringe-acesso-de-clientes-elite-a-salas-vip-da-air-france-e-klm-na-europa/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-mauritius-p570/",
+  "https://www.fly4free.com/flight-deals/europe/holiday-in-phuket-from-vienna-e749/",
+  "https://www.fly4free.com/news/how-airlines-will-celebrate-new-year-with-their-passengers/"
  ],
  "promos": [
   {
@@ -1055,7 +1055,7 @@
    "visto_em": "2026-12-16"
   }
  ],
- "falhas_seguidas": 2,
+ "falhas_seguidas": 3,
  "explorar": {
   "CNF-GIG-1": [
    635,
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 154,
+ "rodadas": 155,
  "vigilia_resumo": "2026-12-22"
 }
