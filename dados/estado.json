@@ -1,5 +1,5 @@
 {
- "cursor": 432,
+ "cursor": 462,
  "ciclo": 7,
  "alertados": {
   "GIG-JFK": [
@@ -12,9 +12,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-perth-p577/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-riga-e51/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-thailand-vietnam-e490/",
   "https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-the-seychelles-e518/",
   "https://passageirodeprimeira.com/aeroporto-florianopolis-mordeniza-controle-migratorio-novos-e-gates-voos-internacionais/",
   "https://passageirodeprimeira.com/ganhe-50-pontos-no-mastercard-surpreenda-gratuitamente/",
@@ -811,9 +808,18 @@
   "https://passageirodeprimeira.com/delta-restringe-acesso-de-clientes-elite-a-salas-vip-da-air-france-e-klm-na-europa/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-mauritius-p570/",
   "https://www.fly4free.com/flight-deals/europe/holiday-in-phuket-from-vienna-e749/",
-  "https://www.fly4free.com/news/how-airlines-will-celebrate-new-year-with-their-passengers/"
+  "https://www.fly4free.com/news/how-airlines-will-celebrate-new-year-with-their-passengers/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-enfidha-hammamet-p41/",
+  "https://www.fly4free.com/flight-deals/europe/holiday-in-zanzibar-from-europe-e775/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-sao-paulo-e553-2/"
  ],
  "promos": [
+  {
+   "fonte": "Fly4free",
+   "titulo": "BRAZILIAN SUMMER 😎 🍹 Non-stop flights from Brussels to Sao Paulo,  for €553",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-sao-paulo-e553-2/",
+   "visto_em": "2026-12-28"
+  },
   {
    "fonte": "Passageiro de Primeira",
    "titulo": "5 programas para enviar os 5.000 pontos bônus da Revolut sem deságio",
@@ -1047,15 +1053,9 @@
    "titulo": "Cartão Azul Itaú oferece anuidade grátis com gastos a partir de R$ 1.000 e até 40 mil pontos bônus na adesão",
    "link": "https://passageirodeprimeira.com/cartao-azul-itau-oferece-anuidade-gratis-com-gastos-a-partir-de-r-1-000-e-ate-40-mil-pontos-bonus-na-adesao/",
    "visto_em": "2026-12-16"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Azul tem passagens nacionais a partir de R$ 63 ou 4.750 pontos + taxas",
-   "link": "https://passageirodeprimeira.com/azul-passagens-nacionais-a-partir-r-63-ou-4-750-pontos-taxas/",
-   "visto_em": "2026-12-16"
   }
  ],
- "falhas_seguidas": 3,
+ "falhas_seguidas": 4,
  "explorar": {
   "CNF-GIG-1": [
    635,
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 155,
+ "rodadas": 156,
  "vigilia_resumo": "2026-12-22"
 }
