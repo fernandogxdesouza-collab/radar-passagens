@@ -1,5 +1,5 @@
 {
- "cursor": 522,
+ "cursor": 552,
  "ciclo": 7,
  "alertados": {
   "GIG-JFK": [
@@ -12,36 +12,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://passageirodeprimeira.com/ranking-melhores-cartoes-de-credito/",
-  "https://passageirodeprimeira.com/vai-viajar-deixe-seu-carro-na-estapar-do-aeroporto-e-garanta-10-off/",
-  "https://passageirodeprimeira.com/mercado-livre-oferece-cupom-de-ate-r500-de-desconto-em-compras-3/",
-  "https://passageirodeprimeira.com/5-voos-nacionais-a-partir-de-6-600-milhas-smiles/",
-  "https://www.fly4free.com/flight-deals/europe/5-star-resort-in-lombok-e65-2/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-hanoi-e563/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-kamadhoo-e67/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-sri-lanka-e382/",
-  "https://www.fly4free.com/flight-deals/europe/qatar-airways-flights-from-the-uk-to-maldives-seychelles-p557/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-ningbo-e532/",
-  "https://passageirodeprimeira.com/riyadh-air-revela-cabines-do-a321-com-suites-de-porta-na-executiva/",
-  "https://passageirodeprimeira.com/iberia-inicia-instalacao-starlink-aeronaves-curto-alcance/",
-  "https://passageirodeprimeira.com/taag-inaugura-novo-lounge-kalandula-em-luanda/",
-  "https://passageirodeprimeira.com/lufthansa-lanca-aplicativo-que-integra-seis-companhias-aereas-e-funcoes-do-miles-more/",
-  "https://passageirodeprimeira.com/etihad-guest-passa-a-permitir-resgate-de-milhas-em-voos-domesticos-da-maldivian/",
-  "https://passageirodeprimeira.com/bradesco-lounge-ganha-decoracao-de-natal-da-livelo-em-tres-aeroportos/",
-  "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-germany-switzerland-to-bali-e669/",
-  "https://www.fly4free.com/flight-deals/europe/holiday-in-krabi-from-vienna-e797/",
-  "https://www.fly4free.com/flight-deals/europe/10-unusual-train-journeys-across-europe-panoramic-routes-night-trains-and-historic-railways/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-new-york-e389-2/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-to-istanbul-kuwait-sri-lanka-e465/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-warsaw-e56/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-south-east-asia-p383/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-sydney-e665/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-cape-town-e380/",
-  "https://passageirodeprimeira.com/viaje-com-azul-pelo-brasil-a-partir-4-000-pontos-taxas/",
-  "https://passageirodeprimeira.com/ultimo-dia-para-receber-ate-100-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2268/",
-  "https://www.fly4free.com/flight-deals/europe/5-star-hotel-in-da-nang-vietnam-e56-2/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-singapore-oman-e531/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-barcelona-to-new-york-e349-2/",
   "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-krabi-e57-3/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-taiwan-e468/",
   "https://www.fly4free.com/flight-deals/europe/lot-flights-from-prague-to-vietnam-thailand-e523/",
@@ -811,9 +781,57 @@
   "https://www.fly4free.com/flight-deals/europe/flights-from-european-cities-to-south-east-asia-e455/",
   "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-europe-the-caribbean-and-south-america-e440-2/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-seattle-e348/",
-  "https://www.fly4free.com/flight-deals/europe/etihad-airways-flights-from-luxembourg-to-south-east-asia-e516/"
+  "https://www.fly4free.com/flight-deals/europe/etihad-airways-flights-from-luxembourg-to-south-east-asia-e516/",
+  "https://passageirodeprimeira.com/voe-para-angra-dos-reis-no-carnaval-a-partir-15-500-pontos-azul-taxas-por-trecho-utilizando-a-passagem-cortesia/",
+  "https://passageirodeprimeira.com/5-sugestoes-hoteis-pelo-brasil-para-viajar-alta-temporada-2027/",
+  "https://passageirodeprimeira.com/smiles-agora-oferece-milhas-em-compras-na-magalu-fora-do-shopping-smiles/",
+  "https://passageirodeprimeira.com/voamos-do-campo-de-marte-a-angra-dos-reis-com-a-azul-conecta-veja-como-foi/",
+  "https://passageirodeprimeira.com/emita-passagens-nacionais-latam-a-partir-3-455-milhas-taxas/",
+  "https://passageirodeprimeira.com/mastercard-platinum-ganha-assistencias-para-casa-carro-pets-e-tecnologia-em-2027/",
+  "https://passageirodeprimeira.com/mais-companhias-aereas-cancelam-voos-para-cuba-apos-tensoes-na-regiao/",
+  "https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-30-mil-milhas-smiles-taxas/",
+  "https://passageirodeprimeira.com/latam-oferece-flexibilidade-voos-estados-unidos-devido-tempestade/",
+  "https://passageirodeprimeira.com/voe-de-fortaleza-para-madri-a-partir-de-16-mil-avios-iberia-club-taxas/",
+  "https://passageirodeprimeira.com/ultimos-dias-para-garantir-ate-us-100-de-cashback-nas-primeiras-conversoes-ao-abrir-sua-conta-nomad/",
+  "https://passageirodeprimeira.com/azul-tem-passagens-nacionais-no-verao-a-partir-de-4-700-pontos-taxas/",
+  "https://passageirodeprimeira.com/peca-o-cartao-latam-pass-itau-platinum-com-16-mil-milhas-na-adesao-e-ate-30-pontos-por-dolar-gasto-2/",
+  "https://passageirodeprimeira.com/aeroporto-mais-antigo-de-sao-paulo-retoma-voos-comerciais-apos-90-anos/",
+  "https://passageirodeprimeira.com/ultimo-dia-para-acumular-ate-380-000-pontos-ao-assinar-o-clube-livelo-premium-cpm-a-partir-de-r-2468/",
+  "https://passageirodeprimeira.com/como-emitir-passagens-com-milhas-latam-pass-gastando-menos/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-south-korea-e562-2/",
+  "https://www.fly4free.com/news/is-syria-back-on-the-tourist-map-visitor-numbers-have-more-than-doubled/",
+  "https://www.fly4free.com/flight-deals/europe/emirates-flights-from-europe-to-asia-e547/",
+  "https://www.fly4free.com/flight-deals/europe/cheap-flights-to-zanzibar-5/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-budapest-e50-3/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-south-korea-e449/",
+  "https://www.fly4free.com/flight-deals/europe/holiday-in-mauritius-from-prague-vienna-e817/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-gili-air-e47-3/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-new-york-toronto-e284/",
+  "https://www.fly4free.com/flight-deals/europe/prague-to-shanghai-non-stop-chinese-airline-could-return-in-2027/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-east-asia-e475/",
+  "https://www.fly4free.com/flight-deals/europe/cheap-hotel-in-venice-e70/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-jamaica-p433-2/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-vietnam-e475/"
  ],
  "promos": [
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Emita passagens nacionais na LATAM a partir de 3.455 milhas + taxas",
+   "link": "https://passageirodeprimeira.com/emita-passagens-nacionais-latam-a-partir-3-455-milhas-taxas/",
+   "visto_em": "2026-12-29"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Azul tem passagens nacionais no verão a partir de 4.700 pontos + taxas",
+   "link": "https://passageirodeprimeira.com/azul-tem-passagens-nacionais-no-verao-a-partir-de-4-700-pontos-taxas/",
+   "visto_em": "2026-12-29"
+  },
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Como emitir passagens com milhas LATAM Pass gastando menos",
+   "link": "https://passageirodeprimeira.com/como-emitir-passagens-com-milhas-latam-pass-gastando-menos/",
+   "visto_em": "2026-12-29"
+  },
   {
    "fonte": "Fly4free",
    "titulo": "BRAZILIAN SUMMER 😎 🍹 Non-stop flights from Brussels to Sao Paulo,  for €553",
@@ -1035,27 +1053,9 @@
    "titulo": "Decolar oferece cupom de 15% de desconto em passagens para Portugal + 4 pontos Livelo por dólar gasto",
    "link": "https://passageirodeprimeira.com/decolar-oferece-cupom-15-desconto-passagens-para-portugal-4-pontos-livelo-dolar-gasto/",
    "visto_em": "2026-12-17"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Air India mostra a cabine do seu primeiro A350-1000 com portas na Executiva",
-   "link": "https://passageirodeprimeira.com/air-india-mostra-a-cabine-do-seu-primeiro-a350-1000-com-portas-na-executiva/",
-   "visto_em": "2026-12-17"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Cartão LATAM Pass Itaú oferece anuidade grátis com gastos a partir de R$ 1.000 e até 40 mil pontos bônus na adesão",
-   "link": "https://passageirodeprimeira.com/cartao-latam-pass-itau-oferece-anuidade-gratis-com-gastos-a-partir-de-r-1-000-e-ate-40-mil-pontos-bonus-na-adesao/",
-   "visto_em": "2026-12-16"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Cartão Azul Itaú oferece anuidade grátis com gastos a partir de R$ 1.000 e até 40 mil pontos bônus na adesão",
-   "link": "https://passageirodeprimeira.com/cartao-azul-itau-oferece-anuidade-gratis-com-gastos-a-partir-de-r-1-000-e-ate-40-mil-pontos-bonus-na-adesao/",
-   "visto_em": "2026-12-16"
   }
  ],
- "falhas_seguidas": 1,
+ "falhas_seguidas": 2,
  "explorar": {
   "CNF-GIG-1": [
    555,
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 158,
+ "rodadas": 159,
  "vigilia_resumo": "2026-12-22"
 }
