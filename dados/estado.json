@@ -1,5 +1,5 @@
 {
- "cursor": 492,
+ "cursor": 522,
  "ciclo": 7,
  "alertados": {
   "GIG-JFK": [
@@ -12,9 +12,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://passageirodeprimeira.com/porto-a-partir-r-2-748-ou-192-mil-pontos-azul-taxas-trecho-passagem-cortesia/",
-  "https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-sri-lanka-e547/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-boise-e456-2/",
   "https://passageirodeprimeira.com/ranking-melhores-cartoes-de-credito/",
   "https://passageirodeprimeira.com/vai-viajar-deixe-seu-carro-na-estapar-do-aeroporto-e-garanta-10-off/",
   "https://passageirodeprimeira.com/mercado-livre-oferece-cupom-de-ate-r500-de-desconto-em-compras-3/",
@@ -811,7 +808,10 @@
   "https://www.fly4free.com/flight-deals/europe/turkish-flights-from-helsinki-to-bali/",
   "https://www.fly4free.com/flight-deals/europe/transatlantic-cruise-from-argentina-to-barcelona/",
   "https://www.fly4free.com/flight-deals/europe/4-star-radisson-hotel-in-oslo/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-european-cities-to-south-east-asia-e455/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-european-cities-to-south-east-asia-e455/",
+  "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-europe-the-caribbean-and-south-america-e440-2/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-seattle-e348/",
+  "https://www.fly4free.com/flight-deals/europe/etihad-airways-flights-from-luxembourg-to-south-east-asia-e516/"
  ],
  "promos": [
   {
@@ -1055,7 +1055,7 @@
    "visto_em": "2026-12-16"
   }
  ],
- "falhas_seguidas": 0,
+ "falhas_seguidas": 1,
  "explorar": {
   "CNF-GIG-1": [
    555,
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 157,
+ "rodadas": 158,
  "vigilia_resumo": "2026-12-22"
 }
