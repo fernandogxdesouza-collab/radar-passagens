@@ -1,5 +1,5 @@
 {
- "cursor": 552,
+ "cursor": 582,
  "ciclo": 7,
  "alertados": {
   "GIG-JFK": [
@@ -12,11 +12,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-krabi-e57-3/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-taiwan-e468/",
-  "https://www.fly4free.com/flight-deals/europe/lot-flights-from-prague-to-vietnam-thailand-e523/",
-  "https://passageirodeprimeira.com/lounge-da-turkish-airlines-em-istambul-ganha-bar-de-doces-e-petiscos/",
-  "https://passageirodeprimeira.com/especial-natal-hoteis-para-curtir-chegada-bom-velhinho/",
   "https://passageirodeprimeira.com/guia-salas-vip-guarulhos/",
   "https://passageirodeprimeira.com/planejando-a-proxima-viagem-veja-sugestoes-de-resgate-para-paris-orlando-e-muito-mais-2/",
   "https://passageirodeprimeira.com/menor-taxa-de-conversao-do-mercado-compre-dolares-digitais-no-arq/",
@@ -811,7 +806,12 @@
   "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-east-asia-e475/",
   "https://www.fly4free.com/flight-deals/europe/cheap-hotel-in-venice-e70/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-jamaica-p433-2/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-vietnam-e475/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-vietnam-e475/",
+  "https://passageirodeprimeira.com/voe-para-amsterdam-a-partir-de-62-mil-milhas-latam-pass-taxas-2/",
+  "https://www.fly4free.com/flight-deals/europe/direct-flights-from-dusseldorf-to-curacao-e497/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-orlando-p372/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-montreal-e343/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-hainan-p483/"
  ],
  "promos": [
   {
@@ -1055,7 +1055,7 @@
    "visto_em": "2026-12-17"
   }
  ],
- "falhas_seguidas": 2,
+ "falhas_seguidas": 3,
  "explorar": {
   "CNF-GIG-1": [
    555,
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 159,
+ "rodadas": 160,
  "vigilia_resumo": "2026-12-22"
 }
