@@ -1,6 +1,6 @@
 {
- "cursor": 582,
- "ciclo": 7,
+ "cursor": 24,
+ "ciclo": 8,
  "alertados": {
   "GIG-JFK": [
    3281,
@@ -12,27 +12,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://passageirodeprimeira.com/guia-salas-vip-guarulhos/",
-  "https://passageirodeprimeira.com/planejando-a-proxima-viagem-veja-sugestoes-de-resgate-para-paris-orlando-e-muito-mais-2/",
-  "https://passageirodeprimeira.com/menor-taxa-de-conversao-do-mercado-compre-dolares-digitais-no-arq/",
-  "https://www.fly4free.com/flight-deals/europe/direct-flights-from-amsterdam-to-bonaire-curacao/",
-  "https://www.fly4free.com/flight-deals/europe/one-of-the-worlds-largest-low-cost-carriers-is-facing-a-financial-crisis-what-is-happening-at-airasia/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-zanzibar-e477/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-singapore-thailand-e474/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-vilnius-e68/",
-  "https://www.fly4free.com/flight-deals/europe/etihad-airways-flights-from-warsaw-to-the-philippines-e556/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-sri-lanka-p477/",
-  "https://www.fly4free.com/flight-deals/europe/holiday-in-phuket-from-prague-e623/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-cape-verde-e298/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-helsinki-to-hong-kong-e438/",
-  "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-de-pontos-do-itau-3/",
-  "https://passageirodeprimeira.com/livelo-oferece-ate-20-off-em-voos-para-navegantes/",
-  "https://passageirodeprimeira.com/hoteis-luxo-nordeste-a-partir-r-1-442-por-noite-duas-pessoas-azul-viagens/",
-  "https://passageirodeprimeira.com/transfira-pontos-sicredi-para-smiles-com-ate-70-bonus/",
-  "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-120-de-bonus-nas-transferencias-de-pontos-do-inter-loop-3/",
-  "https://passageirodeprimeira.com/e-amanha-r10-no-1o-mes-dos-grupos-de-alerta-do-pp/",
-  "https://passageirodeprimeira.com/mercado-livre-oferece-cupom-de-ate-15-de-desconto-em-compras-4/",
-  "https://passageirodeprimeira.com/onde-sentar-no-aviao-em-diversos-tipos-de-mapa-de-assentos/",
   "https://passageirodeprimeira.com/all-accor-lanca-promocao-com-5-000-pontos-bonus-e-sem-estadia-minima/",
   "https://passageirodeprimeira.com/stj-decide-unanimidade-milhas-aereas-podem-ser-herdadas/",
   "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-vienna-e61-6/",
@@ -811,9 +790,36 @@
   "https://www.fly4free.com/flight-deals/europe/direct-flights-from-dusseldorf-to-curacao-e497/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-orlando-p372/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-montreal-e343/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-hainan-p483/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-hainan-p483/",
+  "https://passageirodeprimeira.com/ate-amanha-acumule-ate-18-mil-pontos-azul-fidelidade-primeira-conversao-nomad/",
+  "https://passageirodeprimeira.com/multiplique-seus-pontos-em-ate-15x-com-o-turbo-livelo-milheiro-a-partir-de-r-3038/",
+  "https://passageirodeprimeira.com/mastercard-isencao-rolha/",
+  "https://passageirodeprimeira.com/ultimo-dia-receber-23-mil-pontos-assinar-clube-livelo-essencial-milheiro-a-partir-r-2343/",
+  "https://passageirodeprimeira.com/esfera-restaurantes-mais-praticidade-beneficios-exclusivos-acumulo-de-pontos/",
+  "https://passageirodeprimeira.com/hoteis-foz-do-iguacu-com-ate-33-desconto-6-off-nosso-cupom-exclusivo-hoteis-com/",
+  "https://passageirodeprimeira.com/sao-paulo-para-lisboa-classe-executiva-a-partir-194-mil-milhas-latam-pass-taxas/",
+  "https://passageirodeprimeira.com/ultima-chance-de-garantir-ate-us-100-de-cashback-na-nomad/",
+  "https://passageirodeprimeira.com/marriott-bonvoy-oferece-experiencias-vip-no-argentina-open-2027-com-resgate-a-partir-de-75-mil-pontos/",
+  "https://passageirodeprimeira.com/voe-para-bruxelas-a-partir-55-mil-milhas-latam-pass/",
+  "https://passageirodeprimeira.com/retrospectiva-2026-as-melhores-promocoes-de-adesao-de-cartao-de-credito/",
+  "https://passageirodeprimeira.com/quais-salas-vip-de-guarulhos-aceitam-loungekey-priority-pass-e-dragonpass/",
+  "https://www.fly4free.com/flight-deals/europe/fiji-australia-hawaii-from-europe-e1508/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-sri-lanka-e269/",
+  "https://www.fly4free.com/flight-deals/europe/business-class-flights-from-athens-to-manila/",
+  "https://www.fly4free.com/news/congo-is-making-travel-easier-with-a-e26-e-visa/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-cape-town-e427-2/",
+  "https://www.fly4free.com/flight-deals/europe/mediterranian-cunard-cruise-from-barcelona-2/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-zanzibar-e469/",
+  "https://www.fly4free.com/flight-deals/europe/leonardo-hotel-zurich-134/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-beijing-p360/"
  ],
  "promos": [
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "São Paulo para Lisboa na Classe Executiva a partir de 194 mil milhas LATAM Pass + taxas",
+   "link": "https://passageirodeprimeira.com/sao-paulo-para-lisboa-classe-executiva-a-partir-194-mil-milhas-latam-pass-taxas/",
+   "visto_em": "2026-12-30"
+  },
   {
    "fonte": "Passageiro de Primeira",
    "titulo": "Emita passagens nacionais na LATAM a partir de 3.455 milhas + taxas",
@@ -1047,15 +1053,9 @@
    "titulo": "Hilton Honors dá 10.000 pontos bônus a cada cinco estadias",
    "link": "https://passageirodeprimeira.com/hilton-honors-da-10-000-pontos-bonus-a-cada-cinco-estadias/",
    "visto_em": "2026-12-17"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Decolar oferece cupom de 15% de desconto em passagens para Portugal + 4 pontos Livelo por dólar gasto",
-   "link": "https://passageirodeprimeira.com/decolar-oferece-cupom-15-desconto-passagens-para-portugal-4-pontos-livelo-dolar-gasto/",
-   "visto_em": "2026-12-17"
   }
  ],
- "falhas_seguidas": 3,
+ "falhas_seguidas": 4,
  "explorar": {
   "CNF-GIG-1": [
    555,
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 160,
+ "rodadas": 161,
  "vigilia_resumo": "2026-12-22"
 }
