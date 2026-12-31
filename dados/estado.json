@@ -1,5 +1,5 @@
 {
- "cursor": 24,
+ "cursor": 54,
  "ciclo": 8,
  "alertados": {
   "GIG-JFK": [
@@ -12,12 +12,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://passageirodeprimeira.com/all-accor-lanca-promocao-com-5-000-pontos-bonus-e-sem-estadia-minima/",
-  "https://passageirodeprimeira.com/stj-decide-unanimidade-milhas-aereas-podem-ser-herdadas/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-vienna-e61-6/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-kuwait-nepal-e387/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-new-york-e455/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-gili-trawangan-e38-2/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-the-philippines-e544/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-zimbabwe-p568/",
   "https://passageirodeprimeira.com/bb-visa-infinite-private-estreia-com-pontuacao-maior-que-a-anunciada/",
@@ -811,9 +805,21 @@
   "https://www.fly4free.com/flight-deals/europe/mediterranian-cunard-cruise-from-barcelona-2/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-zanzibar-e469/",
   "https://www.fly4free.com/flight-deals/europe/leonardo-hotel-zurich-134/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-beijing-p360/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-beijing-p360/",
+  "https://passageirodeprimeira.com/ganhe-milhas-suficientes-emitindo-voo-fernando-noronha-comprar-bicicleta-ergometrica-shopping-smiles/",
+  "https://passageirodeprimeira.com/voe-frankfurt-a-partir-199-mil-milhas-latam-pass-taxas/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-cancun-e583/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-luxembourg-to-australia-e683/",
+  "https://www.fly4free.com/flight-deals/europe/direct-flights-from-amsterdam-to-curacao-e520/",
+  "https://www.fly4free.com/flight-deals/europe/cheap-hotel-genova-italy/"
  ],
  "promos": [
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Voe em Executiva para Frankfurt a partir de 199 mil milhas LATAM Pass + taxas",
+   "link": "https://passageirodeprimeira.com/voe-frankfurt-a-partir-199-mil-milhas-latam-pass-taxas/",
+   "visto_em": "2026-12-31"
+  },
   {
    "fonte": "Passageiro de Primeira",
    "titulo": "São Paulo para Lisboa na Classe Executiva a partir de 194 mil milhas LATAM Pass + taxas",
@@ -1047,15 +1053,9 @@
    "titulo": "Termina amanhã: Cartão LATAM Pass Itaú oferece anuidade grátis com meta de gastos reduzida e até 40 mil pontos bônus",
    "link": "https://passageirodeprimeira.com/termina-amanha-cartao-latam-pass-itau-oferece-anuidade-gratis-por-1-ano-com-meta-de-gastos-reduzida-e-ate-40-mil-pontos-bonus-na-adesao/",
    "visto_em": "2026-12-17"
-  },
-  {
-   "fonte": "Passageiro de Primeira",
-   "titulo": "Hilton Honors dá 10.000 pontos bônus a cada cinco estadias",
-   "link": "https://passageirodeprimeira.com/hilton-honors-da-10-000-pontos-bonus-a-cada-cinco-estadias/",
-   "visto_em": "2026-12-17"
   }
  ],
- "falhas_seguidas": 4,
+ "falhas_seguidas": 5,
  "explorar": {
   "CNF-GIG-1": [
    555,
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 161,
+ "rodadas": 162,
  "vigilia_resumo": "2026-12-22"
 }
