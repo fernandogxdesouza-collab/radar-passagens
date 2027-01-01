@@ -1,5 +1,5 @@
 {
- "cursor": 114,
+ "cursor": 144,
  "ciclo": 8,
  "alertados": {
   "GIG-JFK": [
@@ -12,20 +12,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://passageirodeprimeira.com/the-world-legend-tera-novas-regras-de-pontuacao-e-salas-vip-a-partir-de-2027/",
-  "https://passageirodeprimeira.com/ganhe-100-pontos-no-mastercard-surpreenda-gratuitamente/",
-  "https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-29-mil-milhas-smiles-taxas/",
-  "https://passageirodeprimeira.com/de-malas-prontas-latam-passagens-nacionais-a-partir-4-152-milhas-taxas/",
-  "https://passageirodeprimeira.com/assine-o-clube-smiles-e-ganhe-milhas-suficientes-para-voar-a-floripa-bc-ou-bh/",
-  "https://passageirodeprimeira.com/turbina-saldo-esfera-oferece-ate-24-pontos-real-gasto-concha-y-toro-insider-mais/",
-  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-madeira-e85/",
-  "https://www.fly4free.com/flight-deals/europe/macau-bangkok-island-p509/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-singapore-and-bali-e467/",
-  "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-poland-to-south-america/",
-  "https://www.fly4free.com/flight-deals/europe/frankfurt-to-bali-e531/",
-  "https://www.fly4free.com/news/why-travel-could-become-more-expensive-in-2027/",
-  "https://www.fly4free.com/flight-deals/europe/direct-flights-from-vienna-to-chicago-los-angeles-e537/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-namibia-e552/",
   "https://www.fly4free.com/flight-deals/europe/direct-flights-from-dusseldorf-to-curacao-e417/",
   "https://www.fly4free.com/flight-deals/europe/holiday-in-cape-verde-from-warsaw-e801/",
   "https://www.melhoresdestinos.com.br/promocao/patachocas-pacotes-voos-diarias-1240",
@@ -811,9 +797,29 @@
   "https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-california-e376/",
   "https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-the-seychelles-e510/",
   "https://passageirodeprimeira.com/trecho-cancun-a-partir-69-mil-milhas-smiles-taxas/",
-  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-hong-kong-e496/"
+  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-hong-kong-e496/",
+  "https://passageirodeprimeira.com/expomilhas-2027-garanta-ingresso/",
+  "https://passageirodeprimeira.com/mais-de-2-milhoes-de-pessoas-ja-usam-o-arq-abra-sua-conta-e-ganhe-o-cartao-global-gratis/",
+  "https://passageirodeprimeira.com/executiva-para-orlando-a-partir-de-176-mil-milhas-smiles-taxas/",
+  "https://passageirodeprimeira.com/cartoes-que-permitem-transferir-pontos-para-programas-de-companhias-aereas-internacionais/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-mexico-e390/",
+  "https://www.fly4free.com/flight-deals/europe/cheap-flights-from-europe-to-french-polynesia-with-san-francisco/",
+  "https://www.fly4free.com/flight-deals/europe/qatar-flights-prague-to-hanoi/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-tokyo-e583/",
+  "https://www.fly4free.com/news/rwanda-cuts-gorilla-trekking-permit-prices-by-30-where-is-the-best-place-to-see-mountain-gorillas-in-africa/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-copenhagen-to-phuket-business-class/",
+  "https://www.fly4free.com/flight-deals/europe/radisson-wroclaw-e69/",
+  "https://www.fly4free.com/flight-deals/europe/cheap-flights-to-goa/",
+  "https://www.fly4free.com/flight-deals/europe/14-day-transatlantic-cruise-from-guadeloupe-to-barcelona-msc/",
+  "https://www.fly4free.com/flight-deals/europe/holiday-in-phuket-from-prague-e603/"
  ],
  "promos": [
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Executiva para Orlando a partir de 176 mil milhas Smiles + taxas",
+   "link": "https://passageirodeprimeira.com/executiva-para-orlando-a-partir-de-176-mil-milhas-smiles-taxas/",
+   "visto_em": "2027-01-01"
+  },
   {
    "fonte": "Melhores Destinos",
    "titulo": "Últimas ofertas de 2026! Seleção de voos nacionais a partir de R$ 260 ida e volta com Azul, Gol e Latam",
@@ -1047,15 +1053,9 @@
    "titulo": "Vila Galé com desconto! Pacotes de viagem com voos mais resort no Nordeste a partir de R$ 2.061 por pessoa",
    "link": "https://www.melhoresdestinos.com.br/promocao/vila-gale-com-desconto-pacotes-18dez26",
    "visto_em": "2026-12-18"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Caribe barato e na melhor época! Voos diretos para São Paulo para Punta Cana a partir de R$ 1.850 ida e volta",
-   "link": "https://www.melhoresdestinos.com.br/promocao/caribe-barato-voos-diretos-sao-paulo-punta-cana-1850",
-   "visto_em": "2026-12-18"
   }
  ],
- "falhas_seguidas": 1,
+ "falhas_seguidas": 2,
  "explorar": {
   "CNF-GIG-1": [
    467,
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 164,
+ "rodadas": 165,
  "vigilia_resumo": "2026-12-22"
 }
