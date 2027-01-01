@@ -1,5 +1,5 @@
 {
- "cursor": 84,
+ "cursor": 114,
  "ciclo": 8,
  "alertados": {
   "GIG-JFK": [
@@ -12,8 +12,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://passageirodeprimeira.com/o-que-fazer-com-80-mil-pontos-azul-fidelidade-veja-destinos-e-resgates/",
-  "https://passageirodeprimeira.com/melhores-cartoes-pontos-milhas/",
   "https://passageirodeprimeira.com/the-world-legend-tera-novas-regras-de-pontuacao-e-salas-vip-a-partir-de-2027/",
   "https://passageirodeprimeira.com/ganhe-100-pontos-no-mastercard-surpreenda-gratuitamente/",
   "https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-29-mil-milhas-smiles-taxas/",
@@ -811,7 +809,9 @@
   "https://www.fly4free.com/news/from-2027-back-to-2026-in-35-minutes-the-flights-that-let-you-see-in-the-new-year-twice/",
   "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-porto-e60-2/",
   "https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-california-e376/",
-  "https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-the-seychelles-e510/"
+  "https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-the-seychelles-e510/",
+  "https://passageirodeprimeira.com/trecho-cancun-a-partir-69-mil-milhas-smiles-taxas/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-hong-kong-e496/"
  ],
  "promos": [
   {
@@ -1055,7 +1055,7 @@
    "visto_em": "2026-12-18"
   }
  ],
- "falhas_seguidas": 0,
+ "falhas_seguidas": 1,
  "explorar": {
   "CNF-GIG-1": [
    467,
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 163,
+ "rodadas": 164,
  "vigilia_resumo": "2026-12-22"
 }
