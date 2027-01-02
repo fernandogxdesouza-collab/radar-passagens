@@ -1,5 +1,5 @@
 {
- "cursor": 144,
+ "cursor": 174,
  "ciclo": 8,
  "alertados": {
   "GIG-JFK": [
@@ -12,8 +12,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://www.fly4free.com/flight-deals/europe/direct-flights-from-dusseldorf-to-curacao-e417/",
-  "https://www.fly4free.com/flight-deals/europe/holiday-in-cape-verde-from-warsaw-e801/",
   "https://www.melhoresdestinos.com.br/promocao/patachocas-pacotes-voos-diarias-1240",
   "https://www.melhoresdestinos.com.br/promocao/florida-passagens-baratas-miami-09dez26",
   "https://www.melhoresdestinos.com.br/promocao/ultimos-dias-cupom-exclusivo-beto-carrero-09dez26",
@@ -811,7 +809,9 @@
   "https://www.fly4free.com/flight-deals/europe/radisson-wroclaw-e69/",
   "https://www.fly4free.com/flight-deals/europe/cheap-flights-to-goa/",
   "https://www.fly4free.com/flight-deals/europe/14-day-transatlantic-cruise-from-guadeloupe-to-barcelona-msc/",
-  "https://www.fly4free.com/flight-deals/europe/holiday-in-phuket-from-prague-e603/"
+  "https://www.fly4free.com/flight-deals/europe/holiday-in-phuket-from-prague-e603/",
+  "https://www.fly4free.com/flight-deals/europe/direct-flights-from-frankfurt-to-the-maldives-e578-2/",
+  "https://www.fly4free.com/flight-deals/europe/boutique-hotel-geneva/"
  ],
  "promos": [
   {
@@ -1055,7 +1055,7 @@
    "visto_em": "2026-12-18"
   }
  ],
- "falhas_seguidas": 2,
+ "falhas_seguidas": 3,
  "explorar": {
   "CNF-GIG-1": [
    467,
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 165,
+ "rodadas": 166,
  "vigilia_resumo": "2026-12-22"
 }
