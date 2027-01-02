@@ -1,5 +1,5 @@
 {
- "cursor": 174,
+ "cursor": 204,
  "ciclo": 8,
  "alertados": {
   "GIG-JFK": [
@@ -12,22 +12,6 @@
   ]
  },
  "feeds_vistos": [
-  "https://www.melhoresdestinos.com.br/promocao/patachocas-pacotes-voos-diarias-1240",
-  "https://www.melhoresdestinos.com.br/promocao/florida-passagens-baratas-miami-09dez26",
-  "https://www.melhoresdestinos.com.br/promocao/ultimos-dias-cupom-exclusivo-beto-carrero-09dez26",
-  "https://guia.melhoresdestinos.com.br/onde-comer-em-porto-de-galinhas-restaurantes.html",
-  "https://www.melhoresdestinos.com.br/japaratinga-quartos-casais-piscina-terraco-2028.html",
-  "https://www.melhoresdestinos.com.br/promocao/turquia-muito-bom-voos-air-france-istambul-3-655",
-  "https://www.melhoresdestinos.com.br/voos-brasilia-jericoacoara-latam.html",
-  "https://www.melhoresdestinos.com.br/voos-recife-orlando-azul.html",
-  "https://www.melhoresdestinos.com.br/promocao/passagens-de-ida-e-volta-para-nova-york-08dez26",
-  "https://www.melhoresdestinos.com.br/promocao/explore-o-brasil-em-2027-passagens-belem-para-442",
-  "https://passageirodeprimeira.com/priority-pass-anuncia-aumento-no-preco-dos-acessos-as-salas-vip-a-partir-de-janeiro/",
-  "https://passageirodeprimeira.com/livelo-oferece-20-de-desconto-em-passagens-para-cancun-e-punta-cana/",
-  "https://passageirodeprimeira.com/mercado-livre-oferece-cupom-de-ate-r-500-de-desconto-em-compras-2/",
-  "https://passageirodeprimeira.com/gere-o-milheiro-smiles-a-partir-de-r-1634-transferindo-pontos-livelo-dinheiro/",
-  "https://passageirodeprimeira.com/nova-la-premiere-no-brasil-e-mais-voos-air-france-klm-anuncia-novidades-para-2027/",
-  "https://passageirodeprimeira.com/receba-24-mil-pontos-ao-assinar-o-clube-livelo-essencial-milheiro-a-partir-de-r-2245/",
   "https://passageirodeprimeira.com/smiles-oferece-ate-80-de-bonus-nas-transferencias-de-pontos-dos-bancos-775-de-desconto-na-compra-de-milhas/",
   "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-14-pontos-por-real-gasto-magalu-renner/",
   "https://passageirodeprimeira.com/curta-shows-shakira-brasil-com-ate-42-off-hoteis-com/",
@@ -811,9 +795,37 @@
   "https://www.fly4free.com/flight-deals/europe/14-day-transatlantic-cruise-from-guadeloupe-to-barcelona-msc/",
   "https://www.fly4free.com/flight-deals/europe/holiday-in-phuket-from-prague-e603/",
   "https://www.fly4free.com/flight-deals/europe/direct-flights-from-frankfurt-to-the-maldives-e578-2/",
-  "https://www.fly4free.com/flight-deals/europe/boutique-hotel-geneva/"
+  "https://www.fly4free.com/flight-deals/europe/boutique-hotel-geneva/",
+  "https://passageirodeprimeira.com/holanda-aumenta-taxa-para-voos-de-longa-distancia-em-96-a-partir-de-2027/",
+  "https://passageirodeprimeira.com/tap-estreia-airbus-a330neo-com-pintura-retro-em-homenagem-ao-brasil/",
+  "https://passageirodeprimeira.com/classe-executiva-joanesburgo-a-partir-220-mil-milhas-smiles-taxas/",
+  "https://passageirodeprimeira.com/comprar-milhas-latam-pass-vale-a-pena-veja-como-calcular/",
+  "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-budapest-prague-to-china-e563/",
+  "https://www.fly4free.com/flight-deals/europe/holiday-in-fuerteventura-from-germany-austria-e360/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-budapest-e54-3/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-malaysian-borneo-p437/",
+  "https://www.fly4free.com/news/holidays-in-madagascar-are-getting-more-expensive-tourist-e-visas-now-start-at-e70/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-resort-in-the-tuscany-e57-3/",
+  "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-europe-to-bali-e645/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-usa-e298/",
+  "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-berlin-e64-3/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-athens-to-asia-e448/",
+  "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-australia-e655/",
+  "https://www.fly4free.com/flight-deals/europe/air-france-flights-from-italy-to-fortaleza-e509/"
  ],
  "promos": [
+  {
+   "fonte": "Passageiro de Primeira",
+   "titulo": "Classe Executiva para Joanesburgo a partir de 220 mil milhas Smiles + taxas",
+   "link": "https://passageirodeprimeira.com/classe-executiva-joanesburgo-a-partir-220-mil-milhas-smiles-taxas/",
+   "visto_em": "2027-01-02"
+  },
+  {
+   "fonte": "Fly4free",
+   "titulo": "BRAZILIAN SUMMER ☀️ 🇧🇷 Air France flights from Italy to Fortaleza from €509",
+   "link": "https://www.fly4free.com/flight-deals/europe/air-france-flights-from-italy-to-fortaleza-e509/",
+   "visto_em": "2027-01-02"
+  },
   {
    "fonte": "Passageiro de Primeira",
    "titulo": "Executiva para Orlando a partir de 176 mil milhas Smiles + taxas",
@@ -1041,21 +1053,9 @@
    "titulo": "Espanha 🇪🇸 Passagens aéreas para Madri ou Barcelona a partir de R$ 3.451 ida e volta, com bagagem!",
    "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-espanha-madri-barcelona-18-12-26",
    "visto_em": "2026-12-18"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Mais peso no bolso! Holanda aumenta em quase 100% taxa de voos de longa distância",
-   "link": "https://www.melhoresdestinos.com.br/taxa-voos-holanda.html",
-   "visto_em": "2026-12-18"
-  },
-  {
-   "fonte": "Melhores Destinos",
-   "titulo": "Vila Galé com desconto! Pacotes de viagem com voos mais resort no Nordeste a partir de R$ 2.061 por pessoa",
-   "link": "https://www.melhoresdestinos.com.br/promocao/vila-gale-com-desconto-pacotes-18dez26",
-   "visto_em": "2026-12-18"
   }
  ],
- "falhas_seguidas": 3,
+ "falhas_seguidas": 4,
  "explorar": {
   "CNF-GIG-1": [
    467,
@@ -4063,6 +4063,6 @@
   ]
  },
  "promos_fila": [],
- "rodadas": 166,
+ "rodadas": 167,
  "vigilia_resumo": "2026-12-22"
 }
